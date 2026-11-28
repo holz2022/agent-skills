@@ -77,5 +77,5 @@ description: "谷歌搜索官方排名算法体系、核心更新 (Core Updates)
    - 一旦检测到谷歌发布了新的 Core/Spam 更新、政策公告或排序系统变动，云端自动改写并提交最新记录到你的 `holz2022/agent-skills` 主分支，**你无需手动搬运**。
 2. **终端每次更新与阅读快捷用法**：
    - 终端拉取本仓库全库或更新单技能：`npx skills add holz2022/agent-skills` 或 `npx skills add holz2022/agent-skills --skill google-search-algorithm-guide`
-   - 本地克隆仓快速拉新并运行同步：`git pull && node scripts/sync-google-updates.mjs`
+   - 本地克隆仓快速拉新并运行同步：`git pull && node scripts/sync_all_algorithms.mjs`
    - 在 Claude Code / Cursor / Antigravity / Codex 对话里直接点名调用：**“用 `google-search-algorithm-guide` 检查我这个页面在谷歌最新核心更新下有哪些失分项”**。

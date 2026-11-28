@@ -1,0 +1,231 @@
+{
+  "counts": {
+    "googleAdsProduct": 12,
+    "googleAdsReleases": 8,
+    "metaNews": 10,
+    "metaEng": 9,
+    "instagramNews": 10,
+    "tiktokTracked": 1,
+    "linkedinTracked": 1
+  },
+  "googleAdsProduct": [
+    {
+      "date": "2026-11-19",
+      "title": "Build strategic A/B tests to grow your ad performance.",
+      "link": "https://blog.google/products/ads-commerce/ads-decoded-ab-testing/"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Win the holiday shopping season with November’s Demand Gen Drop.",
+      "link": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "How to find the best Black Friday deals and shop smarter",
+      "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-cyber-monday-shopping-tips-2026/"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "We’re introducing a new transparency tool for invalid traffic in Google Ads.",
+      "link": "https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Holiday 100: Your guide to this year’s top trending gifts",
+      "link": "https://blog.google/products-and-platforms/products/shopping/holiday-100-gift-guide-2026/"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "Ads in AI Mode expand to new markets.",
+      "link": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "Adapt your ad strategy to meet the way people search today.",
+      "link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-search-data/"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "New bidding and budgeting tools can transform your upcoming holiday ad strategy.",
+      "link": "https://blog.google/products/ads-commerce/holiday-shopping-bidding-budgeting/"
+    }
+  ],
+  "googleAdsReleases": [
+    {
+      "version": "v26.2",
+      "date": "2026-11-11",
+      "title": "v26.2 (2026-11-11)",
+      "link": "https://developers.google.com/google-ads/api/docs/release-notes#v26-2-2026-11-11"
+    },
+    {
+      "version": "v26.1",
+      "date": "2026-10-28",
+      "title": "v26.1 (2026-10-28)",
+      "link": "https://developers.google.com/google-ads/api/docs/release-notes#v26-1-2026-10-28"
+    },
+    {
+      "version": "v26",
+      "date": "2026-10-14",
+      "title": "v26 (2026-10-14)",
+      "link": "https://developers.google.com/google-ads/api/docs/release-notes#v26-2026-10-14"
+    },
+    {
+      "version": "v25.2",
+      "date": "2026-09-23",
+      "title": "v25.2 (2026-09-23)",
+      "link": "https://developers.google.com/google-ads/api/docs/release-notes#v25-2-2026-09-23"
+    },
+    {
+      "version": "v25.1",
+      "date": "2026-08-19",
+      "title": "v25.1 (2026-08-19)",
+      "link": "https://developers.google.com/google-ads/api/docs/release-notes#v25-1-2026-08-19"
+    },
+    {
+      "version": "v25",
+      "date": "2026-07-22",
+      "title": "v25 (2026-07-22)",
+      "link": "https://developers.google.com/google-ads/api/docs/release-notes#v25-2026-07-22"
+    }
+  ],
+  "metaEng": [
+    {
+      "date": "2026-11-18",
+      "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
+      "link": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
+      "link": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
+      "link": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
+      "link": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
+      "link": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
+      "link": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
+      "link": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
+      "link": "https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production/"
+    }
+  ],
+  "metaNews": [
+    {
+      "date": "2026-11-27",
+      "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
+      "link": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "link": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+      "link": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
+      "link": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
+      "link": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Meta premieres India’s First Government-Led Microdrama Series on Scams Awareness",
+      "link": "https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Forum, a Dedicated App for Facebook Groups, Is Now Available in Indonesia",
+      "link": "https://about.fb.com/news/2026/11/forum-a-dedicated-app-for-facebook-groups-is-now-available-in-indonesia/"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Our Approach to Updating Our Commercial Terms of Service",
+      "link": "https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service/"
+    }
+  ],
+  "instagramNews": [
+    {
+      "date": "2026-11-09",
+      "title": "Expanding Teen Account Protections to Teens Around the World",
+      "link": "https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world/"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "Expanding Instagram’s School Partnership Program to Help Teens Stay Informed",
+      "link": "https://about.fb.com/news/2026/09/expanding-instagram-school-partnership-program-help-teens-stay-informed/"
+    },
+    {
+      "date": "2026-09-15",
+      "title": "Introducing Meta One: A Subscription Service With More Features and AI to Create, Connect, and Stand Out",
+      "link": "https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/"
+    },
+    {
+      "date": "2026-07-17",
+      "title": "The 2026 Summer of Football: A Record-Breaking Moment Across Meta",
+      "link": "https://about.fb.com/news/2026/07/the-2026-summer-of-football-a-record-breaking-moment-across-meta/"
+    },
+    {
+      "date": "2026-07-16",
+      "title": "Alerting Parents if Teens Show Signs of Distress in Conversations With Meta AI",
+      "link": "https://about.fb.com/news/2026/07/keeping-parents-informed-teens-distress-conversations-meta-ai/"
+    },
+    {
+      "date": "2026-06-22",
+      "title": "Instagram for TV Gets Bigger, With New Ways to Watch Together",
+      "link": "https://about.fb.com/news/2026/06/instagram-for-tv-gets-bigger-with-new-ways-to-watch-together/"
+    },
+    {
+      "date": "2026-06-11",
+      "title": "Going All in for Global Football Fans Across Meta Apps",
+      "link": "https://about.fb.com/news/2026/06/going-all-in-for-global-football-fans-across-meta-apps/"
+    },
+    {
+      "date": "2026-06-02",
+      "title": "New 13+ Content Settings for Teen Accounts Expanding Globally on Instagram, Facebook, and Messenger",
+      "link": "https://about.fb.com/news/2026/06/new-13-plus-content-settings-for-teen-accounts-expanding-globally-on-instagram-facebook-messenger/"
+    }
+  ],
+  "tiktokTracked": [
+    {
+      "date": "2026-11-23",
+      "title": "TikTok highlights 2026 holiday trends",
+      "link": "https://www.socialmediatoday.com/news/tiktok-highlights-2026-holiday-trends/875560/"
+    }
+  ],
+  "linkedinTracked": [
+    {
+      "date": "2026-11-24",
+      "title": "48 LinkedIn statistics for 2026 to shape your strategy",
+      "link": "https://blog.hootsuite.com/linkedin-statistics/"
+    }
+  ]
+}

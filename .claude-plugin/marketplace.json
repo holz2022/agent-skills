@@ -29,7 +29,8 @@
         "./skills/surgical-scope-editor",
         "./skills/autonomous-build-loop",
         "./skills/grill-before-build",
-        "./skills/script-engineering-tdd"
+        "./skills/script-engineering-tdd",
+        "./skills/global-ads-social-algorithms"
       ]
     }
   ]

@@ -20,7 +20,7 @@ npx skills add holz2022/agent-skills
 git clone https://github.com/holz2022/agent-skills.git
 ```
 
-### 3. 单技能精确直读地址（全库 15 项核心实战协议 + 高星开源名录）
+### 3. 单技能精确直读地址（全库 16 项核心实战协议 + 高星开源名录）
 | 技能编号 | 技能标识 (`skills/...`) | 核心能力定位 | 直读地址 |
 | :--- | :--- | :--- | :--- |
 | **01** | `handcrafted-web-design` | 资深前端手搓质感网页设计（联动素材库、去 AI 味、特效预算=1） | [`SKILL.md`](./skills/handcrafted-web-design/SKILL.md) |
@@ -28,31 +28,34 @@ git clone https://github.com/holz2022/agent-skills.git
 | **03** | `b2b-seo-authority-writer` | 工业/外贸 B2B 高权重文章、规格页与专题枢纽页三模式生产系统 | [`SKILL.md`](./skills/b2b-seo-authority-writer/SKILL.md) |
 | **04** | `semrush-fullstack-seo-audit` | 全栈 SEO 策略、防蚕食阈值校验、技术渲染与出海国际化审计 | [`SKILL.md`](./skills/semrush-fullstack-seo-audit/SKILL.md) |
 | **05** | `google-search-algorithm-guide` | 谷歌官方 17 大排名系统、核心/反垃圾最新红线中文全解（带云端自动追更） | [`SKILL.md`](./skills/google-search-algorithm-guide/SKILL.md) |
-| **06** | `google-meta-ads-ops` | 谷歌 Ads 与 Meta/FB 全链路投流：否定词清单、QS/CTR/CVR/频次疲劳与杀停扩量判据 | [`SKILL.md`](./skills/google-meta-ads-ops/SKILL.md) |
-| **07** | `shopify-store-cro-growth` | Shopify 独立站建站提速、技术 SEO、五秒 CRO 漏斗与 Shopping/Meta/TikTok 投流闭环 | [`SKILL.md`](./skills/shopify-store-cro-growth/SKILL.md) |
-| **08** | `overseas-social-short-video` | X/LinkedIn/IG/TikTok/FB/YT 海外社媒运营与 Reels/Shorts 3秒钩子评分及 4秒节拍剧本 | [`SKILL.md`](./skills/overseas-social-short-video/SKILL.md) |
-| **09** | `sales-client-negotiation` | B2B 外贸大客户谈判：战术共情、镜像4秒静默、Calibrated 提问、Ackerman 议价与开发信 | [`SKILL.md`](./skills/sales-client-negotiation/SKILL.md) |
-| **10** | `engineering-team-leadership` | 团队管理与工程领导力：数量-质量双指标、TRM 委派与 1:1、容量门禁 Sprint 与 OKR 级联 | [`SKILL.md`](./skills/engineering-team-leadership/SKILL.md) |
-| **11** | `hierarchical-kb-retriever` | 面向本地分层知识库、`data_structure.md` 与 PDF/Excel 的渐进检索 | [`SKILL.md`](./skills/hierarchical-kb-retriever/SKILL.md) |
-| **12** | `surgical-scope-editor` | 外科手术式零扩散局部精确改写协议 | [`SKILL.md`](./skills/surgical-scope-editor/SKILL.md) |
-| **13** | `autonomous-build-loop` | 四阶段工程执行闭环与禁用占位符完整交付准则 | [`SKILL.md`](./skills/autonomous-build-loop/SKILL.md) |
-| **14** | `grill-before-build` | 复杂架构动工前深度决策分支盘问与防返工排雷 | [`SKILL.md`](./skills/grill-before-build/SKILL.md) |
-| **15** | `script-engineering-tdd` | 写程序 TDD 红绿循环、根因先行排错、脚本防挂死编码规范与交付前新鲜实测门禁 | [`SKILL.md`](./skills/script-engineering-tdd/SKILL.md) |
+| **06** | `global-ads-social-algorithms` | Facebook/Meta Ads (`Andromeda+GEM`)、IG (`Sends Per Reach`)、TikTok 三层 SEO、LinkedIn `360Brew` 与 Google Ads `AI Max/PMax` 实时算法追更 | [`SKILL.md`](./skills/global-ads-social-algorithms/SKILL.md) |
+| **07** | `google-meta-ads-ops` | 谷歌 Ads 与 Meta/FB 全链路投流：否定词清单、QS/CTR/CVR/频次疲劳与杀停扩量判据 | [`SKILL.md`](./skills/google-meta-ads-ops/SKILL.md) |
+| **08** | `shopify-store-cro-growth` | Shopify 独立站建站提速、技术 SEO、五秒 CRO 漏斗与 Shopping/Meta/TikTok 投流闭环 | [`SKILL.md`](./skills/shopify-store-cro-growth/SKILL.md) |
+| **09** | `overseas-social-short-video` | X/LinkedIn/IG/TikTok/FB/YT 海外社媒运营与 Reels/Shorts 3秒钩子评分及 4秒节拍剧本 | [`SKILL.md`](./skills/overseas-social-short-video/SKILL.md) |
+| **10** | `sales-client-negotiation` | B2B 外贸大客户谈判：战术共情、镜像4秒静默、Calibrated 提问、Ackerman 议价与开发信 | [`SKILL.md`](./skills/sales-client-negotiation/SKILL.md) |
+| **11** | `engineering-team-leadership` | 团队管理与工程领导力：数量-质量双指标、TRM 委派与 1:1、容量门禁 Sprint 与 OKR 级联 | [`SKILL.md`](./skills/engineering-team-leadership/SKILL.md) |
+| **12** | `hierarchical-kb-retriever` | 面向本地分层知识库、`data_structure.md` 与 PDF/Excel 的渐进检索 | [`SKILL.md`](./skills/hierarchical-kb-retriever/SKILL.md) |
+| **13** | `surgical-scope-editor` | 外科手术式零扩散局部精确改写协议 | [`SKILL.md`](./skills/surgical-scope-editor/SKILL.md) |
+| **14** | `autonomous-build-loop` | 四阶段工程执行闭环与禁用占位符完整交付准则 | [`SKILL.md`](./skills/autonomous-build-loop/SKILL.md) |
+| **15** | `grill-before-build` | 复杂架构动工前深度决策分支盘问与防返工排雷 | [`SKILL.md`](./skills/grill-before-build/SKILL.md) |
+| **16** | `script-engineering-tdd` | 写程序 TDD 红绿循环、根因先行排错、脚本防挂死编码规范与交付前新鲜实测门禁 | [`SKILL.md`](./skills/script-engineering-tdd/SKILL.md) |
 | **名录** | `TOP_COMMUNITY_REPOS` | X 与 GitHub 实测高星开源技能大名录（精确星标与单行 `npx` 按需补充命令） | [`TOP_COMMUNITY_REPOS.md`](./TOP_COMMUNITY_REPOS.md) |
-| **追更** | `google-official-updates` | 谷歌官方状态仪表盘、搜索博客与上游高星仓库自动同步快照 | [`google-official-updates.md`](./skills/google-search-algorithm-guide/references/google-official-updates.md) |
+| **追更 1** | `google-official-updates` | 谷歌搜索官方状态仪表盘、搜索博客与上游高星仓库自动同步快照 | [`google-official-updates.md`](./skills/google-search-algorithm-guide/references/google-official-updates.md) |
+| **追更 2** | `platform-live-updates` | Facebook/Meta、Instagram、Google Ads 官方博客与 API、TikTok/LinkedIn 行业监测自动同步快照 | [`platform-live-updates.md`](./skills/global-ads-social-algorithms/references/platform-live-updates.md) |
 
-### 4. 终端每次拉新同步与“谷歌官方一更、账号自动跟进”机制
-- **云端全自动同步**：仓库内置 GitHub Actions 定期工作流（[`.github/workflows/sync-google-search-updates.yml`](./.github/workflows/sync-google-search-updates.yml)），每周自动直连谷歌官方状态数据、搜索中心博客以及关联高星仓库；只有在官方真发布新更新时才会自动生成新提交推送到你的账号 `main` 分支（无变化零噪点提交）。
-- **终端一键装/追新最新版**（每次开工前跑一句即可确保拿到谷歌最新规则）：
+### 4. 终端每次拉新同步与“六大平台官方一更、账号自动跟进”机制
+- **云端全自动同步**：仓库内置 GitHub Actions 定期工作流（[`.github/workflows/sync-platform-algorithms.yml`](./.github/workflows/sync-platform-algorithms.yml)），每周自动直连谷歌搜索官方状态仪表盘与博客、Google Ads 产品博客与 API 发布说明、Meta 工程博客与新闻室、Instagram 官方新闻专栏，并通过合规行业监测流追踪 TikTok / LinkedIn 最新变动；仅在上游有真实更新时自动提交至 `main` 分支（无变化零噪点提交）。
+- **终端一键装/追新最新版**（每次开工前跑一句即可确保拿到六大平台最新规则）：
 ```bash
-# 安装或覆盖更新全部技能（含最新谷歌搜索算法与官方动态）
+# 安装或覆盖更新全部技能（含谷歌搜索 + FB/IG/TikTok/LinkedIn/Google Ads 最新动态）
 npx skills add holz2022/agent-skills
 
-# 仅单独拉取或更新谷歌搜索算法中文指南
+# 仅单独拉取或更新谷歌搜索算法 / 全平台社媒与广告算法技能
 npx skills add holz2022/agent-skills --skill google-search-algorithm-guide
+npx skills add holz2022/agent-skills --skill global-ads-social-algorithms
 
-# 若你本地克隆了完整仓库，手动立刻触发本地同步脚本检查谷歌今日最新动态
-git pull && node scripts/sync_google_updates.mjs
+# 若你本地克隆了完整仓库，手动立刻触发全平台同步脚本检查今日最新动态
+git pull && node scripts/sync_all_algorithms.mjs
 ```
 
 ---

@@ -151,15 +151,16 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="kicker">[ STANDARD AGENT SKILLS REPOSITORY · 15 CORE SKILLS · AUTO-SYNCED ]</div>
-          <h1 class="hero-h1">把网页手搓戒律、谷歌官方算法追更、投流、独立站、谈客户与工程闭环装进同一座公开技能仓</h1>
+          <div class="kicker">[ STANDARD AGENT SKILLS REPOSITORY · 16 CORE SKILLS · AUTO-SYNCED ]</div>
+          <h1 class="hero-h1">把网页手搓戒律、六大平台实时算法追更、投流、独立站、谈客户与工程闭环装进同一座公开技能仓</h1>
           <p style="margin:0 0 1.75rem;color:var(--fx-muted);max-width:56ch;">
-            严格遵循开放式 SKILL.md 规范与市场索引清单，内置 GitHub Actions 定期同步谷歌搜索官方核心/反垃圾更新。既可终端一键拉新，也可直接单链喂给网页大模型。
+            严格遵循开放式 SKILL.md 规范与市场索引清单，内置 GitHub Actions 定期同步谷歌搜索、Google Ads、Meta/Facebook、Instagram、TikTok 与 LinkedIn 最新算法动态。既可终端一键拉新，也可直接单链喂给网页大模型。
           </p>
           <div style="display:flex;gap:0.7rem;flex-wrap:wrap;">
             <button type="button" class="btn btn-primary fx-pressable" data-copy="https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt">复制单链全能喂食网址</button>
             <button type="button" class="btn fx-pressable" data-copy="npx skills add holz2022/agent-skills">复制终端安装与追新命令</button>
-            <a class="btn fx-pressable" href="./skills/google-search-algorithm-guide/references/google-official-updates.md">谷歌官方更新追踪 &rarr;</a>
+            <a class="btn fx-pressable" href="./skills/google-search-algorithm-guide/references/google-official-updates.md">谷歌搜索更新追踪 &rarr;</a>
+            <a class="btn fx-pressable" href="./skills/global-ads-social-algorithms/references/platform-live-updates.md">全平台社媒/广告追踪 &rarr;</a>
             <a class="btn fx-pressable" href="./TOP_COMMUNITY_REPOS.md">全网高星开源名录 &rarr;</a>
           </div>
         </div>
@@ -169,9 +170,9 @@
             <span>INSTALL &amp; SYNC TERMINAL</span>
             <span class="ui-badge ui-badge-success">AUTO-SYNC</span>
           </div>
-          <pre class="ui-terminal-body"><code><span class="t-muted"># 1. 终端安装或一键拉取谷歌算法最新版</span>
+          <pre class="ui-terminal-body"><code><span class="t-muted"># 1. 终端安装或一键拉取六大平台算法最新版</span>
 $ npx skills add holz2022/agent-skills
-$ npx skills add holz2022/agent-skills --skill google-search-algorithm-guide
+$ npx skills add holz2022/agent-skills --skill global-ads-social-algorithms
 
 <span class="t-muted"># 2. 给任意网页 AI 发单一汇总网址</span>
 $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt</code></pre>
@@ -187,9 +188,9 @@ $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full
             <h2 style="font-size:var(--size-fluid-3);margin:0.35rem 0 0;letter-spacing:-0.02em;">已沉淀核心技能目录（按领域实时筛选）</h2>
           </div>
           <div class="filter-row" style="margin:0;">
-            <button type="button" class="btn" data-cat-btn="all" aria-pressed="true">全部 (15)</button>
+            <button type="button" class="btn" data-cat-btn="all" aria-pressed="true">全部 (16)</button>
             <button type="button" class="btn" data-cat-btn="web-craft" aria-pressed="false">前端手搓建站 (2)</button>
-            <button type="button" class="btn" data-cat-btn="seo-growth" aria-pressed="false">SEO 与广告投流 (4)</button>
+            <button type="button" class="btn" data-cat-btn="seo-growth" aria-pressed="false">SEO 与广告投流 (5)</button>
             <button type="button" class="btn" data-cat-btn="ecom-social" aria-pressed="false">独立站与社媒短视频 (2)</button>
             <button type="button" class="btn" data-cat-btn="sales-team" aria-pressed="false">谈客户与团队管理 (2)</button>
             <button type="button" class="btn" data-cat-btn="engineering" aria-pressed="false">脚本编程与工程护栏 (5)</button>
@@ -204,7 +205,7 @@ $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full
   <footer style="padding:2.25rem 0;font-size:0.84rem;color:var(--fx-muted);">
     <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
       <span>AGENT SKILLS REPO &middot; holz2022/agent-skills</span>
-      <span><a href="./llms-full.txt" style="color:inherit;">llms-full.txt</a> &middot; <a href="./skills/google-search-algorithm-guide/references/google-official-updates.md" style="color:inherit;">谷歌官方更新日志</a> &middot; <a href="./TOP_COMMUNITY_REPOS.md" style="color:inherit;">TOP_COMMUNITY_REPOS.md</a> &middot; <a href="./registry.json" style="color:inherit;">registry.json</a> &middot; <a href="./.claude-plugin/marketplace.json" style="color:inherit;">marketplace.json</a></span>
+      <span><a href="./llms-full.txt" style="color:inherit;">llms-full.txt</a> &middot; <a href="./skills/google-search-algorithm-guide/references/google-official-updates.md" style="color:inherit;">谷歌搜索更新日志</a> &middot; <a href="./skills/global-ads-social-algorithms/references/platform-live-updates.md" style="color:inherit;">全平台社媒/广告日志</a> &middot; <a href="./TOP_COMMUNITY_REPOS.md" style="color:inherit;">TOP_COMMUNITY_REPOS.md</a> &middot; <a href="./registry.json" style="color:inherit;">registry.json</a> &middot; <a href="./.claude-plugin/marketplace.json" style="color:inherit;">marketplace.json</a></span>
     </div>
   </footer>
 

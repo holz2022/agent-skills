@@ -1,6 +1,6 @@
 # 谷歌搜索官方更新追踪与上游技能动态（自动同步档）
 
-> **说明**：本文件由仓内自动化脚本 `scripts/sync_google_updates.mjs`（搭配云端定期工作流）从谷歌搜索官方接口直拉生成。内容仅依据上游官方事件变动而刷新，无上游新增时保持零噪点。
+> **说明**：本文件由仓内自动化脚本 `scripts/sync_all_algorithms.mjs`（搭配云端定期工作流）从谷歌搜索官方接口直拉生成。内容仅依据上游官方事件变动而刷新，无上游新增时保持零噪点。
 > - 最近官方排名事件日期：**2026-11-24**
 > - 最近官方博客文章日期：**2026-11-16**
 
@@ -52,13 +52,13 @@
 
 | 开源仓库 | 实时星标 | 最近提交日期 | 开源协议 |
 | :--- | :--- | :--- | :--- |
-| [`obra/superpowers`](https://github.com/obra/superpowers) | 328464 | 2026-11-28 | MIT |
-| [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 63059 | 2026-11-26 | MIT |
-| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 32918 | 2026-11-26 | MIT |
+| [`obra/superpowers`](https://github.com/obra/superpowers) | 328477 | 2026-11-28 | MIT |
+| [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 63060 | 2026-11-26 | MIT |
+| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 32923 | 2026-11-26 | MIT |
 | [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | 30598 | 2026-11-27 | MIT |
 | [`irinabuht12-oss/marketing-skills`](https://github.com/irinabuht12-oss/marketing-skills) | 8492 | 2026-10-27 | N/A |
-| [`nexscope-ai/eCommerce-Skills`](https://github.com/nexscope-ai/eCommerce-Skills) | 1556 | 2026-11-11 | MIT |
-| [`Jakeschincariol/instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) | 9924 | 2026-09-13 | MIT |
-| [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) | 7804 | 2026-09-16 | MIT |
+| [`nexscope-ai/eCommerce-Skills`](https://github.com/nexscope-ai/eCommerce-Skills) | 1557 | 2026-11-11 | MIT |
+| [`Jakeschincariol/instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) | 9927 | 2026-09-13 | MIT |
+| [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) | 7806 | 2026-09-16 | MIT |
 | [`wondelai/skills`](https://github.com/wondelai/skills) | 2807 | 2026-11-21 | MIT |
 | [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 35047 | 2026-11-20 | N/A |

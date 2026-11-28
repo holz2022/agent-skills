@@ -1,4 +1,4 @@
-name: Auto-Sync Google Search Updates & Upstream Skills
+name: Auto-Sync All Search & Social Platform Algorithms
 
 on:
   schedule:
@@ -21,22 +21,22 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Sync Google Search official status, blog RSS, and ranking guide
+      - name: Sync Google Search, Google Ads, Meta/Facebook, Instagram, TikTok & LinkedIn updates
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/sync_google_updates.mjs
+        run: node scripts/sync_all_algorithms.mjs
 
       - name: Validate repository manifests, YAML frontmatter, and relative links
         run: node scripts/validate_repo.mjs
 
-      - name: Commit and push only when real upstream updates occurred
+      - name: Commit and push only when upstream updates occurred
         run: |
           if [ -z "$(git status --porcelain)" ]; then
-            echo "No upstream Google Search or skill changes detected."
+            echo "No upstream Google Search, Ads, or social platform changes detected."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add skills/google-search-algorithm-guide/references/
-          git commit -m "chore(sync): auto-update official Google Search algorithm logs & upstream snapshots"
+          git add skills/google-search-algorithm-guide/references/ skills/global-ads-social-algorithms/references/
+          git commit -m "chore(sync): auto-update multi-platform algorithm logs & upstream snapshots"
           git push

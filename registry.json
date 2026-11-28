@@ -110,6 +110,13 @@
       "title": "写程序 TDD 闭环与脚本防坑实战",
       "summary": "先写失败测试后写实现、根因先行排错、脚本UTF-8/非交互防挂死/幂等落盘及交付前新鲜实测门禁。",
       "path": "skills/script-engineering-tdd/SKILL.md"
+    },
+    {
+      "name": "global-ads-social-algorithms",
+      "category": "seo-growth",
+      "title": "全平台社媒与付费广告实时算法全解",
+      "summary": "Facebook/Meta Ads Andromeda+GEM、Instagram Sends Per Reach、TikTok完播三层SEO、LinkedIn 360Brew、Google Ads AI Max/PMax，含官方实时追更机制。",
+      "path": "skills/global-ads-social-algorithms/SKILL.md"
     }
   ]
 }

@@ -151,14 +151,14 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="kicker">[ STANDARD AGENT SKILLS REPOSITORY · 16 CORE SKILLS · AUTO-SYNCED ]</div>
-          <h1 class="hero-h1">把网页手搓戒律、六大平台实时算法追更、投流、独立站、谈客户与工程闭环装进同一座公开技能仓</h1>
-          <p style="margin:0 0 1.75rem;color:var(--fx-muted);max-width:56ch;">
-            严格遵循开放式 SKILL.md 规范与市场索引清单，内置 GitHub Actions 定期同步谷歌搜索、Google Ads、Meta/Facebook、Instagram、TikTok 与 LinkedIn 最新算法动态。既可终端一键拉新，也可直接单链喂给网页大模型。
+          <div class="kicker">[ STANDARD AGENT SKILLS REPOSITORY · 78 PRACTICAL SKILLS · 5-PLATFORM &amp; AUTO-SYNCED ]</div>
+          <h1 class="hero-h1">把六大平台实时算法追更与 Codex / Antigravity / Kimi / WorkBuddy / Hermes 精选实用技能装进同一座公开云仓</h1>
+          <p style="margin:0 0 1.75rem;color:var(--fx-muted);max-width:58ch;">
+            严格遵循开放式 SKILL.md 规范与安全脱敏门禁，涵盖 16 项自研核心护栏 + 62 项跨平台去重精选运营/营销/设计/文档/开发技能，内置 GitHub Actions 每周两次自动追更六大平台官方与行业算法动态。
           </p>
           <div style="display:flex;gap:0.7rem;flex-wrap:wrap;">
             <button type="button" class="btn btn-primary fx-pressable" data-copy="https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt">复制单链全能喂食网址</button>
-            <button type="button" class="btn fx-pressable" data-copy="npx skills add holz2022/agent-skills">复制终端安装与追新命令</button>
+            <button type="button" class="btn fx-pressable" data-copy="npx skills add holz2022/agent-skills">复制终端全量安装命令</button>
             <a class="btn fx-pressable" href="./skills/google-search-algorithm-guide/references/google-official-updates.md">谷歌搜索更新追踪 &rarr;</a>
             <a class="btn fx-pressable" href="./skills/global-ads-social-algorithms/references/platform-live-updates.md">全平台社媒/广告追踪 &rarr;</a>
             <a class="btn fx-pressable" href="./TOP_COMMUNITY_REPOS.md">全网高星开源名录 &rarr;</a>
@@ -168,9 +168,9 @@
         <div class="ui-terminal">
           <div class="ui-terminal-bar">
             <span>INSTALL &amp; SYNC TERMINAL</span>
-            <span class="ui-badge ui-badge-success">AUTO-SYNC</span>
+            <span class="ui-badge ui-badge-success">78 SKILLS · AUTO-SYNC</span>
           </div>
-          <pre class="ui-terminal-body"><code><span class="t-muted"># 1. 终端安装或一键拉取六大平台算法最新版</span>
+          <pre class="ui-terminal-body"><code><span class="t-muted"># 1. 终端一键安装或覆盖更新全部 78 项实用技能</span>
 $ npx skills add holz2022/agent-skills
 $ npx skills add holz2022/agent-skills --skill global-ads-social-algorithms
 
@@ -182,19 +182,20 @@ $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full
 
     <section class="sec">
       <div class="wrap">
-        <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:1.25rem;">
           <div>
-            <div class="kicker">[ INSTALLED SKILL MODULES ]</div>
-            <h2 style="font-size:var(--size-fluid-3);margin:0.35rem 0 0;letter-spacing:-0.02em;">已沉淀核心技能目录（按领域实时筛选）</h2>
+            <div class="kicker">[ INSTALLED SKILL MODULES · SEARCH &amp; FILTER ]</div>
+            <h2 style="font-size:var(--size-fluid-3);margin:0.35rem 0 0;letter-spacing:-0.02em;">全库 78 项实用技能目录（支持分类与平台检索）</h2>
           </div>
-          <div class="filter-row" style="margin:0;">
-            <button type="button" class="btn" data-cat-btn="all" aria-pressed="true">全部 (16)</button>
-            <button type="button" class="btn" data-cat-btn="web-craft" aria-pressed="false">前端手搓建站 (2)</button>
-            <button type="button" class="btn" data-cat-btn="seo-growth" aria-pressed="false">SEO 与广告投流 (5)</button>
-            <button type="button" class="btn" data-cat-btn="ecom-social" aria-pressed="false">独立站与社媒短视频 (2)</button>
-            <button type="button" class="btn" data-cat-btn="sales-team" aria-pressed="false">谈客户与团队管理 (2)</button>
-            <button type="button" class="btn" data-cat-btn="engineering" aria-pressed="false">脚本编程与工程护栏 (5)</button>
-          </div>
+          <input id="skill-search" type="search" placeholder="搜索技能名、领域或平台（如 kimi / codex / cro / seo / pdf）..." aria-label="搜索技能" style="min-width:min(340px,100%);padding:0.5rem 0.85rem;border:1px solid var(--fx-hairline);background:var(--fx-surface);color:var(--fx-ink);border-radius:var(--fx-radius);font:inherit;font-size:0.86rem;" />
+        </div>
+        <div class="filter-row">
+          <button type="button" class="btn" data-cat-btn="all" aria-pressed="true">全部 (78)</button>
+          <button type="button" class="btn" data-cat-btn="web-craft" aria-pressed="false">前端手搓建站 (12)</button>
+          <button type="button" class="btn" data-cat-btn="seo-growth" aria-pressed="false">SEO 与广告投流 (16)</button>
+          <button type="button" class="btn" data-cat-btn="ecom-social" aria-pressed="false">独立站与社媒短视频 (22)</button>
+          <button type="button" class="btn" data-cat-btn="sales-team" aria-pressed="false">谈客户与团队管理 (9)</button>
+          <button type="button" class="btn" data-cat-btn="engineering" aria-pressed="false">脚本编程与工程护栏 (19)</button>
         </div>
 
         <div class="skills-grid" id="skills-grid"></div>
@@ -241,15 +242,17 @@ $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full
           'sales-team': '谈客户与团队管理',
           'engineering': '脚本编程与工程'
         };
+        const platsText = (arr) => (Array.isArray(arr) && arr.length ? arr.join(' · ') : 'core');
         grid.innerHTML = data.skills.map((s, idx) => `
-          <article class="skill-cell" data-cat="${s.category}">
+          <article class="skill-cell" data-cat="${s.category}" data-search="${[s.name, s.title, s.summary, ...(s.sourcePlatforms || ['core'])].join(' ').toLowerCase().replace(/"/g, '')}">
             <div>
               <div class="skill-top">
                 <span class="kicker">SKILL ${String(idx + 1).padStart(2, '0')} // ${s.name}</span>
                 <span class="ui-badge">${CAT_LABEL[s.category] || s.category}</span>
               </div>
-              <h3 style="margin:0.55rem 0 0.45rem;font-size:1.15rem;">${s.title}</h3>
-              <p style="margin:0;color:var(--fx-muted);font-size:0.92rem;">${s.summary}</p>
+              <h3 style="margin:0.55rem 0 0.35rem;font-size:1.12rem;">${s.title}</h3>
+              <div class="kicker" style="margin-bottom:0.45rem;opacity:0.8;">SOURCE: ${platsText(s.sourcePlatforms)}</div>
+              <p style="margin:0;color:var(--fx-muted);font-size:0.9rem;">${s.summary}</p>
             </div>
             <div class="skill-actions">
               <a class="btn fx-pressable" href="./${s.path}">查看指令原文</a>
@@ -267,13 +270,22 @@ $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full
         );
       });
 
+    let activeCat = 'all';
+    const applyFilters = () => {
+      const q = (document.getElementById('skill-search')?.value || '').trim().toLowerCase();
+      document.querySelectorAll('#skills-grid .skill-cell').forEach((cell) => {
+        const catOk = activeCat === 'all' || cell.getAttribute('data-cat') === activeCat;
+        const textOk = !q || (cell.getAttribute('data-search') || '').includes(q);
+        cell.hidden = !(catOk && textOk);
+      });
+    };
+
+    document.getElementById('skill-search')?.addEventListener('input', applyFilters);
     document.querySelectorAll('[data-cat-btn]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const cat = btn.getAttribute('data-cat-btn');
+        activeCat = btn.getAttribute('data-cat-btn');
         document.querySelectorAll('[data-cat-btn]').forEach((x) => x.setAttribute('aria-pressed', String(x === btn)));
-        document.querySelectorAll('#skills-grid .skill-cell').forEach((cell) => {
-          cell.hidden = cat !== 'all' && cell.getAttribute('data-cat') !== cat;
-        });
+        applyFilters();
       });
     });
   </script>

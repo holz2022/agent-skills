@@ -11,112 +11,827 @@
       "category": "web-craft",
       "title": "资深手搓级无 AI 味网页构建",
       "summary": "强制执行特效预算=1、去卡片盒排版、禁词熔断与实测数据写作，直接联动 web-design-sucaiku 素材库。",
-      "path": "skills/handcrafted-web-design/SKILL.md"
+      "path": "skills/handcrafted-web-design/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "standalone-ui-blocks",
       "category": "web-craft",
       "title": "高定独立网页组件积木",
       "summary": "制作不波及宿主页的独立组件：浏览器样机、拖拽对比滑块、物理 Dock、Grid 手风琴、定价双卡、正交剖面图。",
-      "path": "skills/standalone-ui-blocks/SKILL.md"
+      "path": "skills/standalone-ui-blocks/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "b2b-seo-authority-writer",
       "category": "seo-growth",
       "title": "B2B 工业级高权重内容系统",
       "summary": "三模式输出（深度博客 / PDP 规格页 / Pillar 枢纽页），前置检索、EEAT 与双语禁用词熔断拦截。",
-      "path": "skills/b2b-seo-authority-writer/SKILL.md"
+      "path": "skills/b2b-seo-authority-writer/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "semrush-fullstack-seo-audit",
       "category": "seo-growth",
       "title": "全栈搜索引擎优化与技术审计",
       "summary": "四维意图、关键词防蚕食重合检测、Topic Cluster DAG、Core Web Vitals 与 hreflang 国际化校验。",
-      "path": "skills/semrush-fullstack-seo-audit/SKILL.md"
+      "path": "skills/semrush-fullstack-seo-audit/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "google-search-algorithm-guide",
       "category": "seo-growth",
       "title": "谷歌搜索官方算法全解与自动追更",
       "summary": "17大活跃排名系统与已整合系统中文拆解、2025-2026反垃圾红线与AI搜索规则，含GitHub Actions自动同步官方更新机制。",
-      "path": "skills/google-search-algorithm-guide/SKILL.md"
+      "path": "skills/google-search-algorithm-guide/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "google-meta-ads-ops",
       "category": "seo-growth",
       "title": "谷歌 Ads 与 Meta/Facebook 实战投流",
       "summary": "搜索否定词防漏、QS>=7与CTR/CVR判据、Meta频次/CPM疲劳监测、CAPI EMQ>=6 及每日杀停扩量法则。",
-      "path": "skills/google-meta-ads-ops/SKILL.md"
+      "path": "skills/google-meta-ads-ops/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "shopify-store-cro-growth",
       "category": "ecom-social",
       "title": "Shopify 建站、CRO 转化与独立站投流",
       "summary": "主题性能与App熔断、Shopify爬虫与JSON-LD SEO、Baymard五秒转化漏斗、游客结账及Shopping/Meta/TikTok Feed闭环。",
-      "path": "skills/shopify-store-cro-growth/SKILL.md"
+      "path": "skills/shopify-store-cro-growth/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "overseas-social-short-video",
       "category": "ecom-social",
       "title": "海外社媒矩阵与高完播短视频剧本",
       "summary": "X/LinkedIn/IG/TikTok/FB/YT算法规则、Reels/Shorts 15-45s 黄金3秒钩子(>50分优选)、4秒节拍与9:16构图审查。",
-      "path": "skills/overseas-social-short-video/SKILL.md"
+      "path": "skills/overseas-social-short-video/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "sales-client-negotiation",
       "category": "sales-team",
       "title": "B2B 客户开发、议价谈判与成交异议",
       "summary": "战术共情、镜像4秒静默、指责预判审计、Calibrated How/What提问、Ackerman阶梯议价及零AI味冷开发信。",
-      "path": "skills/sales-client-negotiation/SKILL.md"
+      "path": "skills/sales-client-negotiation/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "engineering-team-leadership",
       "category": "sales-team",
       "title": "高产出研发团队管理与 Sprint/OKR 治理",
       "summary": "格鲁夫数量-质量双指标配对、TRM委派与1:1节奏、净容量Sprint算法、5-Why故障复盘及OKR级联规范。",
-      "path": "skills/engineering-team-leadership/SKILL.md"
+      "path": "skills/engineering-team-leadership/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "hierarchical-kb-retriever",
       "category": "engineering",
       "title": "分层知识库渐进式检索",
       "summary": "依托 data_structure.md 分层导航及 PDF/Excel 结构化预处理，精准查证而不塞爆上下文。",
-      "path": "skills/hierarchical-kb-retriever/SKILL.md"
+      "path": "skills/hierarchical-kb-retriever/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "surgical-scope-editor",
       "category": "engineering",
       "title": "外科手术式零扩散局部精改",
       "summary": "物理锁定变动范围与安全静止区，保留原有缩进与注释，严禁顺手重构无关文件。",
-      "path": "skills/surgical-scope-editor/SKILL.md"
+      "path": "skills/surgical-scope-editor/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "autonomous-build-loop",
       "category": "engineering",
       "title": "四阶段工程闭环与零省略输出",
       "summary": "侦查-原子方案-外科实施-命令自验闭环，严禁 TODO/占位符/残缺实现。",
-      "path": "skills/autonomous-build-loop/SKILL.md"
+      "path": "skills/autonomous-build-loop/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "grill-before-build",
       "category": "engineering",
       "title": "动工前架构盘问与边界排雷",
       "summary": "针对高风险架构改造进行决策分支盘问与边界对齐，避免写错方向。",
-      "path": "skills/grill-before-build/SKILL.md"
+      "path": "skills/grill-before-build/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "script-engineering-tdd",
       "category": "engineering",
       "title": "写程序 TDD 闭环与脚本防坑实战",
       "summary": "先写失败测试后写实现、根因先行排错、脚本UTF-8/非交互防挂死/幂等落盘及交付前新鲜实测门禁。",
-      "path": "skills/script-engineering-tdd/SKILL.md"
+      "path": "skills/script-engineering-tdd/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     },
     {
       "name": "global-ads-social-algorithms",
       "category": "seo-growth",
       "title": "全平台社媒与付费广告实时算法全解",
       "summary": "Facebook/Meta Ads Andromeda+GEM、Instagram Sends Per Reach、TikTok完播三层SEO、LinkedIn 360Brew、Google Ads AI Max/PMax，含官方实时追更机制。",
-      "path": "skills/global-ads-social-algorithms/SKILL.md"
+      "path": "skills/global-ads-social-algorithms/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
+    },
+    {
+      "name": "seo-audit",
+      "category": "seo-growth",
+      "title": "站点技术与页面 SEO 诊断审计",
+      "summary": "系统排查技术收录、索引阻塞、On-Page 元信息、内链与内容质量短板，输出优先级修复清单。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/seo-audit/SKILL.md"
+    },
+    {
+      "name": "programmatic-seo",
+      "category": "seo-growth",
+      "title": "规模化程序化 SEO (pSEO) 架构指南",
+      "summary": "用数据模板批量构建高价值长尾着陆页，配套唯一数据密度与反薄内容红线。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/programmatic-seo/SKILL.md"
+    },
+    {
+      "name": "schema-markup",
+      "category": "seo-growth",
+      "title": "JSON-LD 结构化数据生成与校验",
+      "summary": "为产品、FAQ、组织、文章、评价等页面生成规范 JSON-LD 标记以争取富媒体摘要与 AI 实体识别。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/schema-markup/SKILL.md"
+    },
+    {
+      "name": "competitor-alternatives",
+      "category": "seo-growth",
+      "title": "竞品对比页与 Alternative 着陆页打法",
+      "summary": "打造高转化「XX vs YY」与「XX 替代方案」SEO 承接页，精准截流高意向决策词。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/competitor-alternatives/SKILL.md"
+    },
+    {
+      "name": "paid-ads",
+      "category": "seo-growth",
+      "title": "跨平台付费广告投放策略框架",
+      "summary": "覆盖 Google/Meta/LinkedIn/TikTok 付费获客的账户结构、受众分层、创意测试与出价优化。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/paid-ads/SKILL.md"
+    },
+    {
+      "name": "analytics-tracking",
+      "category": "seo-growth",
+      "title": "GA4 / GTM / UTM 埋点与转化归因审计",
+      "summary": "规划事件命名体系、转化追踪、UTM 口径规范与归因排错，确保投流数据可信。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/analytics-tracking/SKILL.md"
+    },
+    {
+      "name": "ab-test-setup",
+      "category": "seo-growth",
+      "title": "增长实验与 A/B 测试科学设计",
+      "summary": "定义假设、最小可检测效应、样本量与分流门禁，避免过早下结论导致假阳性优化。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/ab-test-setup/SKILL.md"
+    },
+    {
+      "name": "competitive-ads-extractor",
+      "category": "seo-growth",
+      "title": "竞品广告库素材拆解与提炼",
+      "summary": "从 Facebook/LinkedIn Ad Library 提取竞品长跑广告，拆解钩子、卖点、CTA 与创意套路。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/competitive-ads-extractor/SKILL.md"
+    },
+    {
+      "name": "geo-enhancement-planning",
+      "category": "seo-growth",
+      "title": "GEO 生成式引擎优化（AI 搜索引用）规划",
+      "summary": "面向 AI 回答引用的单站/多站实体事实卡、AI 意图挖掘、页面蓝图与引用率监测方案。",
+      "sourcePlatforms": [
+        "hermes"
+      ],
+      "path": "skills/geo-enhancement-planning/SKILL.md"
+    },
+    {
+      "name": "seo-research-master",
+      "category": "seo-growth",
+      "title": "SEO 关键词调研、难度评估与内容机会挖掘",
+      "summary": "系统挖掘目标赛道核心词与长尾缺口、评估竞争难度并输出数据驱动的内容排期策略。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes"
+      ],
+      "path": "skills/seo-research-master/SKILL.md"
+    },
+    {
+      "name": "b2b-competitor-channel-mapping",
+      "category": "seo-growth",
+      "title": "B2B 竞品全渠道线上布局对比审计",
+      "summary": "按 T0/T1/T2 梯度核查竞品官网、社媒、目录与 PR 渠道真实占位，定位自身获客缺口。",
+      "sourcePlatforms": [
+        "hermes"
+      ],
+      "path": "skills/b2b-competitor-channel-mapping/SKILL.md"
+    },
+    {
+      "name": "page-cro",
+      "category": "ecom-social",
+      "title": "营销页 / 首页 / 定价页 CRO 转化优化",
+      "summary": "按首屏价值主张、信任背书、异议化解与 CTA 摩擦逐层诊断，提升访客询盘或下单转化率。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/page-cro/SKILL.md"
+    },
+    {
+      "name": "form-cro",
+      "category": "ecom-social",
+      "title": "询盘与线索表单防流失优化",
+      "summary": "压缩字段阻力、设计分步微承诺与错误反馈，显著提升线索提交完成率。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/form-cro/SKILL.md"
+    },
+    {
+      "name": "copywriting",
+      "category": "ecom-social",
+      "title": "高转化营销文案与页面说服力撰写",
+      "summary": "适用于首页、落地页、产品页与活动页的清晰说服框架，突出具体收益而非空洞形容词。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/copywriting/SKILL.md"
+    },
+    {
+      "name": "copy-editing",
+      "category": "ecom-social",
+      "title": "七遍法营销文案精修与降噪提纯",
+      "summary": "从清晰度、说服力、具体证据、节奏与口语感七轮审查改写既有营销文案。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/copy-editing/SKILL.md"
+    },
+    {
+      "name": "humanizer",
+      "category": "ecom-social",
+      "title": "去除 AI 写作腔与自然人声改写",
+      "summary": "基于维基 AI 写作特征清单精准清理空洞修辞、套路三段式与高频 AI 词，还原真实专业口吻。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/humanizer/SKILL.md"
+    },
+    {
+      "name": "marketing-psychology",
+      "category": "ecom-social",
+      "title": "70+ 行为心理学与营销转化心智模型",
+      "summary": "把损失厌恶、锚定效应、社会认同、稀缺性等实证心理学原则落地到页面、定价与转化漏斗。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/marketing-psychology/SKILL.md"
+    },
+    {
+      "name": "marketing-ideas",
+      "category": "ecom-social",
+      "title": "139 条可落地营销增长点子库",
+      "summary": "按获客阶段与预算检索经过验证的增长战术，快速突破自然流与投放瓶颈。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/marketing-ideas/SKILL.md"
+    },
+    {
+      "name": "marketing-content-localization",
+      "category": "ecom-social",
+      "title": "出海营销文案跨语种本地化与文化风险审校",
+      "summary": "将广告、社媒、邮件与落地页深度本地化改编，含回译校验、术语统一与文化踩雷检查。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/marketing-content-localization/SKILL.md"
+    },
+    {
+      "name": "social-content",
+      "category": "ecom-social",
+      "title": "多平台社媒内容排期与一鱼多吃复用",
+      "summary": "针对 LinkedIn / X / IG / TikTok / YouTube 定制原生内容模板、钩子与跨平台内容拆条。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/social-content/SKILL.md"
+    },
+    {
+      "name": "x-longform-post",
+      "category": "ecom-social",
+      "title": "X (Twitter) 创始人视角长文与爆款 Thread",
+      "summary": "撰写高留存、高转发的英文/双语 X 长文与串推，避免营销硬广感。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/x-longform-post/SKILL.md"
+    },
+    {
+      "name": "email-sequence",
+      "category": "ecom-social",
+      "title": "自动化培育邮件、复购与唤醒序列设计",
+      "summary": "设计欢迎序列、线索培育、弃购挽回与老客复购邮件流，提升邮件打开与回复率。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/email-sequence/SKILL.md"
+    },
+    {
+      "name": "pricing-strategy",
+      "category": "ecom-social",
+      "title": "定价阶梯、打包策略与毛利锚定",
+      "summary": "基于价值度量与价格心理设计分层套餐与对比锚点，提高客单价与成交转化。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/pricing-strategy/SKILL.md"
+    },
+    {
+      "name": "launch-strategy",
+      "category": "ecom-social",
+      "title": "新品发布与活动冷启动全周期打法",
+      "summary": "分阶段编排预热蓄水、首发引爆与长尾复盘，放大新品与大促势能。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/launch-strategy/SKILL.md"
+    },
+    {
+      "name": "content-ops",
+      "category": "ecom-social",
+      "title": "内容运营评分、诊断与多轮迭代引擎",
+      "summary": "用结构化评委维度给内容与运营策略打分并自动多轮优化至达标线。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/content-ops/SKILL.md"
+    },
+    {
+      "name": "conversion-ops",
+      "category": "ecom-social",
+      "title": "落地页转化打分与调研数据转线索引擎",
+      "summary": "用量化 CRO 框架评估落地页短板，并将用户调研结果转化为高意向跟进动作。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/conversion-ops/SKILL.md"
+    },
+    {
+      "name": "shopify-admin-api",
+      "category": "ecom-social",
+      "title": "Shopify Admin API 商品/订单/库存自动化",
+      "summary": "通过标准 Shopify Admin REST API 批量读写商品、订单、库存、履约与退款数据。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/shopify-admin-api/SKILL.md"
+    },
+    {
+      "name": "clipcat",
+      "category": "ecom-social",
+      "title": "TikTok Shop 带货短视频全流程脚本与制作",
+      "summary": "面向 TikTok Shop 电商卖家的选品卖点提炼、爆款带货脚本、分镜与成片工作流。",
+      "sourcePlatforms": [
+        "codex"
+      ],
+      "path": "skills/clipcat/SKILL.md"
+    },
+    {
+      "name": "ecomseer",
+      "category": "ecom-social",
+      "title": "TikTok Shop 选品趋势与爆品数据分析",
+      "summary": "检索类目热销商品、拆解趋势爆品与达人带货表现，辅助跨境选品与运营决策。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/ecomseer/SKILL.md"
+    },
+    {
+      "name": "admapix",
+      "category": "ecom-social",
+      "title": "全球广告创意情报与投放竞品分析",
+      "summary": "检索热门广告素材、分析竞品投放趋势与榜单排名，快速提炼高转化素材灵感。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/admapix/SKILL.md"
+    },
+    {
+      "name": "youtube-content",
+      "category": "ecom-social",
+      "title": "YouTube 视频字幕转深度摘要与多渠道图文",
+      "summary": "将长视频字幕快速提炼为结构化笔记、社媒串推与 SEO 博客草稿，实现内容复用。",
+      "sourcePlatforms": [
+        "hermes"
+      ],
+      "path": "skills/youtube-content/SKILL.md"
+    },
+    {
+      "name": "lead-research-assistant",
+      "category": "sales-team",
+      "title": "B2B 理想客户画像 (ICP) 与潜客背调",
+      "summary": "分析目标市场并挖掘高匹配潜客公司、关键痛点、决策链与破冰切入点。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/lead-research-assistant/SKILL.md"
+    },
+    {
+      "name": "market-researcher",
+      "category": "sales-team",
+      "title": "行业市场规模、竞品格局与买家行为深研",
+      "summary": "输出结构化市场分析、竞争矩阵与需求洞察，支撑出海选品与营销战略决策。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/market-researcher/SKILL.md"
+    },
+    {
+      "name": "rfq-response",
+      "category": "sales-team",
+      "title": "B2B 外贸询盘 (RFQ) 专业英文报价回复框架",
+      "summary": "六步法拆解规格书缺口、认证/电力/冷机与交期 FOB 澄清邮件模板（避免首封盲目报低价）。",
+      "sourcePlatforms": [
+        "hermes"
+      ],
+      "path": "skills/rfq-response/SKILL.md"
+    },
+    {
+      "name": "support-script-sop",
+      "category": "sales-team",
+      "title": "售前客服话术与售后异常处理 SOP",
+      "summary": "标准化客诉降级、发货延迟、退换赔付等高频沟通话术与升级处理流程。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/support-script-sop/SKILL.md"
+    },
+    {
+      "name": "fanyi-bendi",
+      "category": "sales-team",
+      "title": "专业中英商务/技术文档翻译与术语库对齐",
+      "summary": "保证外贸规格书、合同与营销材料在中英互译时的术语统一、行业地道度与格式保真。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/fanyi-bendi/SKILL.md"
+    },
+    {
+      "name": "meeting-action-items",
+      "category": "sales-team",
+      "title": "会议纪要转带责任人与截止日的行动清单",
+      "summary": "从杂乱会议记录中提炼已拍板结论、责任人、DDL 与待跟进工单，杜绝会后烂尾。",
+      "sourcePlatforms": [
+        "hermes"
+      ],
+      "path": "skills/meeting-action-items/SKILL.md"
+    },
+    {
+      "name": "weekly-review-planning",
+      "category": "sales-team",
+      "title": "团队与个人每周复盘及下周聚焦规划",
+      "summary": "每周固定盘点承诺兑现、卡点项目清理与下周核心 3 件事排期。",
+      "sourcePlatforms": [
+        "hermes"
+      ],
+      "path": "skills/weekly-review-planning/SKILL.md"
+    },
+    {
+      "name": "design-taste-frontend",
+      "category": "web-craft",
+      "title": "反 AI 模板味的高定前端设计总纲",
+      "summary": "从简报推导专属视觉方向，严格执行排版、比例、质感与交互自检，杜绝千篇一律模板感。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "hermes"
+      ],
+      "path": "skills/design-taste-frontend/SKILL.md"
+    },
+    {
+      "name": "emil-design-eng",
+      "category": "web-craft",
+      "title": "Emil Kowalski 级界面抛光与微交互哲学",
+      "summary": "聚焦组件手感、自然过渡曲线、阻断恢复与看不见的细节打磨，让软件质感跃升。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "hermes"
+      ],
+      "path": "skills/emil-design-eng/SKILL.md"
+    },
+    {
+      "name": "apple-design",
+      "category": "web-craft",
+      "title": "Apple 级物理弹簧动效、手势与材质排版",
+      "summary": "把弹簧物理、可打断拖拽、光学字号、层次材质与克制反馈系统化落到 Web 界面。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "hermes"
+      ],
+      "path": "skills/apple-design/SKILL.md"
+    },
+    {
+      "name": "frontend-design",
+      "category": "web-craft",
+      "title": "高辨识度前端视觉方向与界面设计规范",
+      "summary": "构建新页面或改造旧 UI 时明确审美方向、字体配对与空间节奏，避开默认组件平庸感。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/frontend-design/SKILL.md"
+    },
+    {
+      "name": "redesign-existing-projects",
+      "category": "web-craft",
+      "title": "存量网站审计与高端视觉重构协议",
+      "summary": "先审计现有站点痛点与 AI 味元素，在不破坏原功能的前提下系统升级至设计工作室水准。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "hermes"
+      ],
+      "path": "skills/redesign-existing-projects/SKILL.md"
+    },
+    {
+      "name": "animate",
+      "category": "web-craft",
+      "title": "从零构建网页交互动效的决策顺序手册",
+      "summary": "明确何时该动、何时不该动及参数选型，避免生硬浮夸动画拖累首屏与转化。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "hermes"
+      ],
+      "path": "skills/animate/SKILL.md"
+    },
+    {
+      "name": "banner-design",
+      "category": "web-craft",
+      "title": "社媒、广告投放图与官网 Hero Banner 设计",
+      "summary": "统一多尺寸广告图、社媒封面与首屏横幅的视觉重心、安全边距与高可读文字层级。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "hermes"
+      ],
+      "path": "skills/banner-design/SKILL.md"
+    },
+    {
+      "name": "beautiful-article",
+      "category": "web-craft",
+      "title": "单文件杂志级离线精致网页文章编排",
+      "summary": "将网页、PDF、Word 或零散素材编辑排版为可离线打开与分享的高审美单文件 HTML 长文。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "hermes"
+      ],
+      "path": "skills/beautiful-article/SKILL.md"
+    },
+    {
+      "name": "kimi-design",
+      "category": "web-craft",
+      "title": "信息图、社媒海报与视觉资产设计（Kimi）",
+      "summary": "面向信息图、社媒宣传海报与品牌展示素材的版式构图、配色与视觉资产生成规范。",
+      "sourcePlatforms": [
+        "kimi"
+      ],
+      "path": "skills/kimi-design/SKILL.md"
+    },
+    {
+      "name": "pptx-surgical",
+      "category": "web-craft",
+      "title": "既有 PPTX 精确局部手术级改页（Kimi）",
+      "summary": "只改点名的幻灯片页面，其余母版、加载项、图表与样式逐字节保真，绝不炸毁原模板。",
+      "sourcePlatforms": [
+        "kimi"
+      ],
+      "path": "skills/pptx-surgical/SKILL.md"
+    },
+    {
+      "name": "deep-research",
+      "category": "engineering",
+      "title": "证据驱动的多步骤深度研究报告闭环",
+      "summary": "系统拆解研究问题、多源交叉验证事实并输出带完整引证的高信噪比深度研报。",
+      "sourcePlatforms": [
+        "kimi",
+        "workbuddy"
+      ],
+      "path": "skills/deep-research/SKILL.md"
+    },
+    {
+      "name": "grounded-citations",
+      "category": "engineering",
+      "title": "严格可核验引证与反幻觉写作协议",
+      "summary": "强制每条关键事实与数据绑定可查证信源，标明不确定项，防止 AI 编造数据。",
+      "sourcePlatforms": [
+        "hermes"
+      ],
+      "path": "skills/grounded-citations/SKILL.md"
+    },
+    {
+      "name": "web-scraper",
+      "category": "engineering",
+      "title": "多策略级联网页采集与内容结构化提取",
+      "summary": "按静态请求、无头渲染与结构解析分级采集网页数据，兼顾速度与稳定性。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/web-scraper/SKILL.md"
+    },
+    {
+      "name": "blocked-page-recovery",
+      "category": "engineering",
+      "title": "网页抓取 403/429/WAF 阻断合规排查指南",
+      "summary": "当正常抓取遇到限流、状态码拒绝或结构变动时的系统诊断与合规备用路径。",
+      "sourcePlatforms": [
+        "hermes"
+      ],
+      "path": "skills/blocked-page-recovery/SKILL.md"
+    },
+    {
+      "name": "web-content-fetcher",
+      "category": "engineering",
+      "title": "网页正文转 Markdown 稳定提取工具链",
+      "summary": "在常规抓取受限时通过 r.jina.ai / markdown.new / defuddle.md 稳定获取干净正文。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes"
+      ],
+      "path": "skills/web-content-fetcher/SKILL.md"
+    },
+    {
+      "name": "xlsx",
+      "category": "engineering",
+      "title": "Excel 电子表格建模、公式与数据清洗",
+      "summary": "创建、读写、清洗和格式化 .xlsx 报表，保障动态公式、数字格式与汇总零误差。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/xlsx/SKILL.md"
+    },
+    {
+      "name": "pdf",
+      "category": "engineering",
+      "title": "PDF 文本/表格提取、合并拆分与 OCR 工具箱",
+      "summary": "全链路处理 PDF 解析、表格抽取、合并旋转、表单填充及扫描件 OCR 识别。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes"
+      ],
+      "path": "skills/pdf/SKILL.md"
+    },
+    {
+      "name": "docx",
+      "category": "engineering",
+      "title": "Word 文档 (.docx) 结构化生成与修订处理",
+      "summary": "精准创建、解析与修改带样式、表格、页眉页脚和修订批注的正式 Word 文档。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/docx/SKILL.md"
+    },
+    {
+      "name": "pptx",
+      "category": "engineering",
+      "title": "PPTX 演示文稿程序化制作与版式质检",
+      "summary": "从结构大纲生成可编辑 .pptx 幻灯片并做图文溢出与对齐自检。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/pptx/SKILL.md"
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "category": "engineering",
+      "title": "Vercel 官方 React / Next.js 性能最佳实践",
+      "summary": "覆盖消除请求瀑布流、包体瘦身、服务端渲染与重渲染优化的 70+ 条工程守则。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes"
+      ],
+      "path": "skills/vercel-react-best-practices/SKILL.md"
+    },
+    {
+      "name": "cloudflare-worker-builder",
+      "category": "engineering",
+      "title": "Cloudflare Workers / Pages 边缘应用构建部署",
+      "summary": "使用 Hono 路由、Vite 与静态资源快速搭建并部署低延迟 Cloudflare Workers 服务。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/cloudflare-worker-builder/SKILL.md"
+    },
+    {
+      "name": "prompt-engineering-expert",
+      "category": "engineering",
+      "title": "高级提示词工程与系统指令调优专家",
+      "summary": "设计高稳定性 System Prompt、评估指标与迭代框架，显著降低模型输出返工率。",
+      "sourcePlatforms": [
+        "workbuddy"
+      ],
+      "path": "skills/prompt-engineering-expert/SKILL.md"
+    },
+    {
+      "name": "skill-vetter",
+      "category": "engineering",
+      "title": "第三方 AI Skill 安装前安全红旗审查门禁",
+      "summary": "安装社区技能前逐项排查越权权限、暗链外传、危险命令与注入风险，守住终端安全。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "workbuddy"
+      ],
+      "path": "skills/skill-vetter/SKILL.md"
+    },
+    {
+      "name": "skill-creator",
+      "category": "engineering",
+      "title": "高质量 AI Skill 编写、评测与迭代规范",
+      "summary": "指导从零沉淀团队专属 SKILL.md、设计触发描述、跑基准评测与持续打磨性能。",
+      "sourcePlatforms": [
+        "antigravity",
+        "hermes",
+        "kimi",
+        "workbuddy"
+      ],
+      "path": "skills/skill-creator/SKILL.md"
     }
   ]
 }

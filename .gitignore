@@ -1,0 +1,18 @@
+# OS & IDE cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Node / local cache
+__pycache__/
+*.pyc
+node_modules/
+
+# Secrets & private credentials (NEVER publish)
+*.env
+.env.*
+*service-account*.json
+*secret*
+*credential*
+*.key
+*.pem

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-CN" data-archetype="swiss-print">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人 AI 智能体技能军火库 · holz2022/agent-skills</title>
+  <!-- 直接复用刚刚部署的公开网页设计素材库零依赖底座 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/holz2022/web-design-sucaiku@main/snippets/design-tokens.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/holz2022/web-design-sucaiku@main/snippets/modern-css-fx.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/holz2022/web-design-sucaiku@main/snippets/ui-components.css" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-humanist);
+      background-color: var(--fx-bg);
+      color: var(--fx-ink);
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 220ms ease, color 220ms ease;
+    }
+    :focus-visible { outline: 2px solid var(--fx-accent); outline-offset: 3px; }
+    .wrap { width: min(1160px, 100% - 2.5rem); margin-inline: auto; }
+    .mono { font-family: var(--font-mono-tech); font-variant-numeric: tabular-nums; }
+    .kicker {
+      font-family: var(--font-mono-tech);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--fx-muted);
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--fx-bg) 90%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--fx-hairline);
+    }
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9rem 0;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--fx-hairline);
+      background: var(--fx-surface);
+      color: var(--fx-ink);
+      padding: 0.42rem 0.9rem;
+      border-radius: var(--fx-radius);
+      font: inherit;
+      font-size: 0.82rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn[aria-pressed="true"],
+    .btn-primary {
+      background: var(--fx-accent);
+      border-color: var(--fx-accent);
+      color: #ffffff;
+    }
+
+    .hero {
+      padding: clamp(3.5rem, 8vw, 6.5rem) 0 clamp(2.5rem, 5vw, 4rem);
+      border-bottom: 1px solid var(--fx-hairline);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: end;
+    }
+    .hero-h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.6rem);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      margin: 0.65rem 0 1.25rem;
+    }
+
+    .sec {
+      padding: clamp(3rem, 6vw, 4.75rem) 0;
+      border-bottom: 1px solid var(--fx-hairline);
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Architectural 1px exposed grid for skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--fx-hairline);
+      border: 1px solid var(--fx-hairline);
+    }
+    .skill-cell {
+      background: var(--fx-bg);
+      padding: 1.65rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .skill-cell[hidden] { display: none; }
+    .skill-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+    .skill-actions {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--fx-hairline);
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .skills-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div style="font-weight:700;font-size:0.94rem;display:flex;align-items:center;gap:0.6rem;">
+        <span style="width:8px;height:8px;background:var(--fx-accent);display:inline-block;"></span>
+        <span>AGENT SKILLS HUB // holz2022</span>
+      </div>
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
+        <button type="button" class="btn fx-pressable" data-skin="swiss-print" aria-pressed="true">纸感工业白</button>
+        <button type="button" class="btn fx-pressable" data-skin="dark-studio" aria-pressed="false">暖黑工作室</button>
+        <button type="button" class="btn fx-pressable" data-skin="forest-atelier" aria-pressed="false">深林哑金</button>
+        <a href="https://holz2022.github.io/web-design-sucaiku/" class="btn fx-pressable" target="_blank" rel="noopener">前往网页素材展厅 &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="kicker">[ STANDARD AGENT SKILLS REPOSITORY · 8 CORE SKILLS ]</div>
+          <h1 class="hero-h1">把网页手搓戒律、B2B 搜索增长与工程工作流装进同一座公开技能仓</h1>
+          <p style="margin:0 0 1.75rem;color:var(--fx-muted);max-width:56ch;">
+            严格遵循开放式 SKILL.md 规范与市场索引清单。既可用包管理命令行一键安装到任意编程助手，也可直接把单链全能手册喂给普通网页对话大模型。
+          </p>
+          <div style="display:flex;gap:0.7rem;flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary fx-pressable" data-copy="https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt">复制单链全能喂食网址</button>
+            <button type="button" class="btn fx-pressable" data-copy="npx skills add holz2022/agent-skills">复制一键安装命令</button>
+          </div>
+        </div>
+
+        <div class="ui-terminal">
+          <div class="ui-terminal-bar">
+            <span>INSTALL &amp; SYNC TERMINAL</span>
+            <span class="ui-badge ui-badge-success">PUBLIC</span>
+          </div>
+          <pre class="ui-terminal-body"><code><span class="t-muted"># 1. 编程助手一键拉取全库技能</span>
+$ npx skills add holz2022/agent-skills
+
+<span class="t-muted"># 2. 给任意网页 AI 发单一汇总网址</span>
+$ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;">
+          <div>
+            <div class="kicker">[ INSTALLED SKILL MODULES ]</div>
+            <h2 style="font-size:var(--size-fluid-3);margin:0.35rem 0 0;letter-spacing:-0.02em;">已沉淀核心技能目录（按领域实时筛选）</h2>
+          </div>
+          <div class="filter-row" style="margin:0;">
+            <button type="button" class="btn" data-cat-btn="all" aria-pressed="true">全部 (8)</button>
+            <button type="button" class="btn" data-cat-btn="web-craft" aria-pressed="false">前端手搓设计 (2)</button>
+            <button type="button" class="btn" data-cat-btn="seo-growth" aria-pressed="false">商业搜索增长 (2)</button>
+            <button type="button" class="btn" data-cat-btn="engineering" aria-pressed="false">检索与工程护栏 (4)</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer style="padding:2.25rem 0;font-size:0.84rem;color:var(--fx-muted);">
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+      <span>AGENT SKILLS REPO &middot; holz2022/agent-skills</span>
+      <span><a href="./llms-full.txt" style="color:inherit;">llms-full.txt</a> &middot; <a href="./registry.json" style="color:inherit;">registry.json</a> &middot; <a href="./.claude-plugin/marketplace.json" style="color:inherit;">marketplace.json</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const RAW_BASE = 'https://raw.githubusercontent.com/holz2022/agent-skills/main/';
+    const copyWithFeedback = (btn, val) => {
+      const old = btn.textContent;
+      navigator.clipboard?.writeText(val).catch(() => {});
+      btn.textContent = '已复制';
+      setTimeout(() => { btn.textContent = old; }, 1400);
+    };
+
+    document.querySelectorAll('[data-copy]').forEach((b) => {
+      b.addEventListener('click', () => copyWithFeedback(b, b.getAttribute('data-copy')));
+    });
+
+    document.querySelectorAll('[data-skin]').forEach((b) => {
+      b.addEventListener('click', () => {
+        document.documentElement.setAttribute('data-archetype', b.getAttribute('data-skin'));
+        document.querySelectorAll('[data-skin]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      });
+    });
+
+    fetch('./registry.json')
+      .then((r) => r.json())
+      .then((data) => {
+        const grid = document.getElementById('skills-grid');
+        if (!grid || !Array.isArray(data.skills)) return;
+        grid.innerHTML = data.skills.map((s, idx) => `
+          <article class="skill-cell" data-cat="${s.category}">
+            <div>
+              <div class="skill-top">
+                <span class="kicker">SKILL 0${idx + 1} // ${s.name}</span>
+                <span class="ui-badge">${s.category}</span>
+              </div>
+              <h3 style="margin:0.55rem 0 0.45rem;font-size:1.15rem;">${s.title}</h3>
+              <p style="margin:0;color:var(--fx-muted);font-size:0.92rem;">${s.summary}</p>
+            </div>
+            <div class="skill-actions">
+              <a class="btn fx-pressable" href="./${s.path}">查看指令原文</a>
+              <button type="button" class="btn fx-pressable" data-skill-url="${RAW_BASE}${s.path}">复制直连地址</button>
+              <button type="button" class="btn fx-pressable" data-skill-cli="npx skills add holz2022/agent-skills --skill ${s.name}">复制安装命令</button>
+            </div>
+          </article>
+        `).join('');
+
+        grid.querySelectorAll('[data-skill-url]').forEach((b) =>
+          b.addEventListener('click', () => copyWithFeedback(b, b.getAttribute('data-skill-url')))
+        );
+        grid.querySelectorAll('[data-skill-cli]').forEach((b) =>
+          b.addEventListener('click', () => copyWithFeedback(b, b.getAttribute('data-skill-cli')))
+        );
+      });
+
+    document.querySelectorAll('[data-cat-btn]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const cat = btn.getAttribute('data-cat-btn');
+        document.querySelectorAll('[data-cat-btn]').forEach((x) => x.setAttribute('aria-pressed', String(x === btn)));
+        document.querySelectorAll('#skills-grid .skill-cell').forEach((cell) => {
+          cell.hidden = cat !== 'all' && cell.getAttribute('data-cat') !== cat;
+        });
+      });
+    });
+  </script>
+</body>
+</html>

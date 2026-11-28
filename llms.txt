@@ -1,0 +1,20 @@
+# Personal AI Agent Skills Library (`holz2022/agent-skills`)
+> Repo: https://github.com/holz2022/agent-skills
+> Interactive Hub: https://holz2022.github.io/agent-skills/
+> Raw Base: https://raw.githubusercontent.com/holz2022/agent-skills/main/
+> Companion Design Library: https://github.com/holz2022/web-design-sucaiku
+
+## Single-URL Digest & Machine Index
+- [llms-full.txt](./llms-full.txt): Single-URL complete manual containing all 8 skills, trigger conditions, execution rules, and sync conventions.
+- [registry.json](./registry.json): Machine-readable JSON catalog of all skills, categories, and Raw SKILL.md endpoints.
+- [README.md](./README.md): Multi-platform installation (`npx skills add`, plugin marketplace, URL fetch) and guide for syncing new skills.
+
+## Installed Skills (`skills/*/SKILL.md`)
+- [skills/handcrafted-web-design/SKILL.md](./skills/handcrafted-web-design/SKILL.md): Senior handcrafted non-AI web design workflow paired with `holz2022/web-design-sucaiku`.
+- [skills/standalone-ui-blocks/SKILL.md](./skills/standalone-ui-blocks/SKILL.md): Isolated high-craft standalone UI components without touching host site pages.
+- [skills/b2b-seo-authority-writer/SKILL.md](./skills/b2b-seo-authority-writer/SKILL.md): B2B industrial/engineering SEO content system (Blog / PDP / Pillar modes + EEAT + anti-AI cliché firewall).
+- [skills/semrush-fullstack-seo-audit/SKILL.md](./skills/semrush-fullstack-seo-audit/SKILL.md): Fullstack SEO strategy, cannibalization threshold guard, Topic Cluster DAG, Core Web Vitals, and hreflang checks.
+- [skills/hierarchical-kb-retriever/SKILL.md](./skills/hierarchical-kb-retriever/SKILL.md): Progressive knowledge base retrieval via `data_structure.md` hierarchy + PDF/Excel pre-processing.
+- [skills/surgical-scope-editor/SKILL.md](./skills/surgical-scope-editor/SKILL.md): Zero-diffusion surgical code & text editing locked strictly to specified bounds.
+- [skills/autonomous-build-loop/SKILL.md](./skills/autonomous-build-loop/SKILL.md): 4-phase engineering execution pipeline paired with strict zero-placeholder full-output enforcement.
+- [skills/grill-before-build/SKILL.md](./skills/grill-before-build/SKILL.md): Decision-tree stress-testing interview before major architectural or refactor tasks.

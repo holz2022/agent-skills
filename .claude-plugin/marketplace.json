@@ -1,0 +1,29 @@
+{
+  "name": "holz-agent-skills",
+  "owner": {
+    "name": "holz2022",
+    "url": "https://github.com/holz2022/agent-skills"
+  },
+  "metadata": {
+    "description": "Curated personal AI agent skills repository: handcrafted non-AI web craft (linked to holz2022/web-design-sucaiku), standalone UI blocks, B2B SEO content & technical audit, hierarchical KB retrieval, surgical editing, and autonomous build loops.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "holz-core-skills",
+      "description": "Core skill suite covering handcrafted web engineering, standalone UI blocks, B2B SEO authority & technical audits, progressive KB retrieval, surgical editing, and verified engineering loops.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/handcrafted-web-design",
+        "./skills/standalone-ui-blocks",
+        "./skills/b2b-seo-authority-writer",
+        "./skills/semrush-fullstack-seo-audit",
+        "./skills/hierarchical-kb-retriever",
+        "./skills/surgical-scope-editor",
+        "./skills/autonomous-build-loop",
+        "./skills/grill-before-build"
+      ]
+    }
+  ]
+}

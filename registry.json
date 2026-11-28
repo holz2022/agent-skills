@@ -1,0 +1,66 @@
+{
+  "name": "agent-skills",
+  "owner": "holz2022",
+  "repository": "https://github.com/holz2022/agent-skills",
+  "hubUrl": "https://holz2022.github.io/agent-skills/",
+  "rawBase": "https://raw.githubusercontent.com/holz2022/agent-skills/main/",
+  "linkedDesignLibrary": "https://github.com/holz2022/web-design-sucaiku",
+  "skills": [
+    {
+      "name": "handcrafted-web-design",
+      "category": "web-craft",
+      "title": "资深手搓级无 AI 味网页构建",
+      "summary": "强制执行特效预算=1、去卡片盒排版、禁词熔断与实测数据写作，直接联动 web-design-sucaiku 素材库。",
+      "path": "skills/handcrafted-web-design/SKILL.md"
+    },
+    {
+      "name": "standalone-ui-blocks",
+      "category": "web-craft",
+      "title": "高定独立网页组件积木",
+      "summary": "制作不波及宿主页的独立组件：浏览器样机、拖拽对比滑块、物理 Dock、Grid 手风琴、定价双卡、正交剖面图。",
+      "path": "skills/standalone-ui-blocks/SKILL.md"
+    },
+    {
+      "name": "b2b-seo-authority-writer",
+      "category": "seo-growth",
+      "title": "B2B 工业级高权重内容系统",
+      "summary": "三模式输出（深度博客 / PDP 规格页 / Pillar 枢纽页），前置检索、EEAT 与双语禁用词熔断拦截。",
+      "path": "skills/b2b-seo-authority-writer/SKILL.md"
+    },
+    {
+      "name": "semrush-fullstack-seo-audit",
+      "category": "seo-growth",
+      "title": "全栈搜索引擎优化与技术审计",
+      "summary": "四维意图、关键词防蚕食重合检测、Topic Cluster DAG、Core Web Vitals 与 hreflang 国际化校验。",
+      "path": "skills/semrush-fullstack-seo-audit/SKILL.md"
+    },
+    {
+      "name": "hierarchical-kb-retriever",
+      "category": "engineering",
+      "title": "分层知识库渐进式检索",
+      "summary": "依托 data_structure.md 分层导航及 PDF/Excel 结构化预处理，精准查证而不塞爆上下文。",
+      "path": "skills/hierarchical-kb-retriever/SKILL.md"
+    },
+    {
+      "name": "surgical-scope-editor",
+      "category": "engineering",
+      "title": "外科手术式零扩散局部精改",
+      "summary": "物理锁定变动范围与安全静止区，保留原有缩进与注释，严禁顺手重构无关文件。",
+      "path": "skills/surgical-scope-editor/SKILL.md"
+    },
+    {
+      "name": "autonomous-build-loop",
+      "category": "engineering",
+      "title": "四阶段工程闭环与零省略输出",
+      "summary": "侦查-原子方案-外科实施-命令自验闭环，严禁 TODO/占位符/残缺实现。",
+      "path": "skills/autonomous-build-loop/SKILL.md"
+    },
+    {
+      "name": "grill-before-build",
+      "category": "engineering",
+      "title": "动工前架构盘问与边界排雷",
+      "summary": "针对高风险架构改造进行决策分支盘问与边界对齐，避免写错方向。",
+      "path": "skills/grill-before-build/SKILL.md"
+    }
+  ]
+}

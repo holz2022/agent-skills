@@ -1,0 +1,43 @@
+# 个人 AI 智能体技能军火库 (`holz2022/agent-skills`)
+
+标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），与开源网页素材库 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku) 深度协同。
+
+---
+
+## 一、三类跨平台快速调用与安装方式
+
+### 1. 给网页版对话大模型直接读取（无需装工具）
+把单文件全能直读链接发给任意支持联网的聊天模型（Claude / ChatGPT / DeepSeek / Kimi / Gemini）：
+- **单链全能技能手册**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
+- **在线技能中心导航**：`https://holz2022.github.io/agent-skills/`
+
+### 2. 给编程智能体一键安装（Claude Code / Cursor / Windsurf / Antigravity / Codex）
+```bash
+# 方式 A：通过标准 Skills CLI 直接从本 GitHub 仓库安装全部或指定技能
+npx skills add holz2022/agent-skills
+
+# 方式 B：克隆至本地全局技能目录
+git clone https://github.com/holz2022/agent-skills.git
+```
+
+### 3. 单技能精确直读地址
+| 技能编号 | 技能标识 (`skills/...`) | 核心能力定位 | 直读地址 |
+| :--- | :--- | :--- | :--- |
+| **01** | `handcrafted-web-design` | 资深前端手搓质感网页设计（联动素材库、去 AI 味、特效预算=1） | [`SKILL.md`](./skills/handcrafted-web-design/SKILL.md) |
+| **02** | `standalone-ui-blocks` | 不波及全站的高定独立界面组件与交互积木锻造 | [`SKILL.md`](./skills/standalone-ui-blocks/SKILL.md) |
+| **03** | `b2b-seo-authority-writer` | 工业/外贸 B2B 高权重文章、规格页与专题枢纽页三模式生产系统 | [`SKILL.md`](./skills/b2b-seo-authority-writer/SKILL.md) |
+| **04** | `semrush-fullstack-seo-audit` | 全栈 SEO 策略、防蚕食阈值校验、技术渲染与出海国际化审计 | [`SKILL.md`](./skills/semrush-fullstack-seo-audit/SKILL.md) |
+| **05** | `hierarchical-kb-retriever` | 面向本地分层知识库、`data_structure.md` 与 PDF/Excel 的渐进检索 | [`SKILL.md`](./skills/hierarchical-kb-retriever/SKILL.md) |
+| **06** | `surgical-scope-editor` | 外科手术式零扩散局部精确改写协议 | [`SKILL.md`](./skills/surgical-scope-editor/SKILL.md) |
+| **07** | `autonomous-build-loop` | 四阶段工程执行闭环与禁用占位符完整交付准则 | [`SKILL.md`](./skills/autonomous-build-loop/SKILL.md) |
+| **08** | `grill-before-build` | 复杂架构动工前深度决策分支盘问与防返工排雷 | [`SKILL.md`](./skills/grill-before-build/SKILL.md) |
+
+---
+
+## 二、后续持续同步新 Skill 到本仓库的规范
+
+随时把本地或新收集到的实用技能同步进本仓库时，严格遵守 4 条标准：
+1. **目录结构规范**：新建 `skills/<小写连字符英文目录名>/SKILL.md`（如有脚本或参考文档可放入同级 `scripts/`、`references/` 目录）。
+2. **元数据强制字段**：文件顶部必须保留标准 YAML 前置声明，`name` 必须与所在文件夹名完全一致，`description` 需写清功能及所有触发关键词场景。
+3. **公有仓安全脱敏原则**：因本仓库为 **Public**，同步前必须剥离一切真实服务器地址、API 密钥、密码、企业内部私有文件路径与保密客户数据；业务专有流程抽象成通用参数模板。
+4. **同步更新全库入口**：新增技能后同步登记到 `.claude-plugin/marketplace.json`、`registry.json`、`llms.txt`、`llms-full.txt`、`README.md` 与 `index.html`。

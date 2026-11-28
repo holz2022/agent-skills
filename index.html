@@ -151,16 +151,17 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="kicker">[ STANDARD AGENT SKILLS REPOSITORY · 78 PRACTICAL SKILLS · 5-PLATFORM &amp; AUTO-SYNCED ]</div>
-          <h1 class="hero-h1">把六大平台实时算法追更与 Codex / Antigravity / Kimi / WorkBuddy / Hermes 精选实用技能装进同一座公开云仓</h1>
+          <div class="kicker">[ STANDARD AGENT SKILLS REPOSITORY · 79 PRACTICAL SKILLS · 5-PLATFORM &amp; DAILY AUTO-SYNC ]</div>
+          <h1 class="hero-h1">把六大平台每日算法追更、GSC API 接入与 Codex / Antigravity / Kimi / WorkBuddy / Hermes 精选技能装进同一座云仓</h1>
           <p style="margin:0 0 1.75rem;color:var(--fx-muted);max-width:58ch;">
-            严格遵循开放式 SKILL.md 规范与安全脱敏门禁，涵盖 16 项自研核心护栏 + 62 项跨平台去重精选运营/营销/设计/文档/开发技能，内置 GitHub Actions 每周两次自动追更六大平台官方与行业算法动态。
+            严格遵循开放式 SKILL.md 规范与安全脱敏门禁，涵盖 17 项自研核心护栏/算法/GSC接入 + 62 项跨平台去重精选运营/营销/设计/文档/开发技能，内置 GitHub Actions 每日自动追更六大平台与 36 项上游开源技能。
           </p>
           <div style="display:flex;gap:0.7rem;flex-wrap:wrap;">
             <button type="button" class="btn btn-primary fx-pressable" data-copy="https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt">复制单链全能喂食网址</button>
             <button type="button" class="btn fx-pressable" data-copy="npx skills add holz2022/agent-skills">复制终端全量安装命令</button>
             <a class="btn fx-pressable" href="./skills/google-search-algorithm-guide/references/google-official-updates.md">谷歌搜索更新追踪 &rarr;</a>
             <a class="btn fx-pressable" href="./skills/global-ads-social-algorithms/references/platform-live-updates.md">全平台社媒/广告追踪 &rarr;</a>
+            <a class="btn fx-pressable" href="./skills/gsc-api-connector/SKILL.md">GSC API 脱敏接入 &rarr;</a>
             <a class="btn fx-pressable" href="./TOP_COMMUNITY_REPOS.md">全网高星开源名录 &rarr;</a>
           </div>
         </div>
@@ -168,11 +169,11 @@
         <div class="ui-terminal">
           <div class="ui-terminal-bar">
             <span>INSTALL &amp; SYNC TERMINAL</span>
-            <span class="ui-badge ui-badge-success">78 SKILLS · AUTO-SYNC</span>
+            <span class="ui-badge ui-badge-success">79 SKILLS · DAILY AUTO-SYNC</span>
           </div>
-          <pre class="ui-terminal-body"><code><span class="t-muted"># 1. 终端一键安装或覆盖更新全部 78 项实用技能</span>
+          <pre class="ui-terminal-body"><code><span class="t-muted"># 1. 终端一键安装或覆盖更新全部 79 项实用技能</span>
 $ npx skills add holz2022/agent-skills
-$ npx skills add holz2022/agent-skills --skill global-ads-social-algorithms
+$ npx skills add holz2022/agent-skills --skill gsc-api-connector
 
 <span class="t-muted"># 2. 给任意网页 AI 发单一汇总网址</span>
 $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt</code></pre>
@@ -185,14 +186,14 @@ $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full
         <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:1.25rem;">
           <div>
             <div class="kicker">[ INSTALLED SKILL MODULES · SEARCH &amp; FILTER ]</div>
-            <h2 style="font-size:var(--size-fluid-3);margin:0.35rem 0 0;letter-spacing:-0.02em;">全库 78 项实用技能目录（支持分类与平台检索）</h2>
+            <h2 style="font-size:var(--size-fluid-3);margin:0.35rem 0 0;letter-spacing:-0.02em;">全库 79 项实用技能目录（支持分类与平台检索）</h2>
           </div>
-          <input id="skill-search" type="search" placeholder="搜索技能名、领域或平台（如 kimi / codex / cro / seo / pdf）..." aria-label="搜索技能" style="min-width:min(340px,100%);padding:0.5rem 0.85rem;border:1px solid var(--fx-hairline);background:var(--fx-surface);color:var(--fx-ink);border-radius:var(--fx-radius);font:inherit;font-size:0.86rem;" />
+          <input id="skill-search" type="search" placeholder="搜索技能名、领域或平台（如 gsc / kimi / codex / cro / seo / pdf）..." aria-label="搜索技能" style="min-width:min(340px,100%);padding:0.5rem 0.85rem;border:1px solid var(--fx-hairline);background:var(--fx-surface);color:var(--fx-ink);border-radius:var(--fx-radius);font:inherit;font-size:0.86rem;" />
         </div>
         <div class="filter-row">
-          <button type="button" class="btn" data-cat-btn="all" aria-pressed="true">全部 (78)</button>
+          <button type="button" class="btn" data-cat-btn="all" aria-pressed="true">全部 (79)</button>
           <button type="button" class="btn" data-cat-btn="web-craft" aria-pressed="false">前端手搓建站 (12)</button>
-          <button type="button" class="btn" data-cat-btn="seo-growth" aria-pressed="false">SEO 与广告投流 (16)</button>
+          <button type="button" class="btn" data-cat-btn="seo-growth" aria-pressed="false">SEO 与广告投流 (17)</button>
           <button type="button" class="btn" data-cat-btn="ecom-social" aria-pressed="false">独立站与社媒短视频 (22)</button>
           <button type="button" class="btn" data-cat-btn="sales-team" aria-pressed="false">谈客户与团队管理 (9)</button>
           <button type="button" class="btn" data-cat-btn="engineering" aria-pressed="false">脚本编程与工程护栏 (19)</button>

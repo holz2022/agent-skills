@@ -5,7 +5,7 @@
     "url": "https://github.com/holz2022/agent-skills"
   },
   "metadata": {
-    "description": "Curated personal AI agent skills hub (78 practical skills synced across Codex, Google Antigravity, Kimi, WorkBuddy & Hermes): multi-platform real-time algorithms, SEO/GEO, paid ads, CRO, overseas social, B2B sales, handcrafted web craft, office automation & engineering workflows.",
+    "description": "Curated personal AI agent skills hub (79 practical skills synced across Codex, Google Antigravity, Kimi, WorkBuddy & Hermes): multi-platform daily real-time algorithms, sanitized GSC API connector, SEO/GEO, paid ads, CRO, overseas social, B2B sales, handcrafted web craft, office automation & engineering workflows.",
     "version": "2.0.0"
   },
   "plugins": [
@@ -31,6 +31,7 @@
         "./skills/grill-before-build",
         "./skills/script-engineering-tdd",
         "./skills/global-ads-social-algorithms",
+        "./skills/gsc-api-connector",
         "./skills/seo-audit",
         "./skills/programmatic-seo",
         "./skills/schema-markup",

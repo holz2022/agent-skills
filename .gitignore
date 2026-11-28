@@ -1,4 +1,4 @@
-# OS & IDE cruft
+﻿# OS & IDE cruft
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -16,3 +16,6 @@ node_modules/
 *credential*
 *.key
 *.pem
+service-account.json
+gsc-service-account.json
+.gsc-token.json

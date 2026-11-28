@@ -1,6 +1,6 @@
 # 个人 AI 智能体技能军火库 (`holz2022/agent-skills`)
 
-标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **78 项高实用技能**（16 项自研核心护栏与实时算法追更 + 62 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），并与开源网页素材库 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku) 深度协同。
+标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **79 项高实用技能**（17 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 62 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），并与开源网页素材库 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku) 深度协同。
 
 ---
 
@@ -8,17 +8,18 @@
 
 ### 1. 给网页版对话大模型直接读取（无需装工具）
 把单文件全能直读链接发给任意支持联网的聊天模型（Claude / ChatGPT / DeepSeek / Kimi / Gemini）：
-- **单链全能技能手册（含全部 78 项技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
+- **单链全能技能手册（含全部 79 项技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
 - **在线技能中心导航（支持分类筛选与搜索）**：`https://holz2022.github.io/agent-skills/`
 
 ### 2. 给任意终端智能体一键安装与拉新（Codex / Claude Code / Antigravity / Kimi / WorkBuddy / Hermes）
 ```bash
-# 安装或覆盖更新全部 78 项技能（含六大平台实时算法动态）
+# 安装或覆盖更新全部 79 项技能（含六大平台实时算法动态与脱敏 GSC API 工具）
 npx skills add holz2022/agent-skills
 
-# 按需单独拉取核心算法或运营技能
+# 按需单独拉取核心算法或 GSC 接入技能
 npx skills add holz2022/agent-skills --skill google-search-algorithm-guide
 npx skills add holz2022/agent-skills --skill global-ads-social-algorithms
+npx skills add holz2022/agent-skills --skill gsc-api-connector
 npx skills add holz2022/agent-skills --skill paid-ads
 npx skills add holz2022/agent-skills --skill page-cro
 
@@ -32,18 +33,19 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 ### 3. 三层云端优先全自动追更闭环
 - **第 1 层 · 六大平台算法每日同步**：[`.github/workflows/sync-platform-algorithms.yml`](./.github/workflows/sync-platform-algorithms.yml) 每日 `02:17 UTC`（北京时间 10:17）自动直连 **Google Search 状态仪表盘与官方博客、Google Ads 产品博客与 API、Meta 工程博客与新闻室、Instagram 官方新闻**及合规行业监测流（TikTok / LinkedIn），仅在有真实变更时自动提交。
 - **第 2 层 · 36 项上游开源技能每日追更**：[`.github/workflows/sync-upstream-skills.yml`](./.github/workflows/sync-upstream-skills.yml) 读取 [`upstream-sources.json`](./upstream-sources.json) 每日检测 10 个官方/社区上游仓库（Anthropic / Vercel / MarketingSkills / Emil Kowalski / Hermes / Taste Skill / Humanizer 等）；23 项高信任官方/权威技能通过安全脱敏与断链校验后自动合入 `main`，13 项社区技能自动提 PR 供人工确认防投毒。
-- **第 3 层 · 本地五大终端云端优先同步**：运行 [`scripts/sync_from_cloud.ps1`](./scripts/sync_from_cloud.ps1)（支持 `-DryRun` 演练与 `-InstallDailyTask` 定时任务），自动 `git pull` 并把全仓 78 项最新技能覆盖镜像至本机 Codex / Antigravity / `.agents` / Kimi / WorkBuddy / Hermes，彻底优先调用云端最新规则，同时严格保留你本地私有企业技能不受影响。
+- **第 3 层 · 本地五大终端云端优先同步**：运行 [`scripts/sync_from_cloud.ps1`](./scripts/sync_from_cloud.ps1)（支持 `-DryRun` 演练与 `-InstallDailyTask` 定时任务），自动 `git pull` 并把全仓 79 项最新技能覆盖镜像至本机 Codex / Antigravity / `.agents` / Kimi / WorkBuddy / Hermes，彻底优先调用云端最新规则，同时严格保留你本地私有企业技能不受影响。
 - **实时动态日志直读**：
   - 谷歌搜索官方更新日志：[`google-official-updates.md`](./skills/google-search-algorithm-guide/references/google-official-updates.md)
   - 五大社媒与广告平台实时追踪日志：[`platform-live-updates.md`](./skills/global-ads-social-algorithms/references/platform-live-updates.md)
+  - GSC API 跨终端脱敏配置与 CLI 工具：[`gsc-api-connector`](./skills/gsc-api-connector/SKILL.md)
   - 上游自动追更源清单：[`upstream-sources.json`](./upstream-sources.json)
   - 全网高星开源社区名录：[`TOP_COMMUNITY_REPOS.md`](./TOP_COMMUNITY_REPOS.md)
 
 ---
 
-## 二、全库 78 项实用技能目录（按业务领域分组）
+## 二、全库 79 项实用技能目录（按业务领域分组）
 
-### SEO、GEO、竞品监控与广告投流（16 项）
+### SEO、GEO、竞品监控与广告投流（17 项）
 | 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
 | :--- | :--- | :--- | :--- | :--- |
 | **01** | `b2b-seo-authority-writer` | `core` | **B2B 工业级高权重内容系统**：三模式输出（深度博客 / PDP 规格页 / Pillar 枢纽页），前置检索、EEAT 与双语禁用词熔断拦截。 | [`SKILL.md`](./skills/b2b-seo-authority-writer/SKILL.md) |
@@ -51,6 +53,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 | **03** | `google-search-algorithm-guide` | `core` | **谷歌搜索官方算法全解与自动追更**：17大活跃排名系统与已整合系统中文拆解、2025-2026反垃圾红线与AI搜索规则，含GitHub Actions自动同步官方更新机制。 | [`SKILL.md`](./skills/google-search-algorithm-guide/SKILL.md) |
 | **04** | `google-meta-ads-ops` | `core` | **谷歌 Ads 与 Meta/Facebook 实战投流**：搜索否定词防漏、QS>=7与CTR/CVR判据、Meta频次/CPM疲劳监测、CAPI EMQ>=6 及每日杀停扩量法则。 | [`SKILL.md`](./skills/google-meta-ads-ops/SKILL.md) |
 | **05** | `global-ads-social-algorithms` | `core` | **全平台社媒与付费广告实时算法全解**：Facebook/Meta Ads Andromeda+GEM、Instagram Sends Per Reach、TikTok完播三层SEO、LinkedIn 360Brew、Google Ads AI Max/PMax，含官方实时追更机制。 | [`SKILL.md`](./skills/global-ads-social-algorithms/SKILL.md) |
+| **06** | `gsc-api-connector` | `core` | **GSC API 跨终端安全接入与诊断工具**：Service Account / OAuth 2.0 双模式鉴权 CLI、脱敏 MCP/环境变量模板与排名/低CTR/蚕食/收录诊断（零明文密钥）。 | [`SKILL.md`](./skills/gsc-api-connector/SKILL.md) |
 | **06** | `seo-audit` | `antigravity, hermes, workbuddy` | **站点技术与页面 SEO 诊断审计**：系统排查技术收录、索引阻塞、On-Page 元信息、内链与内容质量短板，输出优先级修复清单。 | [`SKILL.md`](./skills/seo-audit/SKILL.md) |
 | **07** | `programmatic-seo` | `antigravity, hermes, workbuddy` | **规模化程序化 SEO (pSEO) 架构指南**：用数据模板批量构建高价值长尾着陆页，配套唯一数据密度与反薄内容红线。 | [`SKILL.md`](./skills/programmatic-seo/SKILL.md) |
 | **08** | `schema-markup` | `workbuddy` | **JSON-LD 结构化数据生成与校验**：为产品、FAQ、组织、文章、评价等页面生成规范 JSON-LD 标记以争取富媒体摘要与 AI 实体识别。 | [`SKILL.md`](./skills/schema-markup/SKILL.md) |

@@ -1,0 +1,42 @@
+{
+  "service_account_path": "${GSC_SERVICE_ACCOUNT_FILE}",
+  "proxy": "",
+  "default_days": 28,
+  "data_lag_days": 3,
+  "thresholds": {
+    "refresh_rank_min": 8.0,
+    "refresh_rank_max": 20.0,
+    "refresh_min_impressions": 10,
+    "new_topic_rank_min": 11.0,
+    "new_topic_rank_max": 50.0,
+    "new_topic_min_impressions": 5,
+    "low_ctr_min_impressions": 30,
+    "low_ctr_threshold": 0.02,
+    "cannibalization_min_impressions": 10
+  },
+  "sites": {
+    "primary_site": {
+      "label": "Primary Brand Site",
+      "domain": "example.com",
+      "preferred_property": "https://www.example.com/",
+      "fallback_properties": [
+        "sc-domain:example.com",
+        "https://example.com/"
+      ],
+      "brand_terms": [
+        "yourbrand",
+        "example"
+      ],
+      "topic_hubs": {
+        "Solutions": ["/solutions/"],
+        "Products": ["/products/"],
+        "Resources": ["/resources/", "/blog/"]
+      },
+      "priority_inspect_urls": [
+        "https://www.example.com/",
+        "https://www.example.com/solutions/",
+        "https://www.example.com/products/"
+      ]
+    }
+  }
+}

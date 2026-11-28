@@ -167,6 +167,16 @@
       ]
     },
     {
+      "name": "gsc-api-connector",
+      "category": "seo-growth",
+      "title": "GSC API 跨终端安全接入与诊断工具",
+      "summary": "Service Account / OAuth 2.0 双模式鉴权 CLI、脱敏 MCP/环境变量模板与排名/低CTR/蚕食/收录诊断（零明文密钥）。",
+      "sourcePlatforms": [
+        "core"
+      ],
+      "path": "skills/gsc-api-connector/SKILL.md"
+    },
+    {
       "name": "seo-audit",
       "category": "seo-growth",
       "title": "站点技术与页面 SEO 诊断审计",

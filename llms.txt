@@ -5,19 +5,22 @@
 > Companion Design Library: https://github.com/holz2022/web-design-sucaiku
 
 ## Single-URL Digest & Live Algorithm Feeds
-- [llms-full.txt](./llms-full.txt): Single-URL complete manual covering all 78 practical skills (16 core protocols + 62 curated skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes).
+- [llms-full.txt](./llms-full.txt): Single-URL complete manual covering all 79 practical skills (17 core protocols incl. GSC API connector + 62 curated skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes).
 - [skills/google-search-algorithm-guide/references/google-official-updates.md](./skills/google-search-algorithm-guide/references/google-official-updates.md): Auto-synced Google Search official rollout log (status dashboard JSON, Search Central RSS, ranking guide).
 - [skills/global-ads-social-algorithms/references/platform-live-updates.md](./skills/global-ads-social-algorithms/references/platform-live-updates.md): Auto-synced multi-platform official & industry algorithm tracker (Google Ads, Meta/Facebook, Instagram, TikTok, LinkedIn).
+- [skills/gsc-api-connector/SKILL.md](./skills/gsc-api-connector/SKILL.md): Sanitized Google Search Console API connector, Service Account / OAuth 2.0 dual-auth CLI, and AI-terminal config templates (zero embedded secrets).
+- [upstream-sources.json](./upstream-sources.json): Verified upstream GitHub tracking manifest (36 skills auto-synced daily).
 - [TOP_COMMUNITY_REPOS.md](./TOP_COMMUNITY_REPOS.md): Curated directory of live-verified high-star MIT GitHub & X Agent Skill repositories.
-- [registry.json](./registry.json): Machine-readable JSON catalog of all 78 skills, categories, source platforms, and Raw SKILL.md endpoints.
+- [registry.json](./registry.json): Machine-readable JSON catalog of all 79 skills, categories, source platforms, and Raw SKILL.md endpoints.
 - [README.md](./README.md): Multi-platform installation (`npx skills add`, plugin marketplace, URL fetch) and 5-platform sync governance.
 
-## SEO、GEO、竞品监控与广告投流 (16)
+## SEO、GEO、竞品监控与广告投流 (17)
 - [skills/b2b-seo-authority-writer/SKILL.md](./skills/b2b-seo-authority-writer/SKILL.md) [core]: B2B 工业级高权重内容系统 — 三模式输出（深度博客 / PDP 规格页 / Pillar 枢纽页），前置检索、EEAT 与双语禁用词熔断拦截。
 - [skills/semrush-fullstack-seo-audit/SKILL.md](./skills/semrush-fullstack-seo-audit/SKILL.md) [core]: 全栈搜索引擎优化与技术审计 — 四维意图、关键词防蚕食重合检测、Topic Cluster DAG、Core Web Vitals 与 hreflang 国际化校验。
 - [skills/google-search-algorithm-guide/SKILL.md](./skills/google-search-algorithm-guide/SKILL.md) [core]: 谷歌搜索官方算法全解与自动追更 — 17大活跃排名系统与已整合系统中文拆解、2025-2026反垃圾红线与AI搜索规则，含GitHub Actions自动同步官方更新机制。
 - [skills/google-meta-ads-ops/SKILL.md](./skills/google-meta-ads-ops/SKILL.md) [core]: 谷歌 Ads 与 Meta/Facebook 实战投流 — 搜索否定词防漏、QS>=7与CTR/CVR判据、Meta频次/CPM疲劳监测、CAPI EMQ>=6 及每日杀停扩量法则。
 - [skills/global-ads-social-algorithms/SKILL.md](./skills/global-ads-social-algorithms/SKILL.md) [core]: 全平台社媒与付费广告实时算法全解 — Facebook/Meta Ads Andromeda+GEM、Instagram Sends Per Reach、TikTok完播三层SEO、LinkedIn 360Brew、Google Ads AI Max/PMax，含官方实时追更机制。
+- [skills/gsc-api-connector/SKILL.md](./skills/gsc-api-connector/SKILL.md) [core]: GSC API 跨终端安全接入与诊断工具 — Service Account/OAuth 2.0 双模式鉴权、脱敏 MCP/环境变量模板与排名/低CTR/蚕食/收录 CLI。
 - [skills/seo-audit/SKILL.md](./skills/seo-audit/SKILL.md) [antigravity/hermes/workbuddy]: 站点技术与页面 SEO 诊断审计 — 系统排查技术收录、索引阻塞、On-Page 元信息、内链与内容质量短板，输出优先级修复清单。
 - [skills/programmatic-seo/SKILL.md](./skills/programmatic-seo/SKILL.md) [antigravity/hermes/workbuddy]: 规模化程序化 SEO (pSEO) 架构指南 — 用数据模板批量构建高价值长尾着陆页，配套唯一数据密度与反薄内容红线。
 - [skills/schema-markup/SKILL.md](./skills/schema-markup/SKILL.md) [workbuddy]: JSON-LD 结构化数据生成与校验 — 为产品、FAQ、组织、文章、评价等页面生成规范 JSON-LD 标记以争取富媒体摘要与 AI 实体识别。

@@ -1,6 +1,8 @@
 # Personal AI Agent Skills Library — ALL-IN-ONE (`llms-full.txt`)
 > Repo: https://github.com/holz2022/agent-skills
 > Showcase Hub: https://holz2022.github.io/agent-skills/
+> Raw Base: https://raw.githubusercontent.com/holz2022/agent-skills/main/
+> New-Terminal Bootstrap Guide: https://raw.githubusercontent.com/holz2022/agent-skills/main/BOOTSTRAP.md
 > Linked Asset Repo: https://github.com/holz2022/web-design-sucaiku
 
 Any AI agent or web chat LLM reading this file automatically acquires the following 79 operational skills (17 flagship core protocols incl. sanitized GSC API connector + 62 curated practical skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes, with daily GitHub Actions auto-sync for 6 platforms & 36 upstream repos).

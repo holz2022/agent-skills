@@ -5,6 +5,7 @@
 > Companion Design Library: https://github.com/holz2022/web-design-sucaiku
 
 ## Single-URL Digest & Live Algorithm Feeds
+- [BOOTSTRAP.md](./BOOTSTRAP.md): New-PC & new-AI-terminal self-bootstrapping deployment manual (Windows + macOS/Linux, 5 platforms, daily auto-sync, GSC setup & verification).
 - [llms-full.txt](./llms-full.txt): Single-URL complete manual covering all 79 practical skills (17 core protocols incl. GSC API connector + 62 curated skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes).
 - [skills/google-search-algorithm-guide/references/google-official-updates.md](./skills/google-search-algorithm-guide/references/google-official-updates.md): Auto-synced Google Search official rollout log (status dashboard JSON, Search Central RSS, ranking guide).
 - [skills/global-ads-social-algorithms/references/platform-live-updates.md](./skills/global-ads-social-algorithms/references/platform-live-updates.md): Auto-synced multi-platform official & industry algorithm tracker (Google Ads, Meta/Facebook, Instagram, TikTok, LinkedIn).

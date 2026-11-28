@@ -9,6 +9,7 @@
 ### 1. 给网页版对话大模型直接读取（无需装工具）
 把单文件全能直读链接发给任意支持联网的聊天模型（Claude / ChatGPT / DeepSeek / Kimi / Gemini）：
 - **单链全能技能手册（含全部 79 项技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
+- **新电脑 / 新 AI 终端一键部署与验收教程**：[`BOOTSTRAP.md`](./BOOTSTRAP.md)（直链：`https://raw.githubusercontent.com/holz2022/agent-skills/main/BOOTSTRAP.md`）
 - **在线技能中心导航（支持分类筛选与搜索）**：`https://holz2022.github.io/agent-skills/`
 
 ### 2. 给任意终端智能体一键安装与拉新（Codex / Claude Code / Antigravity / Kimi / WorkBuddy / Hermes）
@@ -33,7 +34,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 ### 3. 三层云端优先全自动追更闭环
 - **第 1 层 · 六大平台算法每日同步**：[`.github/workflows/sync-platform-algorithms.yml`](./.github/workflows/sync-platform-algorithms.yml) 每日 `02:17 UTC`（北京时间 10:17）自动直连 **Google Search 状态仪表盘与官方博客、Google Ads 产品博客与 API、Meta 工程博客与新闻室、Instagram 官方新闻**及合规行业监测流（TikTok / LinkedIn），仅在有真实变更时自动提交。
 - **第 2 层 · 36 项上游开源技能每日追更**：[`.github/workflows/sync-upstream-skills.yml`](./.github/workflows/sync-upstream-skills.yml) 读取 [`upstream-sources.json`](./upstream-sources.json) 每日检测 10 个官方/社区上游仓库（Anthropic / Vercel / MarketingSkills / Emil Kowalski / Hermes / Taste Skill / Humanizer 等）；23 项高信任官方/权威技能通过安全脱敏与断链校验后自动合入 `main`，13 项社区技能自动提 PR 供人工确认防投毒。
-- **第 3 层 · 本地五大终端云端优先同步**：运行 [`scripts/sync_from_cloud.ps1`](./scripts/sync_from_cloud.ps1)（支持 `-DryRun` 演练与 `-InstallDailyTask` 定时任务），自动 `git pull` 并把全仓 79 项最新技能覆盖镜像至本机 Codex / Antigravity / `.agents` / Kimi / WorkBuddy / Hermes，彻底优先调用云端最新规则，同时严格保留你本地私有企业技能不受影响。
+- **第 3 层 · 本地五大终端云端优先同步**：Windows 运行 [`scripts/sync_from_cloud.ps1`](./scripts/sync_from_cloud.ps1)（支持 `-DryRun` 与 `-InstallDailyTask`），macOS/Linux 运行 [`scripts/sync_from_cloud.sh`](./scripts/sync_from_cloud.sh)（支持 `--dry-run` 与 `--install-cron`）；完整新机部署步骤见 [`BOOTSTRAP.md`](./BOOTSTRAP.md)。
 - **实时动态日志直读**：
   - 谷歌搜索官方更新日志：[`google-official-updates.md`](./skills/google-search-algorithm-guide/references/google-official-updates.md)
   - 五大社媒与广告平台实时追踪日志：[`platform-live-updates.md`](./skills/global-ads-social-algorithms/references/platform-live-updates.md)

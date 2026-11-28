@@ -9,13 +9,13 @@ __pycache__/
 node_modules/
 
 # Secrets & private credentials (NEVER publish)
+.env
 *.env
 .env.*
+!.env.example
 *service-account*.json
 *secret*
 *credential*
 *.key
 *.pem
-service-account.json
-gsc-service-account.json
 .gsc-token.json

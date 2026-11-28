@@ -151,14 +151,15 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="kicker">[ STANDARD AGENT SKILLS REPOSITORY · 8 CORE SKILLS ]</div>
-          <h1 class="hero-h1">把网页手搓戒律、B2B 搜索增长与工程工作流装进同一座公开技能仓</h1>
+          <div class="kicker">[ STANDARD AGENT SKILLS REPOSITORY · 14 CORE SKILLS ]</div>
+          <h1 class="hero-h1">把网页手搓戒律、全栈增长投流、独立站、谈客户与工程闭环装进同一座公开技能仓</h1>
           <p style="margin:0 0 1.75rem;color:var(--fx-muted);max-width:56ch;">
             严格遵循开放式 SKILL.md 规范与市场索引清单。既可用包管理命令行一键安装到任意编程助手，也可直接把单链全能手册喂给普通网页对话大模型。
           </p>
           <div style="display:flex;gap:0.7rem;flex-wrap:wrap;">
             <button type="button" class="btn btn-primary fx-pressable" data-copy="https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt">复制单链全能喂食网址</button>
             <button type="button" class="btn fx-pressable" data-copy="npx skills add holz2022/agent-skills">复制一键安装命令</button>
+            <a class="btn fx-pressable" href="./TOP_COMMUNITY_REPOS.md">全网高星开源名录 &rarr;</a>
           </div>
         </div>
 
@@ -184,10 +185,12 @@ $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full
             <h2 style="font-size:var(--size-fluid-3);margin:0.35rem 0 0;letter-spacing:-0.02em;">已沉淀核心技能目录（按领域实时筛选）</h2>
           </div>
           <div class="filter-row" style="margin:0;">
-            <button type="button" class="btn" data-cat-btn="all" aria-pressed="true">全部 (8)</button>
-            <button type="button" class="btn" data-cat-btn="web-craft" aria-pressed="false">前端手搓设计 (2)</button>
-            <button type="button" class="btn" data-cat-btn="seo-growth" aria-pressed="false">商业搜索增长 (2)</button>
-            <button type="button" class="btn" data-cat-btn="engineering" aria-pressed="false">检索与工程护栏 (4)</button>
+            <button type="button" class="btn" data-cat-btn="all" aria-pressed="true">全部 (14)</button>
+            <button type="button" class="btn" data-cat-btn="web-craft" aria-pressed="false">前端手搓建站 (2)</button>
+            <button type="button" class="btn" data-cat-btn="seo-growth" aria-pressed="false">SEO 与广告投流 (3)</button>
+            <button type="button" class="btn" data-cat-btn="ecom-social" aria-pressed="false">独立站与社媒短视频 (2)</button>
+            <button type="button" class="btn" data-cat-btn="sales-team" aria-pressed="false">谈客户与团队管理 (2)</button>
+            <button type="button" class="btn" data-cat-btn="engineering" aria-pressed="false">脚本编程与工程护栏 (5)</button>
           </div>
         </div>
 
@@ -199,7 +202,7 @@ $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full
   <footer style="padding:2.25rem 0;font-size:0.84rem;color:var(--fx-muted);">
     <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
       <span>AGENT SKILLS REPO &middot; holz2022/agent-skills</span>
-      <span><a href="./llms-full.txt" style="color:inherit;">llms-full.txt</a> &middot; <a href="./registry.json" style="color:inherit;">registry.json</a> &middot; <a href="./.claude-plugin/marketplace.json" style="color:inherit;">marketplace.json</a></span>
+      <span><a href="./llms-full.txt" style="color:inherit;">llms-full.txt</a> &middot; <a href="./TOP_COMMUNITY_REPOS.md" style="color:inherit;">TOP_COMMUNITY_REPOS.md</a> &middot; <a href="./registry.json" style="color:inherit;">registry.json</a> &middot; <a href="./.claude-plugin/marketplace.json" style="color:inherit;">marketplace.json</a></span>
     </div>
   </footer>
 
@@ -228,12 +231,19 @@ $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full
       .then((data) => {
         const grid = document.getElementById('skills-grid');
         if (!grid || !Array.isArray(data.skills)) return;
+        const CAT_LABEL = {
+          'web-craft': '前端手搓建站',
+          'seo-growth': 'SEO 与广告投流',
+          'ecom-social': '独立站与短视频',
+          'sales-team': '谈客户与团队管理',
+          'engineering': '脚本编程与工程'
+        };
         grid.innerHTML = data.skills.map((s, idx) => `
           <article class="skill-cell" data-cat="${s.category}">
             <div>
               <div class="skill-top">
-                <span class="kicker">SKILL 0${idx + 1} // ${s.name}</span>
-                <span class="ui-badge">${s.category}</span>
+                <span class="kicker">SKILL ${String(idx + 1).padStart(2, '0')} // ${s.name}</span>
+                <span class="ui-badge">${CAT_LABEL[s.category] || s.category}</span>
               </div>
               <h3 style="margin:0.55rem 0 0.45rem;font-size:1.15rem;">${s.title}</h3>
               <p style="margin:0;color:var(--fx-muted);font-size:0.92rem;">${s.summary}</p>

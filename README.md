@@ -20,17 +20,24 @@ npx skills add holz2022/agent-skills
 git clone https://github.com/holz2022/agent-skills.git
 ```
 
-### 3. 单技能精确直读地址
+### 3. 单技能精确直读地址（全库 14 项核心实战协议 + 高星开源名录）
 | 技能编号 | 技能标识 (`skills/...`) | 核心能力定位 | 直读地址 |
 | :--- | :--- | :--- | :--- |
 | **01** | `handcrafted-web-design` | 资深前端手搓质感网页设计（联动素材库、去 AI 味、特效预算=1） | [`SKILL.md`](./skills/handcrafted-web-design/SKILL.md) |
 | **02** | `standalone-ui-blocks` | 不波及全站的高定独立界面组件与交互积木锻造 | [`SKILL.md`](./skills/standalone-ui-blocks/SKILL.md) |
 | **03** | `b2b-seo-authority-writer` | 工业/外贸 B2B 高权重文章、规格页与专题枢纽页三模式生产系统 | [`SKILL.md`](./skills/b2b-seo-authority-writer/SKILL.md) |
 | **04** | `semrush-fullstack-seo-audit` | 全栈 SEO 策略、防蚕食阈值校验、技术渲染与出海国际化审计 | [`SKILL.md`](./skills/semrush-fullstack-seo-audit/SKILL.md) |
-| **05** | `hierarchical-kb-retriever` | 面向本地分层知识库、`data_structure.md` 与 PDF/Excel 的渐进检索 | [`SKILL.md`](./skills/hierarchical-kb-retriever/SKILL.md) |
-| **06** | `surgical-scope-editor` | 外科手术式零扩散局部精确改写协议 | [`SKILL.md`](./skills/surgical-scope-editor/SKILL.md) |
-| **07** | `autonomous-build-loop` | 四阶段工程执行闭环与禁用占位符完整交付准则 | [`SKILL.md`](./skills/autonomous-build-loop/SKILL.md) |
-| **08** | `grill-before-build` | 复杂架构动工前深度决策分支盘问与防返工排雷 | [`SKILL.md`](./skills/grill-before-build/SKILL.md) |
+| **05** | `google-meta-ads-ops` | 谷歌 Ads 与 Meta/FB 全链路投流：否定词清单、QS/CTR/CVR/频次疲劳与杀停扩量判据 | [`SKILL.md`](./skills/google-meta-ads-ops/SKILL.md) |
+| **06** | `shopify-store-cro-growth` | Shopify 独立站建站提速、技术 SEO、五秒 CRO 漏斗与 Shopping/Meta/TikTok 投流闭环 | [`SKILL.md`](./skills/shopify-store-cro-growth/SKILL.md) |
+| **07** | `overseas-social-short-video` | X/LinkedIn/IG/TikTok/FB/YT 海外社媒运营与 Reels/Shorts 3秒钩子评分及 4秒节拍剧本 | [`SKILL.md`](./skills/overseas-social-short-video/SKILL.md) |
+| **08** | `sales-client-negotiation` | B2B 外贸大客户谈判：战术共情、镜像4秒静默、Calibrated 提问、Ackerman 议价与开发信 | [`SKILL.md`](./skills/sales-client-negotiation/SKILL.md) |
+| **09** | `engineering-team-leadership` | 团队管理与工程领导力：数量-质量双指标、TRM 委派与 1:1、容量门禁 Sprint 与 OKR 级联 | [`SKILL.md`](./skills/engineering-team-leadership/SKILL.md) |
+| **10** | `hierarchical-kb-retriever` | 面向本地分层知识库、`data_structure.md` 与 PDF/Excel 的渐进检索 | [`SKILL.md`](./skills/hierarchical-kb-retriever/SKILL.md) |
+| **11** | `surgical-scope-editor` | 外科手术式零扩散局部精确改写协议 | [`SKILL.md`](./skills/surgical-scope-editor/SKILL.md) |
+| **12** | `autonomous-build-loop` | 四阶段工程执行闭环与禁用占位符完整交付准则 | [`SKILL.md`](./skills/autonomous-build-loop/SKILL.md) |
+| **13** | `grill-before-build` | 复杂架构动工前深度决策分支盘问与防返工排雷 | [`SKILL.md`](./skills/grill-before-build/SKILL.md) |
+| **14** | `script-engineering-tdd` | 写程序 TDD 红绿循环、根因先行排错、脚本防挂死编码规范与交付前新鲜实测门禁 | [`SKILL.md`](./skills/script-engineering-tdd/SKILL.md) |
+| **名录** | `TOP_COMMUNITY_REPOS` | X 与 GitHub 实测高星开源技能大名录（精确星标与单行 `npx` 按需补充命令） | [`TOP_COMMUNITY_REPOS.md`](./TOP_COMMUNITY_REPOS.md) |
 
 ---
 

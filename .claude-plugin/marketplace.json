@@ -19,10 +19,16 @@
         "./skills/standalone-ui-blocks",
         "./skills/b2b-seo-authority-writer",
         "./skills/semrush-fullstack-seo-audit",
+        "./skills/google-meta-ads-ops",
+        "./skills/shopify-store-cro-growth",
+        "./skills/overseas-social-short-video",
+        "./skills/sales-client-negotiation",
+        "./skills/engineering-team-leadership",
         "./skills/hierarchical-kb-retriever",
         "./skills/surgical-scope-editor",
         "./skills/autonomous-build-loop",
-        "./skills/grill-before-build"
+        "./skills/grill-before-build",
+        "./skills/script-engineering-tdd"
       ]
     }
   ]

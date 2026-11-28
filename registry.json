@@ -35,6 +35,41 @@
       "path": "skills/semrush-fullstack-seo-audit/SKILL.md"
     },
     {
+      "name": "google-meta-ads-ops",
+      "category": "seo-growth",
+      "title": "谷歌 Ads 与 Meta/Facebook 实战投流",
+      "summary": "搜索否定词防漏、QS>=7与CTR/CVR判据、Meta频次/CPM疲劳监测、CAPI EMQ>=6 及每日杀停扩量法则。",
+      "path": "skills/google-meta-ads-ops/SKILL.md"
+    },
+    {
+      "name": "shopify-store-cro-growth",
+      "category": "ecom-social",
+      "title": "Shopify 建站、CRO 转化与独立站投流",
+      "summary": "主题性能与App熔断、Shopify爬虫与JSON-LD SEO、Baymard五秒转化漏斗、游客结账及Shopping/Meta/TikTok Feed闭环。",
+      "path": "skills/shopify-store-cro-growth/SKILL.md"
+    },
+    {
+      "name": "overseas-social-short-video",
+      "category": "ecom-social",
+      "title": "海外社媒矩阵与高完播短视频剧本",
+      "summary": "X/LinkedIn/IG/TikTok/FB/YT算法规则、Reels/Shorts 15-45s 黄金3秒钩子(>50分优选)、4秒节拍与9:16构图审查。",
+      "path": "skills/overseas-social-short-video/SKILL.md"
+    },
+    {
+      "name": "sales-client-negotiation",
+      "category": "sales-team",
+      "title": "B2B 客户开发、议价谈判与成交异议",
+      "summary": "战术共情、镜像4秒静默、指责预判审计、Calibrated How/What提问、Ackerman阶梯议价及零AI味冷开发信。",
+      "path": "skills/sales-client-negotiation/SKILL.md"
+    },
+    {
+      "name": "engineering-team-leadership",
+      "category": "sales-team",
+      "title": "高产出研发团队管理与 Sprint/OKR 治理",
+      "summary": "格鲁夫数量-质量双指标配对、TRM委派与1:1节奏、净容量Sprint算法、5-Why故障复盘及OKR级联规范。",
+      "path": "skills/engineering-team-leadership/SKILL.md"
+    },
+    {
       "name": "hierarchical-kb-retriever",
       "category": "engineering",
       "title": "分层知识库渐进式检索",
@@ -61,6 +96,13 @@
       "title": "动工前架构盘问与边界排雷",
       "summary": "针对高风险架构改造进行决策分支盘问与边界对齐，避免写错方向。",
       "path": "skills/grill-before-build/SKILL.md"
+    },
+    {
+      "name": "script-engineering-tdd",
+      "category": "engineering",
+      "title": "写程序 TDD 闭环与脚本防坑实战",
+      "summary": "先写失败测试后写实现、根因先行排错、脚本UTF-8/非交互防挂死/幂等落盘及交付前新鲜实测门禁。",
+      "path": "skills/script-engineering-tdd/SKILL.md"
     }
   ]
 }

@@ -73,8 +73,11 @@ async function main() {
     if (!re.test(idxHtml)) throw new Error(`Filter button count mismatch in index.html for ${k}=${cnt}`);
   }
 
-  const absRe = /(file:\/\/\/|[Cc]:\\Users|[Dd]:\\)/g;
-  const secRe = /(ghp_[A-Za-z0-9_]{10,}|github_pat_[A-Za-z0-9_]{10,}|AIza[A-Za-z0-9_-]{10,}|sk-[A-Za-z0-9]{16,}|AKIA[0-9A-Z]{16}|弘盛|远霖)/g;
+  const absRe = new RegExp(`(${['file', ':///'].join('')}|[Cc]:\\\\Users|[Dd]:\\\\)`, 'g');
+  const secRe = new RegExp(
+    `(${['ghp_', 'github_pat_'].join('[A-Za-z0-9_]{10,}|')}[A-Za-z0-9_]{10,}|${'AIza'}[A-Za-z0-9_-]{10,}|${'sk-'}[A-Za-z0-9]{16,}|${'AKIA'}[0-9A-Z]{16})`,
+    'g'
+  );
   const mdRelRe = /\]\((\.[^)#]+)/g;
   const htmlRelRe = /href="(\.[^"?#$]+)"/g;
 

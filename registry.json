@@ -35,6 +35,13 @@
       "path": "skills/semrush-fullstack-seo-audit/SKILL.md"
     },
     {
+      "name": "google-search-algorithm-guide",
+      "category": "seo-growth",
+      "title": "谷歌搜索官方算法全解与自动追更",
+      "summary": "17大活跃排名系统与已整合系统中文拆解、2025-2026反垃圾红线与AI搜索规则，含GitHub Actions自动同步官方更新机制。",
+      "path": "skills/google-search-algorithm-guide/SKILL.md"
+    },
+    {
       "name": "google-meta-ads-ops",
       "category": "seo-growth",
       "title": "谷歌 Ads 与 Meta/Facebook 实战投流",

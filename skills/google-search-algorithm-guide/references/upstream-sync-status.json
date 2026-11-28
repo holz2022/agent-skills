@@ -1,0 +1,309 @@
+{
+  "latestOfficialIncidentDate": "2026-11-24",
+  "latestBlogDate": "2026-11-16",
+  "incidentCount": 11,
+  "activeSystemsCount": 17,
+  "retiredSystemsCount": 4,
+  "incidents": [
+    {
+      "id": "AXrqxXXdtSjj3672ux7X",
+      "service": "Ranking",
+      "title": "December 2026 core update",
+      "begin": "2026-11-24T15:02:00+00:00",
+      "end": null,
+      "status": "已预告 / 即将发布"
+    },
+    {
+      "id": "WLxcJyC6jMWMfryxsKMc",
+      "service": "Ranking",
+      "title": "November 2026 core update",
+      "begin": "2026-11-10T18:06:00+00:00",
+      "end": "2026-11-24T14:03:00+00:00",
+      "status": "已完成发布"
+    },
+    {
+      "id": "XhUDXP7A67iHCD2kmbVu",
+      "service": "Ranking",
+      "title": "September 2026 spam update",
+      "begin": "2026-09-24T16:15:00+00:00",
+      "end": "2026-10-08T08:00:00+00:00",
+      "status": "已完成发布"
+    },
+    {
+      "id": "LEubPCm2octf2uMqCFKE",
+      "service": "Ranking",
+      "title": "August 2026 spam update",
+      "begin": "2026-08-18T16:27:00+00:00",
+      "end": "2026-08-21T08:49:00+00:00",
+      "status": "已完成发布"
+    },
+    {
+      "id": "YUX1peHev5a4fkxLDiUQ",
+      "service": "Ranking",
+      "title": "June 2026 spam update",
+      "begin": "2026-06-24T16:00:00+00:00",
+      "end": "2026-06-26T17:00:00+00:00",
+      "status": "已完成发布"
+    },
+    {
+      "id": "wdAXJk6LRRihEjpzEeWE",
+      "service": "Ranking",
+      "title": "May 2026 core update",
+      "begin": "2026-05-21T15:40:00+00:00",
+      "end": "2026-06-02T12:40:00+00:00",
+      "status": "已完成发布"
+    },
+    {
+      "id": "7eTbAa2jWdToLkraZj5y",
+      "service": "Ranking",
+      "title": "March 2026 core update",
+      "begin": "2026-03-27T09:00:00+00:00",
+      "end": "2026-04-08T13:00:00+00:00",
+      "status": "已完成发布"
+    },
+    {
+      "id": "VbnSXAH4SmEcxPtx4YSD",
+      "service": "Ranking",
+      "title": "March 2026 spam update",
+      "begin": "2026-03-24T19:00:00+00:00",
+      "end": "2026-03-25T14:30:00+00:00",
+      "status": "已完成发布"
+    },
+    {
+      "id": "TZF4pLmbzFdoBPP6o3iv",
+      "service": "Serving",
+      "title": "Serving was experiencing an issue",
+      "begin": "2026-02-25T03:55:00+00:00",
+      "end": "2026-02-25T04:10:00+00:00",
+      "status": "已完成发布"
+    },
+    {
+      "id": "mYbNTqV1ytDc2fA8hUz4",
+      "service": "Ranking",
+      "title": "February 2026 Discover update",
+      "begin": "2026-02-05T17:00:00+00:00",
+      "end": "2026-02-27T10:00:00+00:00",
+      "status": "已完成发布"
+    },
+    {
+      "id": "DsirqJ1gpPRgVQeccPRv",
+      "service": "Ranking",
+      "title": "December 2025 core update",
+      "begin": "2025-12-11T17:25:00+00:00",
+      "end": "2025-12-29T19:00:00+00:00",
+      "status": "已完成发布"
+    }
+  ],
+  "blogs": [
+    {
+      "date": "2026-11-16",
+      "title": "New filtering and reporting capabilities in the Search Analytics API",
+      "link": "https://developers.google.com/search/blog/2026/11/search-analytics-api-update"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Moving to a CDN without overwhelming your origin (or blocking Googlebot)",
+      "link": "https://developers.google.com/search/blog/2026/11/crawling-cdn"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Search Central Live in Zurich is back!",
+      "link": "https://developers.google.com/search/blog/2026/11/search-central-live-zurich-2026"
+    },
+    {
+      "date": "2026-10-30",
+      "title": "Supporting a shared AI training control for websites",
+      "link": "https://developers.google.com/search/blog/2026/10/ai-training-control"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO",
+      "link": "https://developers.google.com/search/blog/2026/10/seo-learning-paths"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "Announcing web multimodal Search performance reporting in Search Console",
+      "link": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc"
+    },
+    {
+      "date": "2026-09-16",
+      "title": "Search Central Live Deep Dive Europe 2026: Meet the community speakers",
+      "link": "https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers"
+    },
+    {
+      "date": "2026-09-14",
+      "title": "Search Central Live India 2026: Bengaluru, We're Coming (For Real This Time)",
+      "link": "https://developers.google.com/search/blog/2026/09/search-central-live-india-2026"
+    },
+    {
+      "date": "2026-09-08",
+      "title": "Search Central Live is coming to Bogota and Ciudad de México",
+      "link": "https://developers.google.com/search/blog/2026/09/search-central-live-mexico-and-colombia"
+    },
+    {
+      "date": "2026-08-28",
+      "title": "Update to the Site Reputation Policy",
+      "link": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy"
+    }
+  ],
+  "activeSystems": [
+    {
+      "id": "bert",
+      "label": "BERT"
+    },
+    {
+      "id": "crisis-info",
+      "label": "Crisis information systems"
+    },
+    {
+      "id": "deduplication",
+      "label": "Deduplication systems"
+    },
+    {
+      "id": "exact-match",
+      "label": "Exact match domain system"
+    },
+    {
+      "id": "freshness",
+      "label": "Freshness systems"
+    },
+    {
+      "id": "link-analysis",
+      "label": "Link analysis systems and PageRank"
+    },
+    {
+      "id": "local-news",
+      "label": "Local news systems"
+    },
+    {
+      "id": "mum",
+      "label": "MUM"
+    },
+    {
+      "id": "neural-matching",
+      "label": "Neural matching"
+    },
+    {
+      "id": "original-content",
+      "label": "Original content systems"
+    },
+    {
+      "id": "removals",
+      "label": "Removal-based demotion systems"
+    },
+    {
+      "id": "passage-ranking-system",
+      "label": "Passage ranking system"
+    },
+    {
+      "id": "rankbrain",
+      "label": "RankBrain"
+    },
+    {
+      "id": "reliable-information-systems",
+      "label": "Reliable information systems"
+    },
+    {
+      "id": "reviews-system",
+      "label": "Reviews system"
+    },
+    {
+      "id": "site-diversity-system",
+      "label": "Site diversity system"
+    },
+    {
+      "id": "spam-detection-systems",
+      "label": "Spam detection systems"
+    }
+  ],
+  "retiredSystems": [
+    {
+      "id": "helpful-content",
+      "label": "Helpful content system"
+    },
+    {
+      "id": "hummingbird",
+      "label": "Hummingbird"
+    },
+    {
+      "id": "panda-system",
+      "label": "Panda system"
+    },
+    {
+      "id": "penguin-system",
+      "label": "Penguin system"
+    }
+  ],
+  "upstreamRepos": [
+    {
+      "repo": "obra/superpowers",
+      "stars": 328462,
+      "pushedAt": "2026-11-28",
+      "license": "MIT",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "stars": 63059,
+      "pushedAt": "2026-11-26",
+      "license": "MIT",
+      "url": "https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "repo": "AgriciDaniel/claude-seo",
+      "stars": 32918,
+      "pushedAt": "2026-11-26",
+      "license": "MIT",
+      "url": "https://github.com/AgriciDaniel/claude-seo"
+    },
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "stars": 30598,
+      "pushedAt": "2026-11-27",
+      "license": "MIT",
+      "url": "https://github.com/alirezarezvani/claude-skills"
+    },
+    {
+      "repo": "irinabuht12-oss/marketing-skills",
+      "stars": 8492,
+      "pushedAt": "2026-10-27",
+      "license": "N/A",
+      "url": "https://github.com/irinabuht12-oss/marketing-skills"
+    },
+    {
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "stars": 1556,
+      "pushedAt": "2026-11-11",
+      "license": "MIT",
+      "url": "https://github.com/nexscope-ai/eCommerce-Skills"
+    },
+    {
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "stars": 9923,
+      "pushedAt": "2026-09-13",
+      "license": "MIT",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
+    },
+    {
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "stars": 7804,
+      "pushedAt": "2026-09-16",
+      "license": "MIT",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
+    },
+    {
+      "repo": "wondelai/skills",
+      "stars": 2807,
+      "pushedAt": "2026-11-21",
+      "license": "MIT",
+      "url": "https://github.com/wondelai/skills"
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "stars": 35047,
+      "pushedAt": "2026-11-20",
+      "license": "N/A",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    }
+  ]
+}

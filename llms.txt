@@ -5,7 +5,8 @@
 > Companion Design Library: https://github.com/holz2022/web-design-sucaiku
 
 ## Single-URL Digest & Machine Index
-- [llms-full.txt](./llms-full.txt): Single-URL complete manual containing all 14 skills, trigger conditions, execution rules, and sync conventions.
+- [llms-full.txt](./llms-full.txt): Single-URL complete manual containing all 15 skills, trigger conditions, execution rules, and sync conventions.
+- [skills/google-search-algorithm-guide/references/google-official-updates.md](./skills/google-search-algorithm-guide/references/google-official-updates.md): Auto-synced Google Search official rollout log (status dashboard JSON, Search Central RSS, ranking guide).
 - [TOP_COMMUNITY_REPOS.md](./TOP_COMMUNITY_REPOS.md): Curated directory of live-verified high-star MIT GitHub & X Agent Skill repositories with exact star counts and `npx skills add` install commands.
 - [registry.json](./registry.json): Machine-readable JSON catalog of all skills, categories, and Raw SKILL.md endpoints.
 - [README.md](./README.md): Multi-platform installation (`npx skills add`, plugin marketplace, URL fetch) and guide for syncing new skills.
@@ -15,6 +16,7 @@
 - [skills/standalone-ui-blocks/SKILL.md](./skills/standalone-ui-blocks/SKILL.md): Isolated high-craft standalone UI components without touching host site pages.
 - [skills/b2b-seo-authority-writer/SKILL.md](./skills/b2b-seo-authority-writer/SKILL.md): B2B industrial/engineering SEO content system (Blog / PDP / Pillar modes + EEAT + anti-AI cliché firewall).
 - [skills/semrush-fullstack-seo-audit/SKILL.md](./skills/semrush-fullstack-seo-audit/SKILL.md): Fullstack SEO strategy, cannibalization threshold guard, Topic Cluster DAG, Core Web Vitals, and hreflang checks.
+- [skills/google-search-algorithm-guide/SKILL.md](./skills/google-search-algorithm-guide/SKILL.md): Official Google Search 17 ranking systems, Core/Spam policies, AI Overviews/Mode rules, and automated official updates sync.
 - [skills/google-meta-ads-ops/SKILL.md](./skills/google-meta-ads-ops/SKILL.md): Google Ads & Meta/Facebook Ads diagnostic thresholds, negative keywords, QS/CTR/CVR gates, CAPI EMQ>=6, and kill/scale rules.
 - [skills/shopify-store-cro-growth/SKILL.md](./skills/shopify-store-cro-growth/SKILL.md): Shopify store build, speed/app-bloat guards, Shopify crawler/JSON-LD SEO, 5-second CRO funnel, and Shopping/Meta/TikTok feed loops.
 - [skills/overseas-social-short-video/SKILL.md](./skills/overseas-social-short-video/SKILL.md): Overseas social ops (X open-source algorithm, LinkedIn, IG, TikTok, FB, YT) & Reels/Shorts 3s hook scoring (>50) and 4s visual beat cadence.

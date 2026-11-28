@@ -1,0 +1,88 @@
+name: Auto-Sync Upstream Official & Community Skills
+
+on:
+  schedule:
+    # Run daily at 03:17 UTC (11:17 Asia/Shanghai)
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-official-auto:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync official-auto upstream skills (Anthropic, Vercel, MarketingSkills)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync_upstream_skills.mjs --mode=official-auto
+
+      - name: Validate repository integrity & security gates
+        run: node scripts/validate_repo.mjs
+
+      - name: Commit and push official updates directly to main
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No official upstream skill updates detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skills/ upstream-sources.json
+          git commit -m "chore(upstream): auto-sync official upstream skills"
+          git push
+
+  sync-community-pr:
+    needs: sync-official-auto
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync community-pr upstream skills into staging check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync_upstream_skills.mjs --mode=community-pr
+
+      - name: Validate repository integrity & security gates
+        run: node scripts/validate_repo.mjs
+
+      - name: Open or update review Pull Request when community skills change
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No community upstream skill updates detected."
+            exit 0
+          fi
+          BRANCH="bot/upstream-community-sync"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add skills/ upstream-sources.json
+          git commit -m "chore(upstream): review community skill updates"
+          git push -f origin "$BRANCH"
+          if ! gh pr view "$BRANCH" >/dev/null 2>&1; then
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore(upstream): review synced community skill updates" \
+              --body "Automated upstream check detected updates in tracked community skill repositories. All files passed \`validate_repo.mjs\` (YAML, relative links, zero secrets, zero local paths). Review the diff and merge to publish."
+          fi

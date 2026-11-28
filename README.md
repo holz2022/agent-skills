@@ -22,15 +22,21 @@ npx skills add holz2022/agent-skills --skill global-ads-social-algorithms
 npx skills add holz2022/agent-skills --skill paid-ads
 npx skills add holz2022/agent-skills --skill page-cro
 
-# 若已克隆仓库，手动立刻触发本地全平台算法同步
-git pull && node scripts/sync_all_algorithms.mjs
+# 若已克隆仓库，手动立刻触发云端优先一键覆盖同步至本地五大平台（Codex / Antigravity / Kimi / WorkBuddy / Hermes）
+powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1
+
+# 一次性注册 Windows 每日定时任务（每天 10:30 自动拉取云仓最新算法与技能到五大终端，不触碰本地私密技能）
+powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDailyTask
 ```
 
-### 3. 六大平台实时算法自动追更机制
-- **云端全自动同步**：内置 GitHub Actions 定期工作流（[`.github/workflows/sync-platform-algorithms.yml`](./.github/workflows/sync-platform-algorithms.yml)），每周二、五 `03:17 UTC` 自动直连 **Google Search 状态仪表盘与官方博客、Google Ads 产品博客与 API 发布说明、Meta 工程博客与新闻室、Instagram 官方新闻**，并通过合规公开行业监测流过滤追踪 **TikTok / LinkedIn** 最新动态；仅在上游有真实变更时自动提交至 `main` 分支。
+### 3. 三层云端优先全自动追更闭环
+- **第 1 层 · 六大平台算法每日同步**：[`.github/workflows/sync-platform-algorithms.yml`](./.github/workflows/sync-platform-algorithms.yml) 每日 `02:17 UTC`（北京时间 10:17）自动直连 **Google Search 状态仪表盘与官方博客、Google Ads 产品博客与 API、Meta 工程博客与新闻室、Instagram 官方新闻**及合规行业监测流（TikTok / LinkedIn），仅在有真实变更时自动提交。
+- **第 2 层 · 36 项上游开源技能每日追更**：[`.github/workflows/sync-upstream-skills.yml`](./.github/workflows/sync-upstream-skills.yml) 读取 [`upstream-sources.json`](./upstream-sources.json) 每日检测 10 个官方/社区上游仓库（Anthropic / Vercel / MarketingSkills / Emil Kowalski / Hermes / Taste Skill / Humanizer 等）；23 项高信任官方/权威技能通过安全脱敏与断链校验后自动合入 `main`，13 项社区技能自动提 PR 供人工确认防投毒。
+- **第 3 层 · 本地五大终端云端优先同步**：运行 [`scripts/sync_from_cloud.ps1`](./scripts/sync_from_cloud.ps1)（支持 `-DryRun` 演练与 `-InstallDailyTask` 定时任务），自动 `git pull` 并把全仓 78 项最新技能覆盖镜像至本机 Codex / Antigravity / `.agents` / Kimi / WorkBuddy / Hermes，彻底优先调用云端最新规则，同时严格保留你本地私有企业技能不受影响。
 - **实时动态日志直读**：
   - 谷歌搜索官方更新日志：[`google-official-updates.md`](./skills/google-search-algorithm-guide/references/google-official-updates.md)
   - 五大社媒与广告平台实时追踪日志：[`platform-live-updates.md`](./skills/global-ads-social-algorithms/references/platform-live-updates.md)
+  - 上游自动追更源清单：[`upstream-sources.json`](./upstream-sources.json)
   - 全网高星开源社区名录：[`TOP_COMMUNITY_REPOS.md`](./TOP_COMMUNITY_REPOS.md)
 
 ---

@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "description": "Verified upstream GitHub sources for automated cloud-first skill synchronization.",
+  "policy": {
+    "official-auto": "High-trust official or canonical skill repos; auto-committed to main after passing validate_repo + security firewall.",
+    "community-pr": "Community-maintained repos; auto-synced into a staging branch & Pull Request for human diff review before merging."
+  },
+  "sources": [
+    {
+      "name": "seo-audit",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/seo-audit",
+      "trust": "official-auto",
+      "lastSyncedSha": "fe0678517ee73d4a4876ddbe57e43b252e87a384"
+    },
+    {
+      "name": "programmatic-seo",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/programmatic-seo",
+      "trust": "official-auto",
+      "lastSyncedSha": "2018d6087ff97709731433e51417b90f20b3a984"
+    },
+    {
+      "name": "copywriting",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/copywriting",
+      "trust": "official-auto",
+      "lastSyncedSha": "7944be5ee2fa008f17c0aa9e7ee948491238f206"
+    },
+    {
+      "name": "copy-editing",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/copy-editing",
+      "trust": "official-auto",
+      "lastSyncedSha": "6d123b4fae5f9160005f75a8870349e4df5a31aa"
+    },
+    {
+      "name": "marketing-psychology",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/marketing-psychology",
+      "trust": "official-auto",
+      "lastSyncedSha": "6d123b4fae5f9160005f75a8870349e4df5a31aa"
+    },
+    {
+      "name": "marketing-ideas",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/marketing-ideas",
+      "trust": "official-auto",
+      "lastSyncedSha": "6d123b4fae5f9160005f75a8870349e4df5a31aa"
+    },
+    {
+      "name": "schema-markup",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/schema",
+      "trust": "official-auto",
+      "lastSyncedSha": "a6df23b661ec49af4a164b14404564b3ea68fae4"
+    },
+    {
+      "name": "competitor-alternatives",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/competitors",
+      "trust": "official-auto",
+      "lastSyncedSha": "6d123b4fae5f9160005f75a8870349e4df5a31aa"
+    },
+    {
+      "name": "paid-ads",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/ads",
+      "trust": "official-auto",
+      "lastSyncedSha": "71b8044dc40df7878563e297f77d0241d99d8795"
+    },
+    {
+      "name": "analytics-tracking",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/analytics",
+      "trust": "official-auto",
+      "lastSyncedSha": "64cfdba71e214cead2d7e4443841a377b2ac664e"
+    },
+    {
+      "name": "ab-test-setup",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/ab-testing",
+      "trust": "official-auto",
+      "lastSyncedSha": "6d123b4fae5f9160005f75a8870349e4df5a31aa"
+    },
+    {
+      "name": "page-cro",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/cro",
+      "trust": "official-auto",
+      "lastSyncedSha": "6d123b4fae5f9160005f75a8870349e4df5a31aa"
+    },
+    {
+      "name": "social-content",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/social",
+      "trust": "official-auto",
+      "lastSyncedSha": "4f053d928385449457721fed537af9fd5671f828"
+    },
+    {
+      "name": "email-sequence",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/emails",
+      "trust": "official-auto",
+      "lastSyncedSha": "71b8044dc40df7878563e297f77d0241d99d8795"
+    },
+    {
+      "name": "pricing-strategy",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/pricing",
+      "trust": "official-auto",
+      "lastSyncedSha": "6d123b4fae5f9160005f75a8870349e4df5a31aa"
+    },
+    {
+      "name": "launch-strategy",
+      "repo": "coreyhaines31/marketingskills",
+      "branch": "main",
+      "subpath": "skills/launch",
+      "trust": "official-auto",
+      "lastSyncedSha": "a22c6c2434b97d7093f03209a620a40abe18802e"
+    },
+    {
+      "name": "frontend-design",
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "subpath": "skills/frontend-design",
+      "trust": "official-auto",
+      "lastSyncedSha": "41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f"
+    },
+    {
+      "name": "xlsx",
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "subpath": "skills/xlsx",
+      "trust": "official-auto",
+      "lastSyncedSha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+    },
+    {
+      "name": "pdf",
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "subpath": "skills/pdf",
+      "trust": "official-auto",
+      "lastSyncedSha": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064"
+    },
+    {
+      "name": "docx",
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "subpath": "skills/docx",
+      "trust": "official-auto",
+      "lastSyncedSha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+    },
+    {
+      "name": "pptx",
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "subpath": "skills/pptx",
+      "trust": "official-auto",
+      "lastSyncedSha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+    },
+    {
+      "name": "skill-creator",
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "subpath": "skills/skill-creator",
+      "trust": "official-auto",
+      "lastSyncedSha": "b9e19e6f44773509fbdd7001d77ff41a49a486c1"
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "repo": "vercel-labs/agent-skills",
+      "branch": "main",
+      "subpath": "skills/react-best-practices",
+      "trust": "official-auto",
+      "skipFiles": [
+        "AGENTS.md"
+      ],
+      "lastSyncedSha": "dc8367e6f91c022d83361f03c3313fa05e848ee5"
+    },
+    {
+      "name": "emil-design-eng",
+      "repo": "emilkowalski/skills",
+      "branch": "main",
+      "subpath": "skills/emil-design-eng",
+      "trust": "community-pr",
+      "lastSyncedSha": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b"
+    },
+    {
+      "name": "apple-design",
+      "repo": "emilkowalski/skills",
+      "branch": "main",
+      "subpath": "skills/apple-design",
+      "trust": "community-pr",
+      "lastSyncedSha": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b"
+    },
+    {
+      "name": "animate",
+      "repo": "emilkowalski/skills",
+      "branch": "main",
+      "subpath": "skills/animate",
+      "trust": "community-pr",
+      "lastSyncedSha": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b"
+    },
+    {
+      "name": "design-taste-frontend",
+      "repo": "Leonxlnx/taste-skill",
+      "branch": "main",
+      "subpath": "skills/taste-skill",
+      "trust": "community-pr",
+      "lastSyncedSha": "b900a8075fd7a2449bd6f414a2ae79657e95363c"
+    },
+    {
+      "name": "banner-design",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "branch": "main",
+      "subpath": ".claude/skills/banner-design",
+      "trust": "community-pr",
+      "lastSyncedSha": "d95bdf56698277f3b83d034317984e33e683c66a"
+    },
+    {
+      "name": "beautiful-article",
+      "repo": "ConardLi/garden-skills",
+      "branch": "main",
+      "subpath": "skills/beautiful-article",
+      "trust": "community-pr",
+      "skipFiles": [
+        "README.md",
+        "README.zh-CN.md"
+      ],
+      "lastSyncedSha": "6c902cba185a931b3be050ea3f8a4ad10bb3e381"
+    },
+    {
+      "name": "humanizer",
+      "repo": "blader/humanizer",
+      "branch": "main",
+      "subpath": ".",
+      "trust": "community-pr",
+      "lastSyncedSha": "a32f24407364c74c812b43c15926d638bee1e072"
+    },
+    {
+      "name": "competitive-ads-extractor",
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "branch": "master",
+      "subpath": "competitive-ads-extractor",
+      "trust": "community-pr",
+      "lastSyncedSha": "044d48b594f060c164f3b20fac9ea01374721bca"
+    },
+    {
+      "name": "lead-research-assistant",
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "branch": "master",
+      "subpath": "lead-research-assistant",
+      "trust": "community-pr",
+      "lastSyncedSha": "044d48b594f060c164f3b20fac9ea01374721bca"
+    },
+    {
+      "name": "meeting-action-items",
+      "repo": "NousResearch/hermes-agent",
+      "branch": "main",
+      "subpath": "skills/productivity/meeting-action-items",
+      "trust": "community-pr",
+      "lastSyncedSha": "8112254f8a934626032579cae967b25b7795836d"
+    },
+    {
+      "name": "weekly-review-planning",
+      "repo": "NousResearch/hermes-agent",
+      "branch": "main",
+      "subpath": "skills/productivity/weekly-review-planning",
+      "trust": "community-pr",
+      "lastSyncedSha": "8112254f8a934626032579cae967b25b7795836d"
+    },
+    {
+      "name": "grounded-citations",
+      "repo": "NousResearch/hermes-agent",
+      "branch": "main",
+      "subpath": "skills/research/grounded-citations",
+      "trust": "community-pr",
+      "lastSyncedSha": "6fdc365d4bf9a7b37dd674a3d8dfb1215e44779b"
+    },
+    {
+      "name": "youtube-content",
+      "repo": "NousResearch/hermes-agent",
+      "branch": "main",
+      "subpath": "skills/media/youtube-content",
+      "trust": "community-pr",
+      "lastSyncedSha": "4278b6aa24b7abf80b90e42360afdeb957af2fd3"
+    }
+  ]
+}

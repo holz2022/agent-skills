@@ -52,7 +52,7 @@
 
 | 开源仓库 | 实时星标 | 最近提交日期 | 开源协议 |
 | :--- | :--- | :--- | :--- |
-| [`obra/superpowers`](https://github.com/obra/superpowers) | 328477 | 2026-11-28 | MIT |
+| [`obra/superpowers`](https://github.com/obra/superpowers) | 328479 | 2026-11-28 | MIT |
 | [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 63060 | 2026-11-26 | MIT |
 | [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 32923 | 2026-11-26 | MIT |
 | [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | 30598 | 2026-11-27 | MIT |

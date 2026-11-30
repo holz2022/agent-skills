@@ -49,6 +49,7 @@
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-11-30 | [‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release](https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/) |
 | 2026-11-27 | [Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together](https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/) |
 | 2026-11-24 | [Introducing Muse in the UK: A Personal AI Agent You Control](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/) |
 | 2026-11-24 | [Muse Now Available in the UK: Muse Does the Work, You Stay in Control](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/) |
@@ -56,7 +57,6 @@
 | 2026-11-20 | [Advancing Science Together: Highlights From the Open Source AI for Science Summit](https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/) |
 | 2026-11-19 | [Meta premieres India’s First Government-Led Microdrama Series on Scams Awareness](https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/) |
 | 2026-11-19 | [Forum, a Dedicated App for Facebook Groups, Is Now Available in Indonesia](https://about.fb.com/news/2026/11/forum-a-dedicated-app-for-facebook-groups-is-now-available-in-indonesia/) |
-| 2026-11-18 | [Our Approach to Updating Our Commercial Terms of Service](https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service/) |
 
 ---
 
@@ -79,7 +79,7 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-11-23 | [TikTok highlights 2026 holiday trends](https://www.socialmediatoday.com/news/tiktok-highlights-2026-holiday-trends/875560/) |
+| 2026-11-29 | [TikTok celebrates gamers at awards event](https://www.socialmediatoday.com/news/tiktok-celebrates-gamers-at-awards-event/875829/) |
 
 ---
 

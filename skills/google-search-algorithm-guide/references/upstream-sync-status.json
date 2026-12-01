@@ -1,9 +1,9 @@
 {
   "latestOfficialIncidentDate": "2026-11-24",
-  "latestBlogDate": "2026-11-16",
+  "latestBlogDate": "2026-12-01",
   "incidentCount": 11,
   "activeSystemsCount": 17,
-  "retiredSystemsCount": 4,
+  "retiredSystemsCount": 5,
   "incidents": [
     {
       "id": "AXrqxXXdtSjj3672ux7X",
@@ -96,6 +96,16 @@
   ],
   "blogs": [
     {
+      "date": "2026-12-01",
+      "title": "How to be heard within the AI search conversation",
+      "link": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+      "link": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+    },
+    {
       "date": "2026-11-16",
       "title": "New filtering and reporting capabilities in the Search Analytics API",
       "link": "https://developers.google.com/search/blog/2026/11/search-analytics-api-update"
@@ -134,16 +144,6 @@
       "date": "2026-09-14",
       "title": "Search Central Live India 2026: Bengaluru, We're Coming (For Real This Time)",
       "link": "https://developers.google.com/search/blog/2026/09/search-central-live-india-2026"
-    },
-    {
-      "date": "2026-09-08",
-      "title": "Search Central Live is coming to Bogota and Ciudad de México",
-      "link": "https://developers.google.com/search/blog/2026/09/search-central-live-mexico-and-colombia"
-    },
-    {
-      "date": "2026-08-28",
-      "title": "Update to the Site Reputation Policy",
-      "link": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy"
     }
   ],
   "activeSystems": [
@@ -232,75 +232,79 @@
     {
       "id": "penguin-system",
       "label": "Penguin system"
+    },
+    {
+      "id": "send-feedback",
+      "label": "Send feedback on these resources"
     }
   ],
   "upstreamRepos": [
     {
       "repo": "obra/superpowers",
-      "stars": 330304,
+      "stars": 330602,
       "pushedAt": "2026-11-28",
       "license": "MIT",
       "url": "https://github.com/obra/superpowers"
     },
     {
       "repo": "coreyhaines31/marketingskills",
-      "stars": 63517,
-      "pushedAt": "2026-11-26",
+      "stars": 63770,
+      "pushedAt": "2026-12-01",
       "license": "MIT",
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
       "repo": "AgriciDaniel/claude-seo",
-      "stars": 33434,
-      "pushedAt": "2026-11-30",
+      "stars": 33907,
+      "pushedAt": "2026-12-01",
       "license": "MIT",
       "url": "https://github.com/AgriciDaniel/claude-seo"
     },
     {
       "repo": "alirezarezvani/claude-skills",
-      "stars": 30680,
-      "pushedAt": "2026-11-30",
+      "stars": 30767,
+      "pushedAt": "2026-12-01",
       "license": "MIT",
       "url": "https://github.com/alirezarezvani/claude-skills"
     },
     {
       "repo": "irinabuht12-oss/marketing-skills",
-      "stars": 8516,
+      "stars": 8549,
       "pushedAt": "2026-10-27",
       "license": "N/A",
       "url": "https://github.com/irinabuht12-oss/marketing-skills"
     },
     {
       "repo": "nexscope-ai/eCommerce-Skills",
-      "stars": 1582,
+      "stars": 1592,
       "pushedAt": "2026-11-11",
       "license": "MIT",
       "url": "https://github.com/nexscope-ai/eCommerce-Skills"
     },
     {
       "repo": "Jakeschincariol/instagram-agent-skill",
-      "stars": 10533,
+      "stars": 10953,
       "pushedAt": "2026-09-13",
       "license": "MIT",
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
     },
     {
       "repo": "Jakeschincariol/youtube-agent-skill",
-      "stars": 8138,
+      "stars": 8337,
       "pushedAt": "2026-09-16",
       "license": "MIT",
       "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
     },
     {
       "repo": "wondelai/skills",
-      "stars": 2826,
-      "pushedAt": "2026-11-21",
+      "stars": 2836,
+      "pushedAt": "2026-11-30",
       "license": "MIT",
       "url": "https://github.com/wondelai/skills"
     },
     {
       "repo": "vercel-labs/agent-skills",
-      "stars": 35208,
+      "stars": 35306,
       "pushedAt": "2026-11-20",
       "license": "N/A",
       "url": "https://github.com/vercel-labs/agent-skills"

@@ -2,7 +2,7 @@
 
 > **说明**：本文件由仓内自动化脚本 `scripts/sync_all_algorithms.mjs`（搭配云端定期工作流）从谷歌搜索官方接口直拉生成。内容仅依据上游官方事件变动而刷新，无上游新增时保持零噪点。
 > - 最近官方排名事件日期：**2026-11-24**
-> - 最近官方博客文章日期：**2026-11-16**
+> - 最近官方博客文章日期：**2026-12-01**
 
 ---
 
@@ -27,7 +27,7 @@
 ## 二、谷歌官方活跃与已整合排名系统目录检测（`ranking-systems-guide`）
 
 - **活跃系统 (17 项)**：`#bert` (BERT) · `#crisis-info` (Crisis information systems) · `#deduplication` (Deduplication systems) · `#exact-match` (Exact match domain system) · `#freshness` (Freshness systems) · `#link-analysis` (Link analysis systems and PageRank) · `#local-news` (Local news systems) · `#mum` (MUM) · `#neural-matching` (Neural matching) · `#original-content` (Original content systems) · `#removals` (Removal-based demotion systems) · `#passage-ranking-system` (Passage ranking system) · `#rankbrain` (RankBrain) · `#reliable-information-systems` (Reliable information systems) · `#reviews-system` (Reviews system) · `#site-diversity-system` (Site diversity system) · `#spam-detection-systems` (Spam detection systems)
-- **已整合 / 历史系统 (4 项)**：`#helpful-content` (Helpful content system) · `#hummingbird` (Hummingbird) · `#panda-system` (Panda system) · `#penguin-system` (Penguin system)
+- **已整合 / 历史系统 (5 项)**：`#helpful-content` (Helpful content system) · `#hummingbird` (Hummingbird) · `#panda-system` (Panda system) · `#penguin-system` (Penguin system) · `#send-feedback` (Send feedback on these resources)
 
 ---
 
@@ -35,6 +35,8 @@
 
 | 发布日期 (UTC) | 官方原文标题与链接 |
 | :--- | :--- |
+| 2026-12-01 | [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) |
+| 2026-12-01 | [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) |
 | 2026-11-16 | [New filtering and reporting capabilities in the Search Analytics API](https://developers.google.com/search/blog/2026/11/search-analytics-api-update) |
 | 2026-11-11 | [Moving to a CDN without overwhelming your origin (or blocking Googlebot)](https://developers.google.com/search/blog/2026/11/crawling-cdn) |
 | 2026-11-04 | [Search Central Live in Zurich is back!](https://developers.google.com/search/blog/2026/11/search-central-live-zurich-2026) |
@@ -43,8 +45,6 @@
 | 2026-09-24 | [Announcing web multimodal Search performance reporting in Search Console](https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc) |
 | 2026-09-16 | [Search Central Live Deep Dive Europe 2026: Meet the community speakers](https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers) |
 | 2026-09-14 | [Search Central Live India 2026: Bengaluru, We're Coming (For Real This Time)](https://developers.google.com/search/blog/2026/09/search-central-live-india-2026) |
-| 2026-09-08 | [Search Central Live is coming to Bogota and Ciudad de México](https://developers.google.com/search/blog/2026/09/search-central-live-mexico-and-colombia) |
-| 2026-08-28 | [Update to the Site Reputation Policy](https://developers.google.com/search/blog/2026/08/update-site-reputation-policy) |
 
 ---
 
@@ -52,13 +52,13 @@
 
 | 开源仓库 | 实时星标 | 最近提交日期 | 开源协议 |
 | :--- | :--- | :--- | :--- |
-| [`obra/superpowers`](https://github.com/obra/superpowers) | 330304 | 2026-11-28 | MIT |
-| [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 63517 | 2026-11-26 | MIT |
-| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 33434 | 2026-11-30 | MIT |
-| [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | 30680 | 2026-11-30 | MIT |
-| [`irinabuht12-oss/marketing-skills`](https://github.com/irinabuht12-oss/marketing-skills) | 8516 | 2026-10-27 | N/A |
-| [`nexscope-ai/eCommerce-Skills`](https://github.com/nexscope-ai/eCommerce-Skills) | 1582 | 2026-11-11 | MIT |
-| [`Jakeschincariol/instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) | 10533 | 2026-09-13 | MIT |
-| [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) | 8138 | 2026-09-16 | MIT |
-| [`wondelai/skills`](https://github.com/wondelai/skills) | 2826 | 2026-11-21 | MIT |
-| [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 35208 | 2026-11-20 | N/A |
+| [`obra/superpowers`](https://github.com/obra/superpowers) | 330602 | 2026-11-28 | MIT |
+| [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 63770 | 2026-12-01 | MIT |
+| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 33907 | 2026-12-01 | MIT |
+| [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | 30767 | 2026-12-01 | MIT |
+| [`irinabuht12-oss/marketing-skills`](https://github.com/irinabuht12-oss/marketing-skills) | 8549 | 2026-10-27 | N/A |
+| [`nexscope-ai/eCommerce-Skills`](https://github.com/nexscope-ai/eCommerce-Skills) | 1592 | 2026-11-11 | MIT |
+| [`Jakeschincariol/instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) | 10953 | 2026-09-13 | MIT |
+| [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) | 8337 | 2026-09-16 | MIT |
+| [`wondelai/skills`](https://github.com/wondelai/skills) | 2836 | 2026-11-30 | MIT |
+| [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 35306 | 2026-11-20 | N/A |

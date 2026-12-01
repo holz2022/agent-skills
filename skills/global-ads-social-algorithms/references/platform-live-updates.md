@@ -11,6 +11,7 @@
 ### 1. Google Ads & Commerce 官方产品博客
 | 发布日期 (UTC) | 官方标题与链接 |
 | :--- | :--- |
+| 2026-11-30 | [What this year’s Black Friday trends say about how people shop](https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/) |
 | 2026-11-19 | [Build strategic A/B tests to grow your ad performance.](https://blog.google/products/ads-commerce/ads-decoded-ab-testing/) |
 | 2026-11-18 | [Win the holiday shopping season with November’s Demand Gen Drop.](https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/) |
 | 2026-11-16 | [How to find the best Black Friday deals and shop smarter](https://blog.google/products-and-platforms/products/shopping/black-friday-cyber-monday-shopping-tips-2026/) |
@@ -18,7 +19,6 @@
 | 2026-11-09 | [Holiday 100: Your guide to this year’s top trending gifts](https://blog.google/products-and-platforms/products/shopping/holiday-100-gift-guide-2026/) |
 | 2026-10-28 | [Ads in AI Mode expand to new markets.](https://blog.google/products/ads-commerce/ads-in-ai-mode-global/) |
 | 2026-10-28 | [Adapt your ad strategy to meet the way people search today.](https://blog.google/products/ads-commerce/ads-decoded-podcast-search-data/) |
-| 2026-10-21 | [New bidding and budgeting tools can transform your upcoming holiday ad strategy.](https://blog.google/products/ads-commerce/holiday-shopping-bidding-budgeting/) |
 
 ### 2. Google Ads API 官方版本发布记录
 | 发布日期 | 版本与说明链接 |
@@ -49,6 +49,7 @@
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-12-01 | [New Ways to Find, Start, and Join Communities on Threads](https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/) |
 | 2026-11-30 | [‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release](https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/) |
 | 2026-11-27 | [Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together](https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/) |
 | 2026-11-24 | [Introducing Muse in the UK: A Personal AI Agent You Control](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/) |
@@ -56,7 +57,6 @@
 | 2026-11-23 | [Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine](https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/) |
 | 2026-11-20 | [Advancing Science Together: Highlights From the Open Source AI for Science Summit](https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/) |
 | 2026-11-19 | [Meta premieres India’s First Government-Led Microdrama Series on Scams Awareness](https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/) |
-| 2026-11-19 | [Forum, a Dedicated App for Facebook Groups, Is Now Available in Indonesia](https://about.fb.com/news/2026/11/forum-a-dedicated-app-for-facebook-groups-is-now-available-in-indonesia/) |
 
 ---
 
@@ -79,7 +79,9 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
+| 2026-11-30 | [TikTok kicks off the holidays with Mariah Carey livestream](https://www.socialmediatoday.com/news/tiktok-kicks-off-the-holidays-with-mariah-carey-livestream/875930/) |
 | 2026-11-29 | [TikTok celebrates gamers at awards event](https://www.socialmediatoday.com/news/tiktok-celebrates-gamers-at-awards-event/875829/) |
+| 2026-11-30 | [How to use TikTok: A beginner’s guide for 2027](https://blog.hootsuite.com/how-to-use-tiktok/) |
 
 ---
 
@@ -87,4 +89,5 @@
 
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
+| 2026-11-30 | [LinkedIn implements restrictions on personal data access](https://www.socialmediatoday.com/news/linkedin-implements-restrictions-on-personal-data-access/875937/) |
 | 2026-11-24 | [48 LinkedIn statistics for 2026 to shape your strategy](https://blog.hootsuite.com/linkedin-statistics/) |

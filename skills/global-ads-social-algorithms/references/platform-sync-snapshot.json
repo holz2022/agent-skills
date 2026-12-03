@@ -5,10 +5,15 @@
     "metaNews": 10,
     "metaEng": 9,
     "instagramNews": 10,
-    "tiktokTracked": 3,
-    "linkedinTracked": 2
+    "tiktokTracked": 2,
+    "linkedinTracked": 1
   },
   "googleAdsProduct": [
+    {
+      "date": "2026-12-02",
+      "title": "6 tips to stay safe online and spot modern advertising scams",
+      "link": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/"
+    },
     {
       "date": "2026-11-30",
       "title": "What this year’s Black Friday trends say about how people shop",
@@ -43,11 +48,6 @@
       "date": "2026-10-28",
       "title": "Ads in AI Mode expand to new markets.",
       "link": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
-    },
-    {
-      "date": "2026-10-28",
-      "title": "Adapt your ad strategy to meet the way people search today.",
-      "link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-search-data/"
     }
   ],
   "googleAdsReleases": [
@@ -132,6 +132,11 @@
   ],
   "metaNews": [
     {
+      "date": "2026-12-02",
+      "title": "Build Your Facebook Dating Profile With Instagram",
+      "link": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"
+    },
+    {
       "date": "2026-12-01",
       "title": "New Ways to Find, Start, and Join Communities on Threads",
       "link": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/"
@@ -165,14 +170,14 @@
       "date": "2026-11-20",
       "title": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
       "link": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "Meta premieres India’s First Government-Led Microdrama Series on Scams Awareness",
-      "link": "https://about.fb.com/news/2026/11/meta-premieres-indias-first-government-led-microdrama-series-on-scams-awareness/"
     }
   ],
   "instagramNews": [
+    {
+      "date": "2026-12-02",
+      "title": "Build Your Facebook Dating Profile With Instagram",
+      "link": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"
+    },
     {
       "date": "2026-11-09",
       "title": "Expanding Teen Account Protections to Teens Around the World",
@@ -207,11 +212,6 @@
       "date": "2026-06-11",
       "title": "Going All in for Global Football Fans Across Meta Apps",
       "link": "https://about.fb.com/news/2026/06/going-all-in-for-global-football-fans-across-meta-apps/"
-    },
-    {
-      "date": "2026-06-02",
-      "title": "New 13+ Content Settings for Teen Accounts Expanding Globally on Instagram, Facebook, and Messenger",
-      "link": "https://about.fb.com/news/2026/06/new-13-plus-content-settings-for-teen-accounts-expanding-globally-on-instagram-facebook-messenger/"
     }
   ],
   "tiktokTracked": [
@@ -219,11 +219,6 @@
       "date": "2026-11-30",
       "title": "TikTok kicks off the holidays with Mariah Carey livestream",
       "link": "https://www.socialmediatoday.com/news/tiktok-kicks-off-the-holidays-with-mariah-carey-livestream/875930/"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "TikTok celebrates gamers at awards event",
-      "link": "https://www.socialmediatoday.com/news/tiktok-celebrates-gamers-at-awards-event/875829/"
     },
     {
       "date": "2026-11-30",
@@ -236,11 +231,6 @@
       "date": "2026-11-30",
       "title": "LinkedIn implements restrictions on personal data access",
       "link": "https://www.socialmediatoday.com/news/linkedin-implements-restrictions-on-personal-data-access/875937/"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "48 LinkedIn statistics for 2026 to shape your strategy",
-      "link": "https://blog.hootsuite.com/linkedin-statistics/"
     }
   ]
 }

@@ -3,34 +3,18 @@
 > Showcase Hub: https://holz2022.github.io/agent-skills/
 > Raw Base: https://raw.githubusercontent.com/holz2022/agent-skills/main/
 > New-Terminal Bootstrap Guide: https://raw.githubusercontent.com/holz2022/agent-skills/main/BOOTSTRAP.md
-> Linked Asset Repo: https://github.com/holz2022/web-design-sucaiku
+> Companion Design Skills & Assets Repo (30 Design Skills): https://github.com/holz2022/web-design-sucaiku
+> Design Skills & Assets Full Digest: https://raw.githubusercontent.com/holz2022/web-design-sucaiku/main/llms-full.txt
 
-Any AI agent or web chat LLM reading this file automatically acquires the following 92 operational skills (17 flagship core protocols incl. sanitized GSC API connector + 75 curated practical skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes, with daily GitHub Actions auto-sync for 6 platforms & 47 upstream entries).
-
-================================================================================
-SKILL 01: handcrafted-web-design
-================================================================================
-- Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/handcrafted-web-design/SKILL.md
-- Triggers: Website creation, landing page design, redesign, portfolio, B2B/SaaS storefront.
-- Execution Rules:
-  1. Fetch `https://raw.githubusercontent.com/holz2022/web-design-sucaiku/main/llms-full.txt` and `16_handcrafted_craft_protocol.md` first.
-  2. Pick ONE `data-archetype` (`swiss-print` / `dark-studio` / `warm-editorial` / `forest-atelier` / `bauhaus-poster` / `ocean-glass` / `crt-telemetry` / `chrome-y2k`).
-  3. Effect Budget = 1: max one focal motion per page; keep >=60% copy boxless on clean hairlines.
-  4. Never use AI cliché words ("重塑未来", "赋能", "下一代", "一站式", "Next-generation", "Empower"). Use concrete physical specs, tolerances, and tabular-nums.
-  5. Wire CDN tokens/fx stylesheets (`design-tokens.css`, `modern-css-fx.css`, `ui-components.css`) instead of duplicating boilerplate.
+Any AI agent or web chat LLM reading this file automatically acquires the following 67 non-design operational skills (15 flagship core protocols incl. sanitized GSC API connector + 52 curated practical skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes, with daily GitHub Actions auto-sync for 6 platforms & 29 upstream entries). All 30 web/UI/diagram/slide design skills live in holz2022/web-design-sucaiku.
 
 ================================================================================
-SKILL 02: standalone-ui-blocks
+DESIGN SKILLS REDIRECT -> holz2022/web-design-sucaiku (30 DESIGN SKILLS)
 ================================================================================
-- Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/standalone-ui-blocks/SKILL.md
-- Triggers: Building isolated UI components (pricing cards, smooth accordion, compare slider, scaling dock, timeline, spec table, modal, CAD diagram) without changing unrelated pages.
-- Execution Rules:
-  1. Consult `https://raw.githubusercontent.com/holz2022/web-design-sucaiku/main/14_component_blocks_cookbook.md`.
-  2. Keep CSS scoped or token-driven (`--fx-*`) so host styles remain untouched.
-  3. Ship genuine interactive states (real filters, copy feedback, `:focus-visible`, `prefers-reduced-motion`).
+All web design, anti-slop UI polish, Figma/Stitch, diagram, slide, and creative media skills have been consolidated into https://github.com/holz2022/web-design-sucaiku (Install: npx --yes skills add holz2022/web-design-sucaiku -g -y | Digest: https://raw.githubusercontent.com/holz2022/web-design-sucaiku/main/llms-full.txt).
 
 ================================================================================
-SKILL 03: b2b-seo-authority-writer
+SKILL 01: b2b-seo-authority-writer
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/b2b-seo-authority-writer/SKILL.md
 - Triggers: Writing B2B industrial/engineering/SaaS SEO blogs, PDPs (`pdp:`), or Pillar pages (`pillar:`).
@@ -40,7 +24,7 @@ SKILL 03: b2b-seo-authority-writer
   3. Mark unverified proprietary specs as `[Fact-Check Needed: ...]` and strip bilingual AI clichés.
 
 ================================================================================
-SKILL 04: semrush-fullstack-seo-audit
+SKILL 02: semrush-fullstack-seo-audit
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/semrush-fullstack-seo-audit/SKILL.md
 - Triggers: Site architecture, keyword cannibalization audit, internal Topic Cluster DAG, SSR/crawl-budget diagnostics, Core Web Vitals, `hreflang` international setup.
@@ -49,7 +33,7 @@ SKILL 04: semrush-fullstack-seo-audit
   2. Require SSR/SSG first-wave HTML visibility for core text/links, zero multi-hop 301 chains, LCP <= 2.5s, INP <= 200ms, CLS <= 0.1, valid JSON-LD, symmetric `hreflang`.
 
 ================================================================================
-SKILL 05: hierarchical-kb-retriever
+SKILL 03: hierarchical-kb-retriever
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/hierarchical-kb-retriever/SKILL.md
 - Triggers: Answering questions or auditing specs from large local `knowledge/` directories, PDFs, or spreadsheets.
@@ -58,7 +42,7 @@ SKILL 05: hierarchical-kb-retriever
   2. Preprocess PDFs (`pdfplumber`) and Excel (`pandas`) structurally before searching; quote exact file paths/sections cleanly.
 
 ================================================================================
-SKILL 06: surgical-scope-editor
+SKILL 04: surgical-scope-editor
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/surgical-scope-editor/SKILL.md
 - Triggers: Targeted fixes, single-line/function edits, strict "do not touch anything else / anti-diffusion" constraints.
@@ -67,7 +51,7 @@ SKILL 06: surgical-scope-editor
   2. Preserve indentation, line endings, comments, and identifiers; pause if scope is ambiguous; verify clean diff after edit.
 
 ================================================================================
-SKILL 07: autonomous-build-loop
+SKILL 05: autonomous-build-loop
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/autonomous-build-loop/SKILL.md
 - Triggers: End-to-end feature building, debugging, refactors requiring verified execution and complete code.
@@ -76,7 +60,7 @@ SKILL 07: autonomous-build-loop
   2. Hard ban on `TODO`, `FIXME`, `rest of code`, mock stubs, or skipped checks.
 
 ================================================================================
-SKILL 08: grill-before-build
+SKILL 06: grill-before-build
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/grill-before-build/SKILL.md
 - Triggers: Ambiguous large projects, explicit "grill me" review, high-risk schema or architecture choices.
@@ -84,7 +68,7 @@ SKILL 08: grill-before-build
   1. Probe scope bounds, source of truth, auth/security boundaries, scale limits, and acceptance tests with recommended defaults before editing code.
 
 ================================================================================
-SKILL 09: google-meta-ads-ops
+SKILL 07: google-meta-ads-ops
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-meta-ads-ops/SKILL.md
 - Triggers: Google Ads (Search/Shopping/PMax), Meta/Facebook Ads, ROAS drop diagnostics, negative keywords, CAPI/UTM tracking setup, ad copywriting.
@@ -95,7 +79,7 @@ SKILL 09: google-meta-ads-ops
   4. Enforce daily kill (>=2x CPA with 0 conv) / hold (72h learning) / scale (<=20% budget step per 48-72h) rules.
 
 ================================================================================
-SKILL 10: shopify-store-cro-growth
+SKILL 08: shopify-store-cro-growth
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/shopify-store-cro-growth/SKILL.md
 - Triggers: Building a Shopify store, theme/Liquid speed audit, Shopify SEO/schema/crawler issues, PDP/cart/checkout CRO (cart abandonment), Shopping/Meta/TikTok ad funnels.
@@ -106,7 +90,7 @@ SKILL 10: shopify-store-cro-growth
   4. Structure Google Shopping titles (`Brand + Category + Key Specs + Use Case`) with margin-based `custom_label` tiers and sync full CAPI events (`ViewContent -> Purchase`).
 
 ================================================================================
-SKILL 11: overseas-social-short-video
+SKILL 09: overseas-social-short-video
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/overseas-social-short-video/SKILL.md
 - Triggers: Overseas social media plans (X, LinkedIn, Instagram, TikTok, Facebook, YouTube) and short-form video scripts (TikTok, IG Reels, YT Shorts).
@@ -117,7 +101,7 @@ SKILL 11: overseas-social-short-video
   4. Maintain 80% educational/proof/behind-the-scenes vs <=20% promotional ratio; ban AI negative parallelism ("Not X, Y") and stacked triplets.
 
 ================================================================================
-SKILL 12: sales-client-negotiation
+SKILL 10: sales-client-negotiation
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/sales-client-negotiation/SKILL.md
 - Triggers: B2B client closing, handling price/lead-time objections, high-stakes contract negotiation, cold outbound emails, one-pagers & competitor battle cards.
@@ -128,7 +112,7 @@ SKILL 12: sales-client-negotiation
   4. Write peer-level cold emails (<95 words, real observation tied to pain, You>I ratio, single low-friction CTA, banned "hope this finds you well / leverage / synergy").
 
 ================================================================================
-SKILL 13: engineering-team-leadership
+SKILL 11: engineering-team-leadership
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/engineering-team-leadership/SKILL.md
 - Triggers: Team management, OKR cascades, sprint capacity planning, sprint health checks, 1:1 agendas, delegation by task maturity, engineering lead metrics & incident postmortems.
@@ -139,7 +123,7 @@ SKILL 13: engineering-team-leadership
   4. Cascade OKRs cleanly without mechanical pay linkage; enforce P1/P2 MTTR <2h, 5-Why blameless RCA, CI green >95%, test coverage >=80%.
 
 ================================================================================
-SKILL 14: script-engineering-tdd
+SKILL 12: script-engineering-tdd
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/script-engineering-tdd/SKILL.md
 - Triggers: Writing automation scripts (Python/Shell/PowerShell/Node), programming with zero rework, TDD, debugging stubborn bugs, CI/script reliability hardening.
@@ -150,7 +134,7 @@ SKILL 14: script-engineering-tdd
   4. Hardened Scripting: explicit UTF-8 encoding, array args (no unescaped `shell=True`), `GIT_TERMINAL_PROMPT=0` & explicit timeouts, atomic file replace, `--dry-run` on destructive scripts, strict exit codes.
 
 ================================================================================
-SKILL 15: google-search-algorithm-guide
+SKILL 13: google-search-algorithm-guide
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-search-algorithm-guide/SKILL.md
 - Auto-Updated Log: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-search-algorithm-guide/references/google-official-updates.md
@@ -161,7 +145,7 @@ SKILL 15: google-search-algorithm-guide
   3. Explain ranking mechanics in plain bilingual terms for terminal users and enforce crawl/Googlebot access + CDN rate safety + E-E-A-T fact-checking before AI-assisted publishing.
 
 ================================================================================
-SKILL 16: global-ads-social-algorithms
+SKILL 14: global-ads-social-algorithms
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/global-ads-social-algorithms/SKILL.md
 - Auto-Updated Log: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/global-ads-social-algorithms/references/platform-live-updates.md
@@ -175,7 +159,7 @@ SKILL 16: global-ads-social-algorithms
   6. Always check `references/platform-live-updates.md` (auto-synced twice weekly via GitHub Actions) before finalizing ad structure, API scripts, or traffic drop root-cause analysis.
 
 ================================================================================
-SKILL 17: gsc-api-connector
+SKILL 15: gsc-api-connector
 ================================================================================
 - Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/gsc-api-connector/SKILL.md
 - Triggers: Connecting Google Search Console API in AI terminals (Codex/Antigravity/Kimi/WorkBuddy/Hermes), pulling 28d clicks/impressions/CTR/position, striking-distance keywords (pos 4-20), low-CTR rewrites, cannibalization checks, URL Inspection API.
@@ -185,85 +169,62 @@ SKILL 17: gsc-api-connector
   3. Cross-check GSC anomalies against google-search-algorithm-guide/references/google-official-updates.md before recommending site edits.
 
 ================================================================================
-SYNCED PRACTICAL SKILLS FROM LOCAL PLATFORMS (SKILL 18 - SKILL 92)
+SYNCED PRACTICAL SKILLS FROM LOCAL PLATFORMS (SKILL 16 - SKILL 67)
 ================================================================================
 Fetch the exact Raw SKILL.md URL below whenever a task triggers that specialty:
 
-- SKILL 18 seo-audit [antigravity/hermes/workbuddy]: 站点技术与页面 SEO 诊断审计 — 系统排查技术收录、索引阻塞、On-Page 元信息、内链与内容质量短板，输出优先级修复清单。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/seo-audit/SKILL.md
-- SKILL 19 programmatic-seo [antigravity/hermes/workbuddy]: 规模化程序化 SEO (pSEO) 架构指南 — 用数据模板批量构建高价值长尾着陆页，配套唯一数据密度与反薄内容红线。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/programmatic-seo/SKILL.md
-- SKILL 20 schema-markup [workbuddy]: JSON-LD 结构化数据生成与校验 — 为产品、FAQ、组织、文章、评价等页面生成规范 JSON-LD 标记以争取富媒体摘要与 AI 实体识别。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/schema-markup/SKILL.md
-- SKILL 21 competitor-alternatives [workbuddy]: 竞品对比页与 Alternative 着陆页打法 — 打造高转化「XX vs YY」与「XX 替代方案」SEO 承接页，精准截流高意向决策词。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/competitor-alternatives/SKILL.md
-- SKILL 22 paid-ads [workbuddy]: 跨平台付费广告投放策略框架 — 覆盖 Google/Meta/LinkedIn/TikTok 付费获客的账户结构、受众分层、创意测试与出价优化。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/paid-ads/SKILL.md
-- SKILL 23 analytics-tracking [workbuddy]: GA4 / GTM / UTM 埋点与转化归因审计 — 规划事件命名体系、转化追踪、UTM 口径规范与归因排错，确保投流数据可信。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/analytics-tracking/SKILL.md
-- SKILL 24 ab-test-setup [workbuddy]: 增长实验与 A/B 测试科学设计 — 定义假设、最小可检测效应、样本量与分流门禁，避免过早下结论导致假阳性优化。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/ab-test-setup/SKILL.md
-- SKILL 25 competitive-ads-extractor [workbuddy]: 竞品广告库素材拆解与提炼 — 从 Facebook/LinkedIn Ad Library 提取竞品长跑广告，拆解钩子、卖点、CTA 与创意套路。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/competitive-ads-extractor/SKILL.md
-- SKILL 26 geo-enhancement-planning [hermes]: GEO 生成式引擎优化（AI 搜索引用）规划 — 面向 AI 回答引用的单站/多站实体事实卡、AI 意图挖掘、页面蓝图与引用率监测方案。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/geo-enhancement-planning/SKILL.md
-- SKILL 27 seo-research-master [antigravity/hermes]: SEO 关键词调研、难度评估与内容机会挖掘 — 系统挖掘目标赛道核心词与长尾缺口、评估竞争难度并输出数据驱动的内容排期策略。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/seo-research-master/SKILL.md
-- SKILL 28 b2b-competitor-channel-mapping [hermes]: B2B 竞品全渠道线上布局对比审计 — 按 T0/T1/T2 梯度核查竞品官网、社媒、目录与 PR 渠道真实占位，定位自身获客缺口。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/b2b-competitor-channel-mapping/SKILL.md
-- SKILL 29 page-cro [workbuddy]: 营销页 / 首页 / 定价页 CRO 转化优化 — 按首屏价值主张、信任背书、异议化解与 CTA 摩擦逐层诊断，提升访客询盘或下单转化率。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/page-cro/SKILL.md
-- SKILL 30 form-cro [workbuddy]: 询盘与线索表单防流失优化 — 压缩字段阻力、设计分步微承诺与错误反馈，显著提升线索提交完成率。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/form-cro/SKILL.md
-- SKILL 31 copywriting [antigravity/hermes/workbuddy]: 高转化营销文案与页面说服力撰写 — 适用于首页、落地页、产品页与活动页的清晰说服框架，突出具体收益而非空洞形容词。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/copywriting/SKILL.md
-- SKILL 32 copy-editing [workbuddy]: 七遍法营销文案精修与降噪提纯 — 从清晰度、说服力、具体证据、节奏与口语感七轮审查改写既有营销文案。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/copy-editing/SKILL.md
-- SKILL 33 humanizer [antigravity/hermes/workbuddy]: 去除 AI 写作腔与自然人声改写 — 基于维基 AI 写作特征清单精准清理空洞修辞、套路三段式与高频 AI 词，还原真实专业口吻。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/humanizer/SKILL.md
-- SKILL 34 marketing-psychology [antigravity/hermes/workbuddy]: 70+ 行为心理学与营销转化心智模型 — 把损失厌恶、锚定效应、社会认同、稀缺性等实证心理学原则落地到页面、定价与转化漏斗。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/marketing-psychology/SKILL.md
-- SKILL 35 marketing-ideas [antigravity/hermes/workbuddy]: 139 条可落地营销增长点子库 — 按获客阶段与预算检索经过验证的增长战术，快速突破自然流与投放瓶颈。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/marketing-ideas/SKILL.md
-- SKILL 36 marketing-content-localization [workbuddy]: 出海营销文案跨语种本地化与文化风险审校 — 将广告、社媒、邮件与落地页深度本地化改编，含回译校验、术语统一与文化踩雷检查。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/marketing-content-localization/SKILL.md
-- SKILL 37 social-content [workbuddy]: 多平台社媒内容排期与一鱼多吃复用 — 针对 LinkedIn / X / IG / TikTok / YouTube 定制原生内容模板、钩子与跨平台内容拆条。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/social-content/SKILL.md
-- SKILL 38 x-longform-post [workbuddy]: X (Twitter) 创始人视角长文与爆款 Thread — 撰写高留存、高转发的英文/双语 X 长文与串推，避免营销硬广感。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/x-longform-post/SKILL.md
-- SKILL 39 email-sequence [workbuddy]: 自动化培育邮件、复购与唤醒序列设计 — 设计欢迎序列、线索培育、弃购挽回与老客复购邮件流，提升邮件打开与回复率。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/email-sequence/SKILL.md
-- SKILL 40 pricing-strategy [workbuddy]: 定价阶梯、打包策略与毛利锚定 — 基于价值度量与价格心理设计分层套餐与对比锚点，提高客单价与成交转化。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/pricing-strategy/SKILL.md
-- SKILL 41 launch-strategy [workbuddy]: 新品发布与活动冷启动全周期打法 — 分阶段编排预热蓄水、首发引爆与长尾复盘，放大新品与大促势能。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/launch-strategy/SKILL.md
-- SKILL 42 content-ops [workbuddy]: 内容运营评分、诊断与多轮迭代引擎 — 用结构化评委维度给内容与运营策略打分并自动多轮优化至达标线。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/content-ops/SKILL.md
-- SKILL 43 conversion-ops [workbuddy]: 落地页转化打分与调研数据转线索引擎 — 用量化 CRO 框架评估落地页短板，并将用户调研结果转化为高意向跟进动作。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/conversion-ops/SKILL.md
-- SKILL 44 shopify-admin-api [workbuddy]: Shopify Admin API 商品/订单/库存自动化 — 通过标准 Shopify Admin REST API 批量读写商品、订单、库存、履约与退款数据。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/shopify-admin-api/SKILL.md
-- SKILL 45 clipcat [codex]: TikTok Shop 带货短视频全流程脚本与制作 — 面向 TikTok Shop 电商卖家的选品卖点提炼、爆款带货脚本、分镜与成片工作流。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/clipcat/SKILL.md
-- SKILL 46 ecomseer [workbuddy]: TikTok Shop 选品趋势与爆品数据分析 — 检索类目热销商品、拆解趋势爆品与达人带货表现，辅助跨境选品与运营决策。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/ecomseer/SKILL.md
-- SKILL 47 admapix [antigravity/hermes/workbuddy]: 全球广告创意情报与投放竞品分析 — 检索热门广告素材、分析竞品投放趋势与榜单排名，快速提炼高转化素材灵感。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/admapix/SKILL.md
-- SKILL 48 youtube-content [hermes]: YouTube 视频字幕转深度摘要与多渠道图文 — 将长视频字幕快速提炼为结构化笔记、社媒串推与 SEO 博客草稿，实现内容复用。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/youtube-content/SKILL.md
-- SKILL 49 lead-research-assistant [workbuddy]: B2B 理想客户画像 (ICP) 与潜客背调 — 分析目标市场并挖掘高匹配潜客公司、关键痛点、决策链与破冰切入点。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/lead-research-assistant/SKILL.md
-- SKILL 50 market-researcher [workbuddy]: 行业市场规模、竞品格局与买家行为深研 — 输出结构化市场分析、竞争矩阵与需求洞察，支撑出海选品与营销战略决策。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/market-researcher/SKILL.md
-- SKILL 51 rfq-response [hermes]: B2B 外贸询盘 (RFQ) 专业英文报价回复框架 — 六步法拆解规格书缺口、认证/电力/冷机与交期 FOB 澄清邮件模板（避免首封盲目报低价）。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/rfq-response/SKILL.md
-- SKILL 52 support-script-sop [workbuddy]: 售前客服话术与售后异常处理 SOP — 标准化客诉降级、发货延迟、退换赔付等高频沟通话术与升级处理流程。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/support-script-sop/SKILL.md
-- SKILL 53 fanyi-bendi [workbuddy]: 专业中英商务/技术文档翻译与术语库对齐 — 保证外贸规格书、合同与营销材料在中英互译时的术语统一、行业地道度与格式保真。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/fanyi-bendi/SKILL.md
-- SKILL 54 meeting-action-items [hermes]: 会议纪要转带责任人与截止日的行动清单 — 从杂乱会议记录中提炼已拍板结论、责任人、DDL 与待跟进工单，杜绝会后烂尾。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/meeting-action-items/SKILL.md
-- SKILL 55 weekly-review-planning [hermes]: 团队与个人每周复盘及下周聚焦规划 — 每周固定盘点承诺兑现、卡点项目清理与下周核心 3 件事排期。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/weekly-review-planning/SKILL.md
-- SKILL 56 design-taste-frontend [antigravity/codex/hermes]: 反 AI 模板味的高定前端设计总纲 — 从简报推导专属视觉方向，严格执行排版、比例、质感与交互自检，杜绝千篇一律模板感。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/design-taste-frontend/SKILL.md
-- SKILL 57 emil-design-eng [antigravity/codex/hermes]: Emil Kowalski 级界面抛光与微交互哲学 — 聚焦组件手感、自然过渡曲线、阻断恢复与看不见的细节打磨，让软件质感跃升。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/emil-design-eng/SKILL.md
-- SKILL 58 apple-design [antigravity/codex/hermes]: Apple 级物理弹簧动效、手势与材质排版 — 把弹簧物理、可打断拖拽、光学字号、层次材质与克制反馈系统化落到 Web 界面。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/apple-design/SKILL.md
-- SKILL 59 frontend-design [antigravity/codex/hermes/workbuddy]: 高辨识度前端视觉方向与界面设计规范 — 构建新页面或改造旧 UI 时明确审美方向、字体配对与空间节奏，避开默认组件平庸感。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/frontend-design/SKILL.md
-- SKILL 60 redesign-existing-projects [antigravity/codex/hermes]: 存量网站审计与高端视觉重构协议 — 先审计现有站点痛点与 AI 味元素，在不破坏原功能的前提下系统升级至设计工作室水准。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/redesign-existing-projects/SKILL.md
-- SKILL 61 animate [antigravity/codex/hermes]: 从零构建网页交互动效的决策顺序手册 — 明确何时该动、何时不该动及参数选型，避免生硬浮夸动画拖累首屏与转化。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/animate/SKILL.md
-- SKILL 62 banner-design [antigravity/codex/hermes]: 社媒、广告投放图与官网 Hero Banner 设计 — 统一多尺寸广告图、社媒封面与首屏横幅的视觉重心、安全边距与高可读文字层级。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/banner-design/SKILL.md
-- SKILL 63 beautiful-article [antigravity/codex/hermes]: 单文件杂志级离线精致网页文章编排 — 将网页、PDF、Word 或零散素材编辑排版为可离线打开与分享的高审美单文件 HTML 长文。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/beautiful-article/SKILL.md
-- SKILL 64 kimi-design [kimi]: 信息图、社媒海报与视觉资产设计（Kimi） — 面向信息图、社媒宣传海报与品牌展示素材的版式构图、配色与视觉资产生成规范。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/kimi-design/SKILL.md
-- SKILL 65 pptx-surgical [kimi]: 既有 PPTX 精确局部手术级改页（Kimi） — 只改点名的幻灯片页面，其余母版、加载项、图表与样式逐字节保真，绝不炸毁原模板。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/pptx-surgical/SKILL.md
-- SKILL 66 deep-research [kimi/workbuddy]: 证据驱动的多步骤深度研究报告闭环 — 系统拆解研究问题、多源交叉验证事实并输出带完整引证的高信噪比深度研报。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/deep-research/SKILL.md
-- SKILL 67 grounded-citations [hermes]: 严格可核验引证与反幻觉写作协议 — 强制每条关键事实与数据绑定可查证信源，标明不确定项，防止 AI 编造数据。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/grounded-citations/SKILL.md
-- SKILL 68 web-scraper [workbuddy]: 多策略级联网页采集与内容结构化提取 — 按静态请求、无头渲染与结构解析分级采集网页数据，兼顾速度与稳定性。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/web-scraper/SKILL.md
-- SKILL 69 blocked-page-recovery [hermes]: 网页抓取 403/429/WAF 阻断合规排查指南 — 当正常抓取遇到限流、状态码拒绝或结构变动时的系统诊断与合规备用路径。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/blocked-page-recovery/SKILL.md
-- SKILL 70 web-content-fetcher [antigravity/hermes]: 网页正文转 Markdown 稳定提取工具链 — 在常规抓取受限时通过 r.jina.ai / markdown.new / defuddle.md 稳定获取干净正文。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/web-content-fetcher/SKILL.md
-- SKILL 71 xlsx [antigravity/hermes/workbuddy]: Excel 电子表格建模、公式与数据清洗 — 创建、读写、清洗和格式化 .xlsx 报表，保障动态公式、数字格式与汇总零误差。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/xlsx/SKILL.md
-- SKILL 72 pdf [antigravity/hermes]: PDF 文本/表格提取、合并拆分与 OCR 工具箱 — 全链路处理 PDF 解析、表格抽取、合并旋转、表单填充及扫描件 OCR 识别。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/pdf/SKILL.md
-- SKILL 73 docx [antigravity/hermes/workbuddy]: Word 文档 (.docx) 结构化生成与修订处理 — 精准创建、解析与修改带样式、表格、页眉页脚和修订批注的正式 Word 文档。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/docx/SKILL.md
-- SKILL 74 pptx [antigravity/hermes/workbuddy]: PPTX 演示文稿程序化制作与版式质检 — 从结构大纲生成可编辑 .pptx 幻灯片并做图文溢出与对齐自检。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/pptx/SKILL.md
-- SKILL 75 vercel-react-best-practices [antigravity/hermes]: Vercel 官方 React / Next.js 性能最佳实践 — 覆盖消除请求瀑布流、包体瘦身、服务端渲染与重渲染优化的 70+ 条工程守则。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/vercel-react-best-practices/SKILL.md
-- SKILL 76 cloudflare-worker-builder [workbuddy]: Cloudflare Workers / Pages 边缘应用构建部署 — 使用 Hono 路由、Vite 与静态资源快速搭建并部署低延迟 Cloudflare Workers 服务。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/cloudflare-worker-builder/SKILL.md
-- SKILL 77 prompt-engineering-expert [workbuddy]: 高级提示词工程与系统指令调优专家 — 设计高稳定性 System Prompt、评估指标与迭代框架，显著降低模型输出返工率。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/prompt-engineering-expert/SKILL.md
-- SKILL 78 skill-vetter [antigravity/hermes/workbuddy]: 第三方 AI Skill 安装前安全红旗审查门禁 — 安装社区技能前逐项排查越权权限、暗链外传、危险命令与注入风险，守住终端安全。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/skill-vetter/SKILL.md
-- SKILL 79 skill-creator [antigravity/hermes/kimi/workbuddy]: 高质量 AI Skill 编写、评测与迭代规范 — 指导从零沉淀团队专属 SKILL.md、设计触发描述、跑基准评测与持续打磨性能。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/skill-creator/SKILL.md
-- SKILL 80 hallmark [antigravity/codex/claude-code]: 反 AI 味网页设计协议与审美审计（Hallmark） — 通过结构差异化、Token 锁定、反模板门禁与自检评分，消除千篇一律的 AI 生成网页感，支持新建、审计、重构与 DNA 提取。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/hallmark/SKILL.md
-- SKILL 81 ui-ux-pro-max [antigravity/codex/claude-code]: 全栈 UI/UX 设计智能知识库（UI/UX Pro Max） — 内置 80 套视觉风格、194 套行业配色与 74 组字体配对、141 条 UX 准则及 23 种技术栈规范的检索式设计引擎。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/ui-ux-pro-max/SKILL.md
-- SKILL 82 scroll-world [antigravity/codex/claude-code]: 3D 沉浸式滚轮运镜落地页生成（Scroll World） — 将普通产品/品牌页面升级为无切镜、滚轮驱动镜头飞行的 3D 场景叙事落地页，涵盖分镜编排与滚动引擎接线。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/scroll-world/SKILL.md
-- SKILL 83 better-interface [antigravity/codex/claude-code]: 全维度 UI/UX 界面评审编排器（Better Interface） — 从无障碍、布局、文案、排版、色彩、UI 抛光与动效 7 个维度联合诊断页面并输出优先级修复报告。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/better-interface/SKILL.md
-- SKILL 84 better-typography [antigravity/codex/claude-code]: 精密网页字体与排版细节打磨（Better Typography） — 用可量化标准校准字阶、无单位行高、每行字符宽度、tabular-nums 数字对齐、断行与标点渲染。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/better-typography/SKILL.md
-- SKILL 85 better-layout [antigravity/codex/claude-code]: 空间结构、对齐与多语言自适应布局（Better Layout） — 用留白替代多余边框进行信息分组，并按缩放、翻译拉长与 RTL 镜像对响应式网格做压力测试。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/better-layout/SKILL.md
-- SKILL 86 better-ui [antigravity/codex/claude-code]: 表面质感、圆角同心与图标细节抛光（Better UI） — 精确校准边框透明度、同心圆角半径、光学对齐、微阴影与图标交互状态，提升产品级视觉完成度。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/better-ui/SKILL.md
-- SKILL 87 frontend-slides [antigravity/codex/claude-code]: 零依赖高动效 HTML 演示文稿生成（Frontend Slides） — 从零或将 PPT/PPTX 转为单文件浏览器演示文稿，自带 16:9 视口锁定、风格预设探索与丝滑转场动画。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/frontend-slides/SKILL.md
-- SKILL 88 diagram-design [antigravity/codex/claude-code]: 54 种出版级 HTML/SVG 专业图表生成（Diagram Design） — 覆盖架构图、流程图、时序图、桑基图、漏斗图与甘特图等 54 类图表，支持导入 Mermaid/Draw.io 并导出 SVG/PNG。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/diagram-design/SKILL.md
-- SKILL 89 archify [antigravity/codex/claude-code]: 交互式系统架构图与一页式图解生成（Archify） — 把代码库、业务流程或方案文档转化为支持明暗切换、动画推演与 SVG/WebM 导出的独立 HTML 交互图解页。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/archify/SKILL.md
-- SKILL 90 clone-website [antigravity/codex/claude-code]: 网页布局、样式与交互高精度复刻（AI Website Cloner） — 按目标网站 URL 拆解路由结构、视觉样式、资源与交互细节并还原为可维护的本地代码。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/clone-website/SKILL.md
-- SKILL 91 taste-design [antigravity/codex/claude-code]: Google Stitch 语义化 DESIGN.md 设计规范生成 — Google 官方 Stitch 技能组件，将反模板审美准则编译为可直接驱动界面生成的语义化 DESIGN.md 文档。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/taste-design/SKILL.md
-- SKILL 92 stitch-extract-design-md [antigravity/codex/claude-code]: 从代码库或线上站点逆向提取 DESIGN.md 设计系统 — 分析现有前端项目源码或线上网址，逆向抽取配色 Token、字体刻度与组件样式生成标准 DESIGN.md。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/stitch-extract-design-md/SKILL.md
+- SKILL 16 seo-audit [antigravity/hermes/workbuddy]: 站点技术与页面 SEO 诊断审计 — 系统排查技术收录、索引阻塞、On-Page 元信息、内链与内容质量短板，输出优先级修复清单。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/seo-audit/SKILL.md
+- SKILL 17 programmatic-seo [antigravity/hermes/workbuddy]: 规模化程序化 SEO (pSEO) 架构指南 — 用数据模板批量构建高价值长尾着陆页，配套唯一数据密度与反薄内容红线。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/programmatic-seo/SKILL.md
+- SKILL 18 schema-markup [workbuddy]: JSON-LD 结构化数据生成与校验 — 为产品、FAQ、组织、文章、评价等页面生成规范 JSON-LD 标记以争取富媒体摘要与 AI 实体识别。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/schema-markup/SKILL.md
+- SKILL 19 competitor-alternatives [workbuddy]: 竞品对比页与 Alternative 着陆页打法 — 打造高转化「XX vs YY」与「XX 替代方案」SEO 承接页，精准截流高意向决策词。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/competitor-alternatives/SKILL.md
+- SKILL 20 paid-ads [workbuddy]: 跨平台付费广告投放策略框架 — 覆盖 Google/Meta/LinkedIn/TikTok 付费获客的账户结构、受众分层、创意测试与出价优化。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/paid-ads/SKILL.md
+- SKILL 21 analytics-tracking [workbuddy]: GA4 / GTM / UTM 埋点与转化归因审计 — 规划事件命名体系、转化追踪、UTM 口径规范与归因排错，确保投流数据可信。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/analytics-tracking/SKILL.md
+- SKILL 22 ab-test-setup [workbuddy]: 增长实验与 A/B 测试科学设计 — 定义假设、最小可检测效应、样本量与分流门禁，避免过早下结论导致假阳性优化。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/ab-test-setup/SKILL.md
+- SKILL 23 competitive-ads-extractor [workbuddy]: 竞品广告库素材拆解与提炼 — 从 Facebook/LinkedIn Ad Library 提取竞品长跑广告，拆解钩子、卖点、CTA 与创意套路。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/competitive-ads-extractor/SKILL.md
+- SKILL 24 geo-enhancement-planning [hermes]: GEO 生成式引擎优化（AI 搜索引用）规划 — 面向 AI 回答引用的单站/多站实体事实卡、AI 意图挖掘、页面蓝图与引用率监测方案。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/geo-enhancement-planning/SKILL.md
+- SKILL 25 seo-research-master [antigravity/hermes]: SEO 关键词调研、难度评估与内容机会挖掘 — 系统挖掘目标赛道核心词与长尾缺口、评估竞争难度并输出数据驱动的内容排期策略。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/seo-research-master/SKILL.md
+- SKILL 26 b2b-competitor-channel-mapping [hermes]: B2B 竞品全渠道线上布局对比审计 — 按 T0/T1/T2 梯度核查竞品官网、社媒、目录与 PR 渠道真实占位，定位自身获客缺口。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/b2b-competitor-channel-mapping/SKILL.md
+- SKILL 27 page-cro [workbuddy]: 营销页 / 首页 / 定价页 CRO 转化优化 — 按首屏价值主张、信任背书、异议化解与 CTA 摩擦逐层诊断，提升访客询盘或下单转化率。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/page-cro/SKILL.md
+- SKILL 28 form-cro [workbuddy]: 询盘与线索表单防流失优化 — 压缩字段阻力、设计分步微承诺与错误反馈，显著提升线索提交完成率。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/form-cro/SKILL.md
+- SKILL 29 copywriting [antigravity/hermes/workbuddy]: 高转化营销文案与页面说服力撰写 — 适用于首页、落地页、产品页与活动页的清晰说服框架，突出具体收益而非空洞形容词。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/copywriting/SKILL.md
+- SKILL 30 copy-editing [workbuddy]: 七遍法营销文案精修与降噪提纯 — 从清晰度、说服力、具体证据、节奏与口语感七轮审查改写既有营销文案。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/copy-editing/SKILL.md
+- SKILL 31 humanizer [antigravity/hermes/workbuddy]: 去除 AI 写作腔与自然人声改写 — 基于维基 AI 写作特征清单精准清理空洞修辞、套路三段式与高频 AI 词，还原真实专业口吻。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/humanizer/SKILL.md
+- SKILL 32 marketing-psychology [antigravity/hermes/workbuddy]: 70+ 行为心理学与营销转化心智模型 — 把损失厌恶、锚定效应、社会认同、稀缺性等实证心理学原则落地到页面、定价与转化漏斗。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/marketing-psychology/SKILL.md
+- SKILL 33 marketing-ideas [antigravity/hermes/workbuddy]: 139 条可落地营销增长点子库 — 按获客阶段与预算检索经过验证的增长战术，快速突破自然流与投放瓶颈。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/marketing-ideas/SKILL.md
+- SKILL 34 marketing-content-localization [workbuddy]: 出海营销文案跨语种本地化与文化风险审校 — 将广告、社媒、邮件与落地页深度本地化改编，含回译校验、术语统一与文化踩雷检查。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/marketing-content-localization/SKILL.md
+- SKILL 35 social-content [workbuddy]: 多平台社媒内容排期与一鱼多吃复用 — 针对 LinkedIn / X / IG / TikTok / YouTube 定制原生内容模板、钩子与跨平台内容拆条。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/social-content/SKILL.md
+- SKILL 36 x-longform-post [workbuddy]: X (Twitter) 创始人视角长文与爆款 Thread — 撰写高留存、高转发的英文/双语 X 长文与串推，避免营销硬广感。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/x-longform-post/SKILL.md
+- SKILL 37 email-sequence [workbuddy]: 自动化培育邮件、复购与唤醒序列设计 — 设计欢迎序列、线索培育、弃购挽回与老客复购邮件流，提升邮件打开与回复率。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/email-sequence/SKILL.md
+- SKILL 38 pricing-strategy [workbuddy]: 定价阶梯、打包策略与毛利锚定 — 基于价值度量与价格心理设计分层套餐与对比锚点，提高客单价与成交转化。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/pricing-strategy/SKILL.md
+- SKILL 39 launch-strategy [workbuddy]: 新品发布与活动冷启动全周期打法 — 分阶段编排预热蓄水、首发引爆与长尾复盘，放大新品与大促势能。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/launch-strategy/SKILL.md
+- SKILL 40 content-ops [workbuddy]: 内容运营评分、诊断与多轮迭代引擎 — 用结构化评委维度给内容与运营策略打分并自动多轮优化至达标线。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/content-ops/SKILL.md
+- SKILL 41 conversion-ops [workbuddy]: 落地页转化打分与调研数据转线索引擎 — 用量化 CRO 框架评估落地页短板，并将用户调研结果转化为高意向跟进动作。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/conversion-ops/SKILL.md
+- SKILL 42 shopify-admin-api [workbuddy]: Shopify Admin API 商品/订单/库存自动化 — 通过标准 Shopify Admin REST API 批量读写商品、订单、库存、履约与退款数据。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/shopify-admin-api/SKILL.md
+- SKILL 43 clipcat [codex]: TikTok Shop 带货短视频全流程脚本与制作 — 面向 TikTok Shop 电商卖家的选品卖点提炼、爆款带货脚本、分镜与成片工作流。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/clipcat/SKILL.md
+- SKILL 44 ecomseer [workbuddy]: TikTok Shop 选品趋势与爆品数据分析 — 检索类目热销商品、拆解趋势爆品与达人带货表现，辅助跨境选品与运营决策。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/ecomseer/SKILL.md
+- SKILL 45 admapix [antigravity/hermes/workbuddy]: 全球广告创意情报与投放竞品分析 — 检索热门广告素材、分析竞品投放趋势与榜单排名，快速提炼高转化素材灵感。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/admapix/SKILL.md
+- SKILL 46 youtube-content [hermes]: YouTube 视频字幕转深度摘要与多渠道图文 — 将长视频字幕快速提炼为结构化笔记、社媒串推与 SEO 博客草稿，实现内容复用。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/youtube-content/SKILL.md
+- SKILL 47 lead-research-assistant [workbuddy]: B2B 理想客户画像 (ICP) 与潜客背调 — 分析目标市场并挖掘高匹配潜客公司、关键痛点、决策链与破冰切入点。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/lead-research-assistant/SKILL.md
+- SKILL 48 market-researcher [workbuddy]: 行业市场规模、竞品格局与买家行为深研 — 输出结构化市场分析、竞争矩阵与需求洞察，支撑出海选品与营销战略决策。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/market-researcher/SKILL.md
+- SKILL 49 rfq-response [hermes]: B2B 外贸询盘 (RFQ) 专业英文报价回复框架 — 六步法拆解规格书缺口、认证/电力/冷机与交期 FOB 澄清邮件模板（避免首封盲目报低价）。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/rfq-response/SKILL.md
+- SKILL 50 support-script-sop [workbuddy]: 售前客服话术与售后异常处理 SOP — 标准化客诉降级、发货延迟、退换赔付等高频沟通话术与升级处理流程。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/support-script-sop/SKILL.md
+- SKILL 51 fanyi-bendi [workbuddy]: 专业中英商务/技术文档翻译与术语库对齐 — 保证外贸规格书、合同与营销材料在中英互译时的术语统一、行业地道度与格式保真。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/fanyi-bendi/SKILL.md
+- SKILL 52 meeting-action-items [hermes]: 会议纪要转带责任人与截止日的行动清单 — 从杂乱会议记录中提炼已拍板结论、责任人、DDL 与待跟进工单，杜绝会后烂尾。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/meeting-action-items/SKILL.md
+- SKILL 53 weekly-review-planning [hermes]: 团队与个人每周复盘及下周聚焦规划 — 每周固定盘点承诺兑现、卡点项目清理与下周核心 3 件事排期。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/weekly-review-planning/SKILL.md
+- SKILL 54 deep-research [kimi/workbuddy]: 证据驱动的多步骤深度研究报告闭环 — 系统拆解研究问题、多源交叉验证事实并输出带完整引证的高信噪比深度研报。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/deep-research/SKILL.md
+- SKILL 55 grounded-citations [hermes]: 严格可核验引证与反幻觉写作协议 — 强制每条关键事实与数据绑定可查证信源，标明不确定项，防止 AI 编造数据。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/grounded-citations/SKILL.md
+- SKILL 56 web-scraper [workbuddy]: 多策略级联网页采集与内容结构化提取 — 按静态请求、无头渲染与结构解析分级采集网页数据，兼顾速度与稳定性。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/web-scraper/SKILL.md
+- SKILL 57 blocked-page-recovery [hermes]: 网页抓取 403/429/WAF 阻断合规排查指南 — 当正常抓取遇到限流、状态码拒绝或结构变动时的系统诊断与合规备用路径。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/blocked-page-recovery/SKILL.md
+- SKILL 58 web-content-fetcher [antigravity/hermes]: 网页正文转 Markdown 稳定提取工具链 — 在常规抓取受限时通过 r.jina.ai / markdown.new / defuddle.md 稳定获取干净正文。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/web-content-fetcher/SKILL.md
+- SKILL 59 xlsx [antigravity/hermes/workbuddy]: Excel 电子表格建模、公式与数据清洗 — 创建、读写、清洗和格式化 .xlsx 报表，保障动态公式、数字格式与汇总零误差。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/xlsx/SKILL.md
+- SKILL 60 pdf [antigravity/hermes]: PDF 文本/表格提取、合并拆分与 OCR 工具箱 — 全链路处理 PDF 解析、表格抽取、合并旋转、表单填充及扫描件 OCR 识别。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/pdf/SKILL.md
+- SKILL 61 docx [antigravity/hermes/workbuddy]: Word 文档 (.docx) 结构化生成与修订处理 — 精准创建、解析与修改带样式、表格、页眉页脚和修订批注的正式 Word 文档。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/docx/SKILL.md
+- SKILL 62 pptx [antigravity/hermes/workbuddy]: PPTX 演示文稿程序化制作与版式质检 — 从结构大纲生成可编辑 .pptx 幻灯片并做图文溢出与对齐自检。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/pptx/SKILL.md
+- SKILL 63 vercel-react-best-practices [antigravity/hermes]: Vercel 官方 React / Next.js 性能最佳实践 — 覆盖消除请求瀑布流、包体瘦身、服务端渲染与重渲染优化的 70+ 条工程守则。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/vercel-react-best-practices/SKILL.md
+- SKILL 64 cloudflare-worker-builder [workbuddy]: Cloudflare Workers / Pages 边缘应用构建部署 — 使用 Hono 路由、Vite 与静态资源快速搭建并部署低延迟 Cloudflare Workers 服务。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/cloudflare-worker-builder/SKILL.md
+- SKILL 65 prompt-engineering-expert [workbuddy]: 高级提示词工程与系统指令调优专家 — 设计高稳定性 System Prompt、评估指标与迭代框架，显著降低模型输出返工率。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/prompt-engineering-expert/SKILL.md
+- SKILL 66 skill-vetter [antigravity/hermes/workbuddy]: 第三方 AI Skill 安装前安全红旗审查门禁 — 安装社区技能前逐项排查越权权限、暗链外传、危险命令与注入风险，守住终端安全。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/skill-vetter/SKILL.md
+- SKILL 67 skill-creator [antigravity/hermes/kimi/workbuddy]: 高质量 AI Skill 编写、评测与迭代规范 — 指导从零沉淀团队专属 SKILL.md、设计触发描述、跑基准评测与持续打磨性能。 | Raw: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/skill-creator/SKILL.md
 
 ================================================================================
 SYNCING NEW SKILLS INTO THIS REPO

@@ -1,6 +1,6 @@
 # 个人 AI 智能体技能军火库 (`holz2022/agent-skills`)
 
-标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **92 项高实用技能**（17 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 75 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），并与开源网页素材库 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku) 深度协同。
+标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **67 项非设计业务与研发实用技能**（15 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 52 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），；**所有网页设计、UI/UX 抛光、动效、图表与 PPT 等 30 项设计类 Skills 及素材已独立收敛至 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)**（避免双仓重复覆盖）。
 
 ---
 
@@ -8,13 +8,13 @@
 
 ### 1. 给网页版对话大模型直接读取（无需装工具）
 把单文件全能直读链接发给任意支持联网的聊天模型（Claude / ChatGPT / DeepSeek / Kimi / Gemini）：
-- **单链全能技能手册（含全部 92 项技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
+- **单链全能技能手册（含全部 67 项非设计实用技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
 - **新电脑 / 新 AI 终端一键部署与验收教程**：[`BOOTSTRAP.md`](./BOOTSTRAP.md)（直链：`https://raw.githubusercontent.com/holz2022/agent-skills/main/BOOTSTRAP.md`）
 - **在线技能中心导航（支持分类筛选与搜索）**：`https://holz2022.github.io/agent-skills/`
 
 ### 2. 给任意终端智能体一键安装与拉新（Codex / Claude Code / Antigravity / Kimi / WorkBuddy / Hermes）
 ```bash
-# 安装或覆盖更新全部 92 项技能（含六大平台实时算法动态与脱敏 GSC API 工具）
+# 安装或覆盖更新全部 67 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
 npx skills add holz2022/agent-skills
 
 # 按需单独拉取核心算法或 GSC 接入技能
@@ -33,7 +33,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 
 ### 3. 三层云端优先全自动追更闭环
 - **第 1 层 · 六大平台算法每日同步**：[`.github/workflows/sync-platform-algorithms.yml`](./.github/workflows/sync-platform-algorithms.yml) 每日 `02:17 UTC`（北京时间 10:17）自动直连 **Google Search 状态仪表盘与官方博客、Google Ads 产品博客与 API、Meta 工程博客与新闻室、Instagram 官方新闻**及合规行业监测流（TikTok / LinkedIn），仅在有真实变更时自动提交。
-- **第 2 层 · 47 项上游开源技能每日追更**：[`.github/workflows/sync-upstream-skills.yml`](./.github/workflows/sync-upstream-skills.yml) 读取 [`upstream-sources.json`](./upstream-sources.json) 每日检测 17 个官方/社区上游仓库（Anthropic / Vercel / MarketingSkills / Emil Kowalski / Hermes / Taste Skill / Hallmark / Frontend Slides / Diagram Design / Stitch 等）；23 项高信任官方/权威技能通过安全脱敏与断链校验后自动合入 `main`，24 项社区技能自动提 PR 供人工确认防投毒。
+- **第 2 层 · 29 项上游开源技能每日追更**：[`.github/workflows/sync-upstream-skills.yml`](./.github/workflows/sync-upstream-skills.yml) 读取 [`upstream-sources.json`](./upstream-sources.json) 每日检测 6 个官方/社区上游仓库（Anthropic / Vercel / MarketingSkills / Hermes 等）；22 项高信任官方/权威技能通过安全脱敏与断链校验后自动合入 `main`，7 项社区技能自动提 PR 供人工确认防投毒。
 - **第 3 层 · 本地五大终端云端优先同步**：Windows 运行 [`scripts/sync_from_cloud.ps1`](./scripts/sync_from_cloud.ps1)（支持 `-DryRun` 与 `-InstallDailyTask`），macOS/Linux 运行 [`scripts/sync_from_cloud.sh`](./scripts/sync_from_cloud.sh)（支持 `--dry-run` 与 `--install-cron`）；完整新机部署步骤见 [`BOOTSTRAP.md`](./BOOTSTRAP.md)。
 - **实时动态日志直读**：
   - 谷歌搜索官方更新日志：[`google-official-updates.md`](./skills/google-search-algorithm-guide/references/google-official-updates.md)
@@ -44,7 +44,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 
 ---
 
-## 二、全库 92 项实用技能目录（按业务领域分组）
+## 二、全库 67 项实用技能目录（按业务领域分组）
 
 ### SEO、GEO、竞品监控与广告投流（17 项）
 | 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
@@ -106,34 +106,12 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 | **46** | `meeting-action-items` | `hermes` | **会议纪要转带责任人与截止日的行动清单**：从杂乱会议记录中提炼已拍板结论、责任人、DDL 与待跟进工单，杜绝会后烂尾。 | [`SKILL.md`](./skills/meeting-action-items/SKILL.md) |
 | **47** | `weekly-review-planning` | `hermes` | **团队与个人每周复盘及下周聚焦规划**：每周固定盘点承诺兑现、卡点项目清理与下周核心 3 件事排期。 | [`SKILL.md`](./skills/weekly-review-planning/SKILL.md) |
 
-### 高定前端设计、动效、视觉与演示文稿（25 项）
-| 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
-| :--- | :--- | :--- | :--- | :--- |
-| **48** | `handcrafted-web-design` | `core` | **资深手搓级无 AI 味网页构建**：强制执行特效预算=1、去卡片盒排版、禁词熔断与实测数据写作，直接联动 web-design-sucaiku 素材库。 | [`SKILL.md`](./skills/handcrafted-web-design/SKILL.md) |
-| **49** | `standalone-ui-blocks` | `core` | **高定独立网页组件积木**：制作不波及宿主页的独立组件：浏览器样机、拖拽对比滑块、物理 Dock、Grid 手风琴、定价双卡、正交剖面图。 | [`SKILL.md`](./skills/standalone-ui-blocks/SKILL.md) |
-| **50** | `design-taste-frontend` | `antigravity, codex, hermes` | **反 AI 模板味的高定前端设计总纲**：从简报推导专属视觉方向，严格执行排版、比例、质感与交互自检，杜绝千篇一律模板感。 | [`SKILL.md`](./skills/design-taste-frontend/SKILL.md) |
-| **51** | `emil-design-eng` | `antigravity, codex, hermes` | **Emil Kowalski 级界面抛光与微交互哲学**：聚焦组件手感、自然过渡曲线、阻断恢复与看不见的细节打磨，让软件质感跃升。 | [`SKILL.md`](./skills/emil-design-eng/SKILL.md) |
-| **52** | `apple-design` | `antigravity, codex, hermes` | **Apple 级物理弹簧动效、手势与材质排版**：把弹簧物理、可打断拖拽、光学字号、层次材质与克制反馈系统化落到 Web 界面。 | [`SKILL.md`](./skills/apple-design/SKILL.md) |
-| **53** | `frontend-design` | `antigravity, codex, hermes, workbuddy` | **高辨识度前端视觉方向与界面设计规范**：构建新页面或改造旧 UI 时明确审美方向、字体配对与空间节奏，避开默认组件平庸感。 | [`SKILL.md`](./skills/frontend-design/SKILL.md) |
-| **54** | `redesign-existing-projects` | `antigravity, codex, hermes` | **存量网站审计与高端视觉重构协议**：先审计现有站点痛点与 AI 味元素，在不破坏原功能的前提下系统升级至设计工作室水准。 | [`SKILL.md`](./skills/redesign-existing-projects/SKILL.md) |
-| **55** | `animate` | `antigravity, codex, hermes` | **从零构建网页交互动效的决策顺序手册**：明确何时该动、何时不该动及参数选型，避免生硬浮夸动画拖累首屏与转化。 | [`SKILL.md`](./skills/animate/SKILL.md) |
-| **56** | `banner-design` | `antigravity, codex, hermes` | **社媒、广告投放图与官网 Hero Banner 设计**：统一多尺寸广告图、社媒封面与首屏横幅的视觉重心、安全边距与高可读文字层级。 | [`SKILL.md`](./skills/banner-design/SKILL.md) |
-| **57** | `beautiful-article` | `antigravity, codex, hermes` | **单文件杂志级离线精致网页文章编排**：将网页、PDF、Word 或零散素材编辑排版为可离线打开与分享的高审美单文件 HTML 长文。 | [`SKILL.md`](./skills/beautiful-article/SKILL.md) |
-| **58** | `kimi-design` | `kimi` | **信息图、社媒海报与视觉资产设计（Kimi）**：面向信息图、社媒宣传海报与品牌展示素材的版式构图、配色与视觉资产生成规范。 | [`SKILL.md`](./skills/kimi-design/SKILL.md) |
-| **59** | `pptx-surgical` | `kimi` | **既有 PPTX 精确局部手术级改页（Kimi）**：只改点名的幻灯片页面，其余母版、加载项、图表与样式逐字节保真，绝不炸毁原模板。 | [`SKILL.md`](./skills/pptx-surgical/SKILL.md) |
-| **80** | `hallmark` | `antigravity, codex, claude-code` | **反 AI 味网页设计协议与审美审计（Hallmark）**：通过结构差异化、Token 锁定、反模板门禁与自检评分，消除千篇一律的 AI 生成网页感，支持新建、审计、重构与 DNA 提取。 | [`SKILL.md`](./skills/hallmark/SKILL.md) |
-| **81** | `ui-ux-pro-max` | `antigravity, codex, claude-code` | **全栈 UI/UX 设计智能知识库（UI/UX Pro Max）**：内置 80 套视觉风格、194 套行业配色与 74 组字体配对、141 条 UX 准则及 23 种技术栈规范的检索式设计引擎。 | [`SKILL.md`](./skills/ui-ux-pro-max/SKILL.md) |
-| **82** | `scroll-world` | `antigravity, codex, claude-code` | **3D 沉浸式滚轮运镜落地页生成（Scroll World）**：将普通产品/品牌页面升级为无切镜、滚轮驱动镜头飞行的 3D 场景叙事落地页，涵盖分镜编排与滚动引擎接线。 | [`SKILL.md`](./skills/scroll-world/SKILL.md) |
-| **83** | `better-interface` | `antigravity, codex, claude-code` | **全维度 UI/UX 界面评审编排器（Better Interface）**：从无障碍、布局、文案、排版、色彩、UI 抛光与动效 7 个维度联合诊断页面并输出优先级修复报告。 | [`SKILL.md`](./skills/better-interface/SKILL.md) |
-| **84** | `better-typography` | `antigravity, codex, claude-code` | **精密网页字体与排版细节打磨（Better Typography）**：用可量化标准校准字阶、无单位行高、每行字符宽度、tabular-nums 数字对齐、断行与标点渲染。 | [`SKILL.md`](./skills/better-typography/SKILL.md) |
-| **85** | `better-layout` | `antigravity, codex, claude-code` | **空间结构、对齐与多语言自适应布局（Better Layout）**：用留白替代多余边框进行信息分组，并按缩放、翻译拉长与 RTL 镜像对响应式网格做压力测试。 | [`SKILL.md`](./skills/better-layout/SKILL.md) |
-| **86** | `better-ui` | `antigravity, codex, claude-code` | **表面质感、圆角同心与图标细节抛光（Better UI）**：精确校准边框透明度、同心圆角半径、光学对齐、微阴影与图标交互状态，提升产品级视觉完成度。 | [`SKILL.md`](./skills/better-ui/SKILL.md) |
-| **87** | `frontend-slides` | `antigravity, codex, claude-code` | **零依赖高动效 HTML 演示文稿生成（Frontend Slides）**：从零或将 PPT/PPTX 转为单文件浏览器演示文稿，自带 16:9 视口锁定、风格预设探索与丝滑转场动画。 | [`SKILL.md`](./skills/frontend-slides/SKILL.md) |
-| **88** | `diagram-design` | `antigravity, codex, claude-code` | **54 种出版级 HTML/SVG 专业图表生成（Diagram Design）**：覆盖架构图、流程图、时序图、桑基图、漏斗图与甘特图等 54 类图表，支持导入 Mermaid/Draw.io 并导出 SVG/PNG。 | [`SKILL.md`](./skills/diagram-design/SKILL.md) |
-| **89** | `archify` | `antigravity, codex, claude-code` | **交互式系统架构图与一页式图解生成（Archify）**：把代码库、业务流程或方案文档转化为支持明暗切换、动画推演与 SVG/WebM 导出的独立 HTML 交互图解页。 | [`SKILL.md`](./skills/archify/SKILL.md) |
-| **90** | `clone-website` | `antigravity, codex, claude-code` | **网页布局、样式与交互高精度复刻（AI Website Cloner）**：按目标网站 URL 拆解路由结构、视觉样式、资源与交互细节并还原为可维护的本地代码。 | [`SKILL.md`](./skills/clone-website/SKILL.md) |
-| **91** | `taste-design` | `antigravity, codex, claude-code` | **Google Stitch 语义化 DESIGN.md 设计规范生成**：Google 官方 Stitch 技能组件，将反模板审美准则编译为可直接驱动界面生成的语义化 DESIGN.md 文档。 | [`SKILL.md`](./skills/taste-design/SKILL.md) |
-| **92** | `stitch-extract-design-md` | `antigravity, codex, claude-code` | **从代码库或线上站点逆向提取 DESIGN.md 设计系统**：分析现有前端项目源码或线上网址，逆向抽取配色 Token、字体刻度与组件样式生成标准 DESIGN.md。 | [`SKILL.md`](./skills/stitch-extract-design-md/SKILL.md) |
+### 设计类 Agent Skills（30 项）&rarr; 统一托管于 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)
+
+> 为避免双仓重复与本地覆盖冲突，全部 **30 项设计类 Skills**（含 `handcrafted-web-design`、`standalone-ui-blocks`、`hallmark`、`design-taste-frontend`、`ui-ux-pro-max`、`diagram-design`、`archify`、`frontend-slides`、`figma`、`imagegen` 等）已与 8 大美学流派、CSS/JS 底座及模板整体迁入 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)。
+>
+> - 新电脑一键安装设计 Skills：`npx --yes skills add holz2022/web-design-sucaiku -g -y`
+> - 单链直读设计全量词典：`https://raw.githubusercontent.com/holz2022/web-design-sucaiku/main/llms-full.txt`
 
 ### 深度研究、数据采集、文档处理与编程工程（19 项）
 | 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
@@ -162,7 +140,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 
 ## 三、五大本地平台同步策略与公有仓安全红线
 
-本次最初从本机 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 共盘点出 475 个去重前技能，经分级去重、实用价值筛选与公有仓安全审计后精选 **62 项高频实用技能** 入库（覆盖五大平台：Codex 9、Antigravity 24、Kimi 4、WorkBuddy 40、Hermes 32，含跨平台共享项），随后持续增补 **13 项高星前端/图表/演示核心设计技能**（合计 **75 项精选同步 + 17 项自研核心 = 92 项**），并主动拦截以下四类不适合公有云仓的内容：
+本次最初从本机 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 共盘点出 475 个去重前技能，经分级去重、实用价值筛选与公有仓安全审计后精选 **62 项高频实用技能** 入库（覆盖五大平台：Codex 9、Antigravity 24、Kimi 4、WorkBuddy 40、Hermes 32，含跨平台共享项），随后将全部设计类技能独立拆出至 `holz2022/web-design-sucaiku`，本仓专注保留 **52 项精选运营与研发技能 + 15 项自研核心 = 67 项**，并主动拦截以下四类不适合公有云仓的内容：
 1. **企业专有/客户私密技能（已拦截 8 项）**：含内部域名、企业报价模板、私有 CMS 定制与特定客户站点硬编码的技能严禁上传公开仓。
 2. **第三方空壳插件与越狱类技能（已拦截 45+ 项）**：如依赖未授权外部服务的 Rube/Composio 空壳包装、模型越狱类及反检测绕过脚本。
 3. **单平台强耦合内部组件**：仅在单一客户端桌面宿主内生效的私有插件（如桌面宠物、宿主 UI 内部绑定等）。

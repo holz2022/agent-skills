@@ -5,18 +5,16 @@
     "url": "https://github.com/holz2022/agent-skills"
   },
   "metadata": {
-    "description": "Curated personal AI agent skills hub (92 practical skills synced across Codex, Google Antigravity, Kimi, WorkBuddy & Hermes): multi-platform daily real-time algorithms, sanitized GSC API connector, SEO/GEO, paid ads, CRO, overseas social, B2B sales, handcrafted web craft, office automation & engineering workflows.",
+    "description": "Curated personal AI agent skills hub (67 non-design practical skills synced across Codex, Google Antigravity, Kimi, WorkBuddy & Hermes): multi-platform daily real-time algorithms, sanitized GSC API connector, SEO/GEO, paid ads, CRO, overseas social, B2B sales, office automation & engineering workflows. All 30 design skills live in holz2022/web-design-sucaiku.",
     "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "holz-core-skills",
-      "description": "Core skill suite covering handcrafted web engineering, standalone UI blocks, B2B SEO authority & technical audits, progressive KB retrieval, surgical editing, and verified engineering loops.",
+      "description": "Core skill suite covering B2B SEO authority & technical audits, real-time platform algorithms, GSC API connector, CRO/marketing, progressive KB retrieval, surgical editing, and verified engineering loops (design skills moved to holz2022/web-design-sucaiku).",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/handcrafted-web-design",
-        "./skills/standalone-ui-blocks",
         "./skills/b2b-seo-authority-writer",
         "./skills/semrush-fullstack-seo-audit",
         "./skills/google-search-algorithm-guide",
@@ -70,16 +68,6 @@
         "./skills/fanyi-bendi",
         "./skills/meeting-action-items",
         "./skills/weekly-review-planning",
-        "./skills/design-taste-frontend",
-        "./skills/emil-design-eng",
-        "./skills/apple-design",
-        "./skills/frontend-design",
-        "./skills/redesign-existing-projects",
-        "./skills/animate",
-        "./skills/banner-design",
-        "./skills/beautiful-article",
-        "./skills/kimi-design",
-        "./skills/pptx-surgical",
         "./skills/deep-research",
         "./skills/grounded-citations",
         "./skills/web-scraper",
@@ -93,20 +81,7 @@
         "./skills/cloudflare-worker-builder",
         "./skills/prompt-engineering-expert",
         "./skills/skill-vetter",
-        "./skills/skill-creator",
-        "./skills/hallmark",
-        "./skills/ui-ux-pro-max",
-        "./skills/scroll-world",
-        "./skills/better-interface",
-        "./skills/better-typography",
-        "./skills/better-layout",
-        "./skills/better-ui",
-        "./skills/frontend-slides",
-        "./skills/diagram-design",
-        "./skills/archify",
-        "./skills/clone-website",
-        "./skills/taste-design",
-        "./skills/stitch-extract-design-md"
+        "./skills/skill-creator"
       ]
     }
   ]

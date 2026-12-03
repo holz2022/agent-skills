@@ -62,7 +62,6 @@ async function main() {
   const idxHtml = await fs.readFile(path.join(REPO, 'index.html'), 'utf8');
   const expectedBtns = {
     all: regSkills.length,
-    'web-craft': cats['web-craft'] || 0,
     'seo-growth': cats['seo-growth'] || 0,
     'ecom-social': cats['ecom-social'] || 0,
     'sales-team': cats['sales-team'] || 0,

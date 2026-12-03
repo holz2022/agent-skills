@@ -300,6 +300,97 @@
       "subpath": "skills/media/youtube-content",
       "trust": "community-pr",
       "lastSyncedSha": "4278b6aa24b7abf80b90e42360afdeb957af2fd3"
+    },
+    {
+      "name": "hallmark",
+      "repo": "nutlope/hallmark",
+      "branch": "main",
+      "subpath": "skills/hallmark",
+      "trust": "community-pr",
+      "lastSyncedSha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
+    },
+    {
+      "name": "scroll-world",
+      "repo": "oso95/scroll-world",
+      "branch": "main",
+      "subpath": "skills/scroll-world",
+      "trust": "community-pr",
+      "lastSyncedSha": "71cc36d3bb150248ae36a2c552f9cbf88802a79c"
+    },
+    {
+      "name": "better-interface",
+      "repo": "jakubkrehel/skills",
+      "branch": "main",
+      "subpath": "skills/better-interface",
+      "trust": "community-pr",
+      "lastSyncedSha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
+    },
+    {
+      "name": "better-typography",
+      "repo": "jakubkrehel/skills",
+      "branch": "main",
+      "subpath": "skills/better-typography",
+      "trust": "community-pr",
+      "lastSyncedSha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
+    },
+    {
+      "name": "better-layout",
+      "repo": "jakubkrehel/skills",
+      "branch": "main",
+      "subpath": "skills/better-layout",
+      "trust": "community-pr",
+      "lastSyncedSha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
+    },
+    {
+      "name": "better-ui",
+      "repo": "jakubkrehel/skills",
+      "branch": "main",
+      "subpath": "skills/better-ui",
+      "trust": "community-pr",
+      "lastSyncedSha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
+    },
+    {
+      "name": "frontend-slides",
+      "repo": "zarazhangrui/frontend-slides",
+      "branch": "main",
+      "subpath": ".",
+      "trust": "community-pr",
+      "lastSyncedSha": "9906a34d640d2111f724544cbc50f7f130569ae1"
+    },
+    {
+      "name": "diagram-design",
+      "repo": "cathrynlavery/diagram-design",
+      "branch": "main",
+      "subpath": "skills/diagram-design",
+      "trust": "community-pr",
+      "lastSyncedSha": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6"
+    },
+    {
+      "name": "clone-website",
+      "repo": "JCodesMore/ai-website-cloner-template",
+      "branch": "master",
+      "subpath": ".agents/skills/clone-website",
+      "trust": "community-pr",
+      "lastSyncedSha": "14085f8ba2a15b5e7f509c78dfc4017dbbfced6d"
+    },
+    {
+      "name": "taste-design",
+      "repo": "google-labs-code/stitch-skills",
+      "branch": "main",
+      "subpath": "plugins/stitch-utilities/skills/taste-design",
+      "trust": "community-pr",
+      "lastSyncedSha": "347cd50212b2a293fadb84f106f5f5b79fabf4d8"
+    },
+    {
+      "name": "stitch-extract-design-md",
+      "repo": "google-labs-code/stitch-skills",
+      "branch": "main",
+      "subpath": "plugins/stitch-design/skills/extract-design-md",
+      "trust": "community-pr",
+      "skipFiles": [
+        "tests/extract-live-url.test.mjs"
+      ],
+      "lastSyncedSha": "347cd50212b2a293fadb84f106f5f5b79fabf4d8"
     }
   ]
 }

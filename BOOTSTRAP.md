@@ -1,6 +1,6 @@
 # 新电脑 / 新 AI 终端全自动部署与验收手册 (`BOOTSTRAP.md`)
 
-> **面向读者**：既可由人工复制命令执行，也可**直接把本文件 Raw 网址发给任意新终端 AI**（Codex / Claude Code / Google Antigravity / Cursor / Kimi / WorkBuddy / Hermes），让 AI 按步骤自动检测环境、安装全部 **79 项实用技能**、配置每日自动同步并完成验收。
+> **面向读者**：既可由人工复制命令执行，也可**直接把本文件 Raw 网址发给任意新终端 AI**（Codex / Claude Code / Google Antigravity / Cursor / Kimi / WorkBuddy / Hermes），让 AI 按步骤自动检测环境、安装全部 **92 项实用技能**、配置每日自动同步并完成验收。
 >
 > **新终端 AI 一句话启动指令（复制发给新电脑上的任意 AI 即可）**：
 > `请读取 https://raw.githubusercontent.com/holz2022/agent-skills/main/BOOTSTRAP.md，识别我当前操作系统并按步骤把公开技能库、每日云端优先自动同步及通用 GSC API 运行依赖部署到本机，最后跑通第 6 节全部验收检查并向我汇报结果。`
@@ -11,7 +11,7 @@
 
 | 仓库 / 入口 | 权限 | 用途 | 终端访问要求 |
 | :--- | :---: | :--- | :--- |
-| [`holz2022/agent-skills`](https://github.com/holz2022/agent-skills) | **Public** | 79 项实用技能 + 六大平台每日实时算法日志 + 36 项上游开源技能每日追更 | **免登录**直拉 |
+| [`holz2022/agent-skills`](https://github.com/holz2022/agent-skills) | **Public** | 92 项实用技能 + 六大平台每日实时算法日志 + 47 项上游开源技能每日追更 | **免登录**直拉 |
 | [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku) | **Public** | 前端手搓设计系统、CSS Tokens/动效 CDN 底座与交互组件库 | **免登录**直连 |
 | 个人私有凭证仓（可选，仅本人自建） | **Private** | 真实 GSC Service Account 私钥、真实站点配置与企业内部专属技能 | 需本人 `gh auth login` 后克隆 |
 
@@ -46,10 +46,10 @@ done
 
 ## 三、方式 A：极速单行安装（任意系统 / 单个终端立刻生效）
 
-只需把全库 79 项实用技能与最新六大平台算法装入当前终端：
+只需把全库 92 项实用技能与最新六大平台算法装入当前终端：
 
 ```bash
-# 安装或覆盖更新全部 79 项技能
+# 安装或覆盖更新全部 92 项技能
 npx skills add holz2022/agent-skills
 
 # 或按需单装高频运营与算法技能
@@ -122,7 +122,7 @@ chmod +x "$HOME/ai-hub/agent-skills/scripts/sync_from_cloud.sh"
 ## 六、部署完成验收清单（AI 必须全部跑通后汇报）
 
 ```bash
-# 1. 验证仓库完整性与安全门禁（预期 VALIDATE_OK skills=79 abs=0 broken=0 secrets=0）
+# 1. 验证仓库完整性与安全门禁（预期 VALIDATE_OK skills=92 abs=0 broken=0 secrets=0）
 node scripts/validate_repo.mjs
 
 # 2. 验证六大平台算法实时日志已同步到本机且非空

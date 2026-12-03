@@ -6,13 +6,13 @@
 
 ## Single-URL Digest & Live Algorithm Feeds
 - [BOOTSTRAP.md](./BOOTSTRAP.md): New-PC & new-AI-terminal self-bootstrapping deployment manual (Windows + macOS/Linux, 5 platforms, daily auto-sync, GSC setup & verification).
-- [llms-full.txt](./llms-full.txt): Single-URL complete manual covering all 79 practical skills (17 core protocols incl. GSC API connector + 62 curated skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes).
+- [llms-full.txt](./llms-full.txt): Single-URL complete manual covering all 92 practical skills (17 core protocols incl. GSC API connector + 75 curated skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes).
 - [skills/google-search-algorithm-guide/references/google-official-updates.md](./skills/google-search-algorithm-guide/references/google-official-updates.md): Auto-synced Google Search official rollout log (status dashboard JSON, Search Central RSS, ranking guide).
 - [skills/global-ads-social-algorithms/references/platform-live-updates.md](./skills/global-ads-social-algorithms/references/platform-live-updates.md): Auto-synced multi-platform official & industry algorithm tracker (Google Ads, Meta/Facebook, Instagram, TikTok, LinkedIn).
 - [skills/gsc-api-connector/SKILL.md](./skills/gsc-api-connector/SKILL.md): Sanitized Google Search Console API connector, Service Account / OAuth 2.0 dual-auth CLI, and AI-terminal config templates (zero embedded secrets).
-- [upstream-sources.json](./upstream-sources.json): Verified upstream GitHub tracking manifest (36 skills auto-synced daily).
+- [upstream-sources.json](./upstream-sources.json): Verified upstream GitHub tracking manifest (47 skills auto-synced daily).
 - [TOP_COMMUNITY_REPOS.md](./TOP_COMMUNITY_REPOS.md): Curated directory of live-verified high-star MIT GitHub & X Agent Skill repositories.
-- [registry.json](./registry.json): Machine-readable JSON catalog of all 79 skills, categories, source platforms, and Raw SKILL.md endpoints.
+- [registry.json](./registry.json): Machine-readable JSON catalog of all 92 skills, categories, source platforms, and Raw SKILL.md endpoints.
 - [README.md](./README.md): Multi-platform installation (`npx skills add`, plugin marketplace, URL fetch) and 5-platform sync governance.
 
 ## SEO、GEO、竞品监控与广告投流 (17)
@@ -69,7 +69,7 @@
 - [skills/meeting-action-items/SKILL.md](./skills/meeting-action-items/SKILL.md) [hermes]: 会议纪要转带责任人与截止日的行动清单 — 从杂乱会议记录中提炼已拍板结论、责任人、DDL 与待跟进工单，杜绝会后烂尾。
 - [skills/weekly-review-planning/SKILL.md](./skills/weekly-review-planning/SKILL.md) [hermes]: 团队与个人每周复盘及下周聚焦规划 — 每周固定盘点承诺兑现、卡点项目清理与下周核心 3 件事排期。
 
-## 高定前端设计、动效、视觉与演示文稿 (12)
+## 高定前端设计、动效、视觉与演示文稿 (25)
 - [skills/handcrafted-web-design/SKILL.md](./skills/handcrafted-web-design/SKILL.md) [core]: 资深手搓级无 AI 味网页构建 — 强制执行特效预算=1、去卡片盒排版、禁词熔断与实测数据写作，直接联动 web-design-sucaiku 素材库。
 - [skills/standalone-ui-blocks/SKILL.md](./skills/standalone-ui-blocks/SKILL.md) [core]: 高定独立网页组件积木 — 制作不波及宿主页的独立组件：浏览器样机、拖拽对比滑块、物理 Dock、Grid 手风琴、定价双卡、正交剖面图。
 - [skills/design-taste-frontend/SKILL.md](./skills/design-taste-frontend/SKILL.md) [antigravity/codex/hermes]: 反 AI 模板味的高定前端设计总纲 — 从简报推导专属视觉方向，严格执行排版、比例、质感与交互自检，杜绝千篇一律模板感。
@@ -82,6 +82,19 @@
 - [skills/beautiful-article/SKILL.md](./skills/beautiful-article/SKILL.md) [antigravity/codex/hermes]: 单文件杂志级离线精致网页文章编排 — 将网页、PDF、Word 或零散素材编辑排版为可离线打开与分享的高审美单文件 HTML 长文。
 - [skills/kimi-design/SKILL.md](./skills/kimi-design/SKILL.md) [kimi]: 信息图、社媒海报与视觉资产设计（Kimi） — 面向信息图、社媒宣传海报与品牌展示素材的版式构图、配色与视觉资产生成规范。
 - [skills/pptx-surgical/SKILL.md](./skills/pptx-surgical/SKILL.md) [kimi]: 既有 PPTX 精确局部手术级改页（Kimi） — 只改点名的幻灯片页面，其余母版、加载项、图表与样式逐字节保真，绝不炸毁原模板。
+- [skills/hallmark/SKILL.md](./skills/hallmark/SKILL.md) [antigravity/codex/claude-code]: 反 AI 味网页设计协议与审美审计（Hallmark） — 通过结构差异化、Token 锁定、反模板门禁与自检评分，消除千篇一律的 AI 生成网页感，支持新建、审计、重构与 DNA 提取。
+- [skills/ui-ux-pro-max/SKILL.md](./skills/ui-ux-pro-max/SKILL.md) [antigravity/codex/claude-code]: 全栈 UI/UX 设计智能知识库（UI/UX Pro Max） — 内置 80 套视觉风格、194 套行业配色与 74 组字体配对、141 条 UX 准则及 23 种技术栈规范的检索式设计引擎。
+- [skills/scroll-world/SKILL.md](./skills/scroll-world/SKILL.md) [antigravity/codex/claude-code]: 3D 沉浸式滚轮运镜落地页生成（Scroll World） — 将普通产品/品牌页面升级为无切镜、滚轮驱动镜头飞行的 3D 场景叙事落地页，涵盖分镜编排与滚动引擎接线。
+- [skills/better-interface/SKILL.md](./skills/better-interface/SKILL.md) [antigravity/codex/claude-code]: 全维度 UI/UX 界面评审编排器（Better Interface） — 从无障碍、布局、文案、排版、色彩、UI 抛光与动效 7 个维度联合诊断页面并输出优先级修复报告。
+- [skills/better-typography/SKILL.md](./skills/better-typography/SKILL.md) [antigravity/codex/claude-code]: 精密网页字体与排版细节打磨（Better Typography） — 用可量化标准校准字阶、无单位行高、每行字符宽度、tabular-nums 数字对齐、断行与标点渲染。
+- [skills/better-layout/SKILL.md](./skills/better-layout/SKILL.md) [antigravity/codex/claude-code]: 空间结构、对齐与多语言自适应布局（Better Layout） — 用留白替代多余边框进行信息分组，并按缩放、翻译拉长与 RTL 镜像对响应式网格做压力测试。
+- [skills/better-ui/SKILL.md](./skills/better-ui/SKILL.md) [antigravity/codex/claude-code]: 表面质感、圆角同心与图标细节抛光（Better UI） — 精确校准边框透明度、同心圆角半径、光学对齐、微阴影与图标交互状态，提升产品级视觉完成度。
+- [skills/frontend-slides/SKILL.md](./skills/frontend-slides/SKILL.md) [antigravity/codex/claude-code]: 零依赖高动效 HTML 演示文稿生成（Frontend Slides） — 从零或将 PPT/PPTX 转为单文件浏览器演示文稿，自带 16:9 视口锁定、风格预设探索与丝滑转场动画。
+- [skills/diagram-design/SKILL.md](./skills/diagram-design/SKILL.md) [antigravity/codex/claude-code]: 54 种出版级 HTML/SVG 专业图表生成（Diagram Design） — 覆盖架构图、流程图、时序图、桑基图、漏斗图与甘特图等 54 类图表，支持导入 Mermaid/Draw.io 并导出 SVG/PNG。
+- [skills/archify/SKILL.md](./skills/archify/SKILL.md) [antigravity/codex/claude-code]: 交互式系统架构图与一页式图解生成（Archify） — 把代码库、业务流程或方案文档转化为支持明暗切换、动画推演与 SVG/WebM 导出的独立 HTML 交互图解页。
+- [skills/clone-website/SKILL.md](./skills/clone-website/SKILL.md) [antigravity/codex/claude-code]: 网页布局、样式与交互高精度复刻（AI Website Cloner） — 按目标网站 URL 拆解路由结构、视觉样式、资源与交互细节并还原为可维护的本地代码。
+- [skills/taste-design/SKILL.md](./skills/taste-design/SKILL.md) [antigravity/codex/claude-code]: Google Stitch 语义化 DESIGN.md 设计规范生成 — Google 官方 Stitch 技能组件，将反模板审美准则编译为可直接驱动界面生成的语义化 DESIGN.md 文档。
+- [skills/stitch-extract-design-md/SKILL.md](./skills/stitch-extract-design-md/SKILL.md) [antigravity/codex/claude-code]: 从代码库或线上站点逆向提取 DESIGN.md 设计系统 — 分析现有前端项目源码或线上网址，逆向抽取配色 Token、字体刻度与组件样式生成标准 DESIGN.md。
 
 ## 深度研究、数据采集、文档处理与编程工程 (19)
 - [skills/hierarchical-kb-retriever/SKILL.md](./skills/hierarchical-kb-retriever/SKILL.md) [core]: 分层知识库渐进式检索 — 依托 data_structure.md 分层导航及 PDF/Excel 结构化预处理，精准查证而不塞爆上下文。

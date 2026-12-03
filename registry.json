@@ -842,6 +842,162 @@
         "workbuddy"
       ],
       "path": "skills/skill-creator/SKILL.md"
+    },
+    {
+      "name": "hallmark",
+      "category": "web-craft",
+      "title": "反 AI 味网页设计协议与审美审计（Hallmark）",
+      "summary": "通过结构差异化、Token 锁定、反模板门禁与自检评分，消除千篇一律的 AI 生成网页感，支持新建、审计、重构与 DNA 提取。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/hallmark/SKILL.md"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "category": "web-craft",
+      "title": "全栈 UI/UX 设计智能知识库（UI/UX Pro Max）",
+      "summary": "内置 80 套视觉风格、194 套行业配色与 74 组字体配对、141 条 UX 准则及 23 种技术栈规范的检索式设计引擎。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/ui-ux-pro-max/SKILL.md"
+    },
+    {
+      "name": "scroll-world",
+      "category": "web-craft",
+      "title": "3D 沉浸式滚轮运镜落地页生成（Scroll World）",
+      "summary": "将普通产品/品牌页面升级为无切镜、滚轮驱动镜头飞行的 3D 场景叙事落地页，涵盖分镜编排与滚动引擎接线。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/scroll-world/SKILL.md"
+    },
+    {
+      "name": "better-interface",
+      "category": "web-craft",
+      "title": "全维度 UI/UX 界面评审编排器（Better Interface）",
+      "summary": "从无障碍、布局、文案、排版、色彩、UI 抛光与动效 7 个维度联合诊断页面并输出优先级修复报告。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/better-interface/SKILL.md"
+    },
+    {
+      "name": "better-typography",
+      "category": "web-craft",
+      "title": "精密网页字体与排版细节打磨（Better Typography）",
+      "summary": "用可量化标准校准字阶、无单位行高、每行字符宽度、tabular-nums 数字对齐、断行与标点渲染。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/better-typography/SKILL.md"
+    },
+    {
+      "name": "better-layout",
+      "category": "web-craft",
+      "title": "空间结构、对齐与多语言自适应布局（Better Layout）",
+      "summary": "用留白替代多余边框进行信息分组，并按缩放、翻译拉长与 RTL 镜像对响应式网格做压力测试。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/better-layout/SKILL.md"
+    },
+    {
+      "name": "better-ui",
+      "category": "web-craft",
+      "title": "表面质感、圆角同心与图标细节抛光（Better UI）",
+      "summary": "精确校准边框透明度、同心圆角半径、光学对齐、微阴影与图标交互状态，提升产品级视觉完成度。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/better-ui/SKILL.md"
+    },
+    {
+      "name": "frontend-slides",
+      "category": "web-craft",
+      "title": "零依赖高动效 HTML 演示文稿生成（Frontend Slides）",
+      "summary": "从零或将 PPT/PPTX 转为单文件浏览器演示文稿，自带 16:9 视口锁定、风格预设探索与丝滑转场动画。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/frontend-slides/SKILL.md"
+    },
+    {
+      "name": "diagram-design",
+      "category": "web-craft",
+      "title": "54 种出版级 HTML/SVG 专业图表生成（Diagram Design）",
+      "summary": "覆盖架构图、流程图、时序图、桑基图、漏斗图与甘特图等 54 类图表，支持导入 Mermaid/Draw.io 并导出 SVG/PNG。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/diagram-design/SKILL.md"
+    },
+    {
+      "name": "archify",
+      "category": "web-craft",
+      "title": "交互式系统架构图与一页式图解生成（Archify）",
+      "summary": "把代码库、业务流程或方案文档转化为支持明暗切换、动画推演与 SVG/WebM 导出的独立 HTML 交互图解页。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/archify/SKILL.md"
+    },
+    {
+      "name": "clone-website",
+      "category": "web-craft",
+      "title": "网页布局、样式与交互高精度复刻（AI Website Cloner）",
+      "summary": "按目标网站 URL 拆解路由结构、视觉样式、资源与交互细节并还原为可维护的本地代码。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/clone-website/SKILL.md"
+    },
+    {
+      "name": "taste-design",
+      "category": "web-craft",
+      "title": "Google Stitch 语义化 DESIGN.md 设计规范生成",
+      "summary": "Google 官方 Stitch 技能组件，将反模板审美准则编译为可直接驱动界面生成的语义化 DESIGN.md 文档。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/taste-design/SKILL.md"
+    },
+    {
+      "name": "stitch-extract-design-md",
+      "category": "web-craft",
+      "title": "从代码库或线上站点逆向提取 DESIGN.md 设计系统",
+      "summary": "分析现有前端项目源码或线上网址，逆向抽取配色 Token、字体刻度与组件样式生成标准 DESIGN.md。",
+      "sourcePlatforms": [
+        "antigravity",
+        "codex",
+        "claude-code"
+      ],
+      "path": "skills/stitch-extract-design-md/SKILL.md"
     }
   ]
 }

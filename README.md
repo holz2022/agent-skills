@@ -14,15 +14,18 @@
 
 ### 2. 给任意终端智能体一键安装与拉新（Codex / Claude Code / Antigravity / Kimi / WorkBuddy / Hermes）
 ```bash
-# 安装或覆盖更新全部 67 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
-npx skills add holz2022/agent-skills
+# 1. 安装或覆盖更新全部 67 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
+npx --yes skills add holz2022/agent-skills -g -y
+
+# 2. 姐妹仓：安装全部 30 项设计类 Skills（与本仓零重叠）
+npx --yes skills add holz2022/web-design-sucaiku -g -y
 
 # 按需单独拉取核心算法或 GSC 接入技能
-npx skills add holz2022/agent-skills --skill google-search-algorithm-guide
-npx skills add holz2022/agent-skills --skill global-ads-social-algorithms
-npx skills add holz2022/agent-skills --skill gsc-api-connector
-npx skills add holz2022/agent-skills --skill paid-ads
-npx skills add holz2022/agent-skills --skill page-cro
+npx --yes skills add holz2022/agent-skills --skill google-search-algorithm-guide -g -y
+npx --yes skills add holz2022/agent-skills --skill global-ads-social-algorithms -g -y
+npx --yes skills add holz2022/agent-skills --skill gsc-api-connector -g -y
+npx --yes skills add holz2022/agent-skills --skill paid-ads -g -y
+npx --yes skills add holz2022/agent-skills --skill page-cro -g -y
 
 # 若已克隆仓库，手动立刻触发云端优先一键覆盖同步至本地五大平台（Codex / Antigravity / Kimi / WorkBuddy / Hermes）
 powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1

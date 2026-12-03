@@ -158,7 +158,7 @@
           </p>
           <div style="display:flex;gap:0.7rem;flex-wrap:wrap;">
             <button type="button" class="btn btn-primary fx-pressable" data-copy="https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt">复制单链全能喂食网址</button>
-            <button type="button" class="btn fx-pressable" data-copy="npx skills add holz2022/agent-skills">复制终端全量安装命令</button>
+            <button type="button" class="btn fx-pressable" data-copy="npx --yes skills add holz2022/agent-skills -g -y">复制终端全量安装命令</button>
             <a class="btn fx-pressable" href="./BOOTSTRAP.md">新终端一键部署教程 &rarr;</a>
             <a class="btn fx-pressable" href="./skills/google-search-algorithm-guide/references/google-official-updates.md">谷歌搜索更新追踪 &rarr;</a>
             <a class="btn fx-pressable" href="./skills/global-ads-social-algorithms/references/platform-live-updates.md">全平台社媒/广告追踪 &rarr;</a>
@@ -173,9 +173,10 @@
             <span>INSTALL &amp; SYNC TERMINAL</span>
             <span class="ui-badge ui-badge-success">67 SKILLS · DAILY AUTO-SYNC</span>
           </div>
-          <pre class="ui-terminal-body"><code><span class="t-muted"># 1. 终端一键安装或覆盖更新全部 67 项实用技能</span>
-$ npx skills add holz2022/agent-skills
-$ npx skills add holz2022/agent-skills --skill gsc-api-connector
+          <pre class="ui-terminal-body"><code><span class="t-muted"># 1. 终端一键安装或覆盖更新全部 67 项实用技能（含设计仓互配）</span>
+$ npx --yes skills add holz2022/agent-skills -g -y
+$ npx --yes skills add holz2022/web-design-sucaiku -g -y
+$ npx --yes skills add holz2022/agent-skills --skill gsc-api-connector -g -y
 
 <span class="t-muted"># 2. 给任意网页 AI 发单一汇总网址</span>
 $ curl -s https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt</code></pre>

@@ -49,18 +49,18 @@ done
 只需把全库 67 项实用技能与最新六大平台算法装入当前终端：
 
 ```bash
-# 安装或覆盖更新全部 67 项非设计业务与工程技能
-npx skills add holz2022/agent-skills
+# 1. 安装或覆盖更新全部 67 项非设计业务与工程技能（免确认全局安装）
+npx --yes skills add holz2022/agent-skills -g -y
 
-# 如需同时恢复全部 30 项设计类 Skills（托管于 web-design-sucaiku）
+# 2. 同时恢复全部 30 项设计类 Skills 与素材生态（托管于 web-design-sucaiku）
 npx --yes skills add holz2022/web-design-sucaiku -g -y
 
 # 或按需单装高频运营与算法技能
-npx skills add holz2022/agent-skills --skill google-search-algorithm-guide
-npx skills add holz2022/agent-skills --skill global-ads-social-algorithms
-npx skills add holz2022/agent-skills --skill gsc-api-connector
-npx skills add holz2022/agent-skills --skill paid-ads
-npx skills add holz2022/agent-skills --skill page-cro
+npx --yes skills add holz2022/agent-skills --skill google-search-algorithm-guide -g -y
+npx --yes skills add holz2022/agent-skills --skill global-ads-social-algorithms -g -y
+npx --yes skills add holz2022/agent-skills --skill gsc-api-connector -g -y
+npx --yes skills add holz2022/agent-skills --skill paid-ads -g -y
+npx --yes skills add holz2022/agent-skills --skill page-cro -g -y
 ```
 
 ---
@@ -86,6 +86,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$baseDir\agent-skills\scrip
 # ③ 正式执行云端优先镜像同步，并注册每天 10:30 自动同步计划任务
 powershell -NoProfile -ExecutionPolicy Bypass -File "$baseDir\agent-skills\scripts\sync_from_cloud.ps1"
 powershell -NoProfile -ExecutionPolicy Bypass -File "$baseDir\agent-skills\scripts\sync_from_cloud.ps1" -InstallDailyTask
+
+# ④ 同步姐妹仓全套 30 项设计类 Skills 与前端素材底座
+if (-not (Test-Path "$baseDir\web-design-sucaiku\.git")) {
+  git clone https://github.com/holz2022/web-design-sucaiku.git "$baseDir\web-design-sucaiku"
+} else {
+  git -C "$baseDir\web-design-sucaiku" pull --ff-only origin main
+}
+powershell -NoProfile -ExecutionPolicy Bypass -File "$baseDir\web-design-sucaiku\scripts\sync_from_cloud.ps1" -SkipPull
 ```
 
 ### 2. macOS / Linux 全自动部署（Bash / Zsh）
@@ -103,6 +111,15 @@ chmod +x "$HOME/ai-hub/agent-skills/scripts/sync_from_cloud.sh"
 "$HOME/ai-hub/agent-skills/scripts/sync_from_cloud.sh" --dry-run
 "$HOME/ai-hub/agent-skills/scripts/sync_from_cloud.sh"
 "$HOME/ai-hub/agent-skills/scripts/sync_from_cloud.sh" --install-cron
+
+# ③ 同步姐妹仓全套 30 项设计类 Skills 与前端素材底座
+if [ ! -d "$HOME/ai-hub/web-design-sucaiku/.git" ]; then
+  git clone https://github.com/holz2022/web-design-sucaiku.git "$HOME/ai-hub/web-design-sucaiku"
+else
+  git -C "$HOME/ai-hub/web-design-sucaiku" pull --ff-only origin main
+fi
+chmod +x "$HOME/ai-hub/web-design-sucaiku/scripts/sync_from_cloud.sh"
+"$HOME/ai-hub/web-design-sucaiku/scripts/sync_from_cloud.sh" --skip-pull
 ```
 
 ---

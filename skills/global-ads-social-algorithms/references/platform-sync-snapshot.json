@@ -5,10 +5,15 @@
     "metaNews": 10,
     "metaEng": 9,
     "instagramNews": 10,
-    "tiktokTracked": 2,
+    "tiktokTracked": 1,
     "linkedinTracked": 1
   },
   "googleAdsProduct": [
+    {
+      "date": "2026-12-03",
+      "title": "Stay ahead of culture with YouTube Insights.",
+      "link": "https://blog.google/products/ads-commerce/youtube-insights-launch/"
+    },
     {
       "date": "2026-12-02",
       "title": "6 tips to stay safe online and spot modern advertising scams",
@@ -43,11 +48,6 @@
       "date": "2026-11-09",
       "title": "Holiday 100: Your guide to this year’s top trending gifts",
       "link": "https://blog.google/products-and-platforms/products/shopping/holiday-100-gift-guide-2026/"
-    },
-    {
-      "date": "2026-10-28",
-      "title": "Ads in AI Mode expand to new markets.",
-      "link": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
     }
   ],
   "googleAdsReleases": [
@@ -90,6 +90,11 @@
   ],
   "metaEng": [
     {
+      "date": "2026-12-02",
+      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/"
+    },
+    {
       "date": "2026-11-18",
       "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
       "link": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/"
@@ -123,14 +128,19 @@
       "date": "2026-11-09",
       "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
       "link": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
-      "link": "https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production/"
     }
   ],
   "metaNews": [
+    {
+      "date": "2026-12-03",
+      "title": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
+      "link": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "link": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+    },
     {
       "date": "2026-12-02",
       "title": "Build Your Facebook Dating Profile With Instagram",
@@ -160,16 +170,6 @@
       "date": "2026-11-24",
       "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
       "link": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
-      "link": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/"
-    },
-    {
-      "date": "2026-11-20",
-      "title": "Advancing Science Together: Highlights From the Open Source AI for Science Summit",
-      "link": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/"
     }
   ],
   "instagramNews": [
@@ -215,11 +215,6 @@
     }
   ],
   "tiktokTracked": [
-    {
-      "date": "2026-11-30",
-      "title": "TikTok kicks off the holidays with Mariah Carey livestream",
-      "link": "https://www.socialmediatoday.com/news/tiktok-kicks-off-the-holidays-with-mariah-carey-livestream/875930/"
-    },
     {
       "date": "2026-11-30",
       "title": "How to use TikTok: A beginner’s guide for 2027",

@@ -11,6 +11,7 @@
 ### 1. Google Ads & Commerce 官方产品博客
 | 发布日期 (UTC) | 官方标题与链接 |
 | :--- | :--- |
+| 2026-12-03 | [Stay ahead of culture with YouTube Insights.](https://blog.google/products/ads-commerce/youtube-insights-launch/) |
 | 2026-12-02 | [6 tips to stay safe online and spot modern advertising scams](https://blog.google/products/ads-commerce/how-to-spot-scam-ads/) |
 | 2026-11-30 | [What this year’s Black Friday trends say about how people shop](https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/) |
 | 2026-11-19 | [Build strategic A/B tests to grow your ad performance.](https://blog.google/products/ads-commerce/ads-decoded-ab-testing/) |
@@ -18,7 +19,6 @@
 | 2026-11-16 | [How to find the best Black Friday deals and shop smarter](https://blog.google/products-and-platforms/products/shopping/black-friday-cyber-monday-shopping-tips-2026/) |
 | 2026-11-12 | [We’re introducing a new transparency tool for invalid traffic in Google Ads.](https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/) |
 | 2026-11-09 | [Holiday 100: Your guide to this year’s top trending gifts](https://blog.google/products-and-platforms/products/shopping/holiday-100-gift-guide-2026/) |
-| 2026-10-28 | [Ads in AI Mode expand to new markets.](https://blog.google/products/ads-commerce/ads-in-ai-mode-global/) |
 
 ### 2. Google Ads API 官方版本发布记录
 | 发布日期 | 版本与说明链接 |
@@ -37,6 +37,7 @@
 ### 1. Engineering at Meta（含广告检索与排序模型更新）
 | 发布日期 (UTC) | 官方工程文章标题与链接 |
 | :--- | :--- |
+| 2026-12-02 | [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/) |
 | 2026-11-18 | [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/) |
 | 2026-11-18 | [Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem](https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/) |
 | 2026-11-13 | [Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon](https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/) |
@@ -44,19 +45,18 @@
 | 2026-11-10 | [Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations](https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/) |
 | 2026-11-10 | [How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale](https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/) |
 | 2026-11-09 | [Extending LLDB to Debug Applications That Span CPUs and GPUs](https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/) |
-| 2026-11-03 | [F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale](https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production/) |
 
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-12-03 | [New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls](https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/) |
+| 2026-12-03 | [Meet Muse Charm, the First Device Made Just for Your Muse](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) |
 | 2026-12-02 | [Build Your Facebook Dating Profile With Instagram](https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/) |
 | 2026-12-01 | [New Ways to Find, Start, and Join Communities on Threads](https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/) |
 | 2026-11-30 | [‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release](https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/) |
 | 2026-11-27 | [Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together](https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/) |
 | 2026-11-24 | [Introducing Muse in the UK: A Personal AI Agent You Control](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/) |
 | 2026-11-24 | [Muse Now Available in the UK: Muse Does the Work, You Stay in Control](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/) |
-| 2026-11-23 | [Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine](https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/) |
-| 2026-11-20 | [Advancing Science Together: Highlights From the Open Source AI for Science Summit](https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/) |
 
 ---
 
@@ -79,7 +79,6 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-11-30 | [TikTok kicks off the holidays with Mariah Carey livestream](https://www.socialmediatoday.com/news/tiktok-kicks-off-the-holidays-with-mariah-carey-livestream/875930/) |
 | 2026-11-30 | [How to use TikTok: A beginner’s guide for 2027](https://blog.hootsuite.com/how-to-use-tiktok/) |
 
 ---

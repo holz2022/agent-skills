@@ -5,8 +5,8 @@
     "metaNews": 10,
     "metaEng": 9,
     "instagramNews": 10,
-    "tiktokTracked": 1,
-    "linkedinTracked": 1
+    "tiktokTracked": 2,
+    "linkedinTracked": 2
   },
   "googleAdsProduct": [
     {
@@ -90,6 +90,11 @@
   ],
   "metaEng": [
     {
+      "date": "2026-12-04",
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+    },
+    {
       "date": "2026-12-02",
       "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
       "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/"
@@ -123,14 +128,19 @@
       "date": "2026-11-10",
       "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
       "link": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
-      "link": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/"
     }
   ],
   "metaNews": [
+    {
+      "date": "2026-12-04",
+      "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+      "link": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+      "link": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/"
+    },
     {
       "date": "2026-12-03",
       "title": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
@@ -160,16 +170,6 @@
       "date": "2026-11-27",
       "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
       "link": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
-      "link": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
-      "link": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/"
     }
   ],
   "instagramNews": [
@@ -216,16 +216,26 @@
   ],
   "tiktokTracked": [
     {
-      "date": "2026-11-30",
-      "title": "How to use TikTok: A beginner’s guide for 2027",
-      "link": "https://blog.hootsuite.com/how-to-use-tiktok/"
+      "date": "2026-12-03",
+      "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
+      "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "The best brands on TikTok in 2026 so far",
+      "link": "https://sproutsocial.com/insights/brands-on-tiktok/"
     }
   ],
   "linkedinTracked": [
     {
-      "date": "2026-11-30",
-      "title": "LinkedIn implements restrictions on personal data access",
-      "link": "https://www.socialmediatoday.com/news/linkedin-implements-restrictions-on-personal-data-access/875937/"
+      "date": "2026-12-03",
+      "title": "More than 40% of LinkedIn posts flagged as AI-generated",
+      "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "LinkedIn publishes report sourced from AI-generated personas",
+      "link": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/"
     }
   ]
 }

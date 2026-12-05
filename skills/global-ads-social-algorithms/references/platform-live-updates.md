@@ -37,6 +37,7 @@
 ### 1. Engineering at Meta（含广告检索与排序模型更新）
 | 发布日期 (UTC) | 官方工程文章标题与链接 |
 | :--- | :--- |
+| 2026-12-04 | [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/) |
 | 2026-12-02 | [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/) |
 | 2026-11-18 | [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/) |
 | 2026-11-18 | [Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem](https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/) |
@@ -44,19 +45,18 @@
 | 2026-11-11 | [Intelligent Delivery: Making Every Unit of Compute Serve Better Ads](https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/) |
 | 2026-11-10 | [Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations](https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/) |
 | 2026-11-10 | [How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale](https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/) |
-| 2026-11-09 | [Extending LLDB to Debug Applications That Span CPUs and GPUs](https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/) |
 
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-12-04 | [Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration](https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/) |
+| 2026-12-04 | [Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe](https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/) |
 | 2026-12-03 | [New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls](https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/) |
 | 2026-12-03 | [Meet Muse Charm, the First Device Made Just for Your Muse](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) |
 | 2026-12-02 | [Build Your Facebook Dating Profile With Instagram](https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/) |
 | 2026-12-01 | [New Ways to Find, Start, and Join Communities on Threads](https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/) |
 | 2026-11-30 | [‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release](https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/) |
 | 2026-11-27 | [Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together](https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/) |
-| 2026-11-24 | [Introducing Muse in the UK: A Personal AI Agent You Control](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/) |
-| 2026-11-24 | [Muse Now Available in the UK: Muse Does the Work, You Stay in Control](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/) |
 
 ---
 
@@ -79,7 +79,8 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-11-30 | [How to use TikTok: A beginner’s guide for 2027](https://blog.hootsuite.com/how-to-use-tiktok/) |
+| 2026-12-03 | [TikTok Shop drove more than $1B in early holiday sales in the US](https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/) |
+| 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
 ---
 
@@ -87,4 +88,5 @@
 
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-11-30 | [LinkedIn implements restrictions on personal data access](https://www.socialmediatoday.com/news/linkedin-implements-restrictions-on-personal-data-access/875937/) |
+| 2026-12-03 | [More than 40% of LinkedIn posts flagged as AI-generated](https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/) |
+| 2026-12-03 | [LinkedIn publishes report sourced from AI-generated personas](https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/) |

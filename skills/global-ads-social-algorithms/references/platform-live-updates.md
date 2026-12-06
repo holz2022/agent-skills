@@ -89,4 +89,4 @@
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
 | 2026-12-03 | [More than 40% of LinkedIn posts flagged as AI-generated](https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/) |
-| 2026-12-03 | [LinkedIn publishes report sourced from AI-generated personas](https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/) |
+| 2026-12-03 | [LinkedIn report sourced from AI-generated personas](https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/) |

@@ -12,7 +12,7 @@
       "branch": "main",
       "subpath": "skills/seo-audit",
       "trust": "official-auto",
-      "lastSyncedSha": "fe0678517ee73d4a4876ddbe57e43b252e87a384"
+      "lastSyncedSha": "4c237fadd418e8ebfb16fcd68b9ac2ddf95e483f"
     },
     {
       "name": "programmatic-seo",
@@ -76,7 +76,7 @@
       "branch": "main",
       "subpath": "skills/ads",
       "trust": "official-auto",
-      "lastSyncedSha": "71b8044dc40df7878563e297f77d0241d99d8795"
+      "lastSyncedSha": "4999718cc9df55520c1695804afc025de0282f10"
     },
     {
       "name": "analytics-tracking",
@@ -84,7 +84,7 @@
       "branch": "main",
       "subpath": "skills/analytics",
       "trust": "official-auto",
-      "lastSyncedSha": "64cfdba71e214cead2d7e4443841a377b2ac664e"
+      "lastSyncedSha": "3210b96e5b2f2f846a88911cd57c6e3d40455828"
     },
     {
       "name": "ab-test-setup",
@@ -108,7 +108,7 @@
       "branch": "main",
       "subpath": "skills/social",
       "trust": "official-auto",
-      "lastSyncedSha": "4f053d928385449457721fed537af9fd5671f828"
+      "lastSyncedSha": "eed1868a76a3cf8d025b8c9539e2cbb34f28fe36"
     },
     {
       "name": "email-sequence",
@@ -116,7 +116,7 @@
       "branch": "main",
       "subpath": "skills/emails",
       "trust": "official-auto",
-      "lastSyncedSha": "56a8a8900bf223261b2f352c28ad1b3b6a01aee1"
+      "lastSyncedSha": "bf39bde8091067abe51eabf895839f29a9693f86"
     },
     {
       "name": "pricing-strategy",
@@ -124,7 +124,7 @@
       "branch": "main",
       "subpath": "skills/pricing",
       "trust": "official-auto",
-      "lastSyncedSha": "6d123b4fae5f9160005f75a8870349e4df5a31aa"
+      "lastSyncedSha": "bf39bde8091067abe51eabf895839f29a9693f86"
     },
     {
       "name": "launch-strategy",
@@ -132,7 +132,7 @@
       "branch": "main",
       "subpath": "skills/launch",
       "trust": "official-auto",
-      "lastSyncedSha": "a22c6c2434b97d7093f03209a620a40abe18802e"
+      "lastSyncedSha": "1ccad4721d19b6e30f83a3b54177b704ecc20028"
     },
     {
       "name": "xlsx",

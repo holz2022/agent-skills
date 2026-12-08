@@ -37,26 +37,26 @@
 ### 1. Engineering at Meta（含广告检索与排序模型更新）
 | 发布日期 (UTC) | 官方工程文章标题与链接 |
 | :--- | :--- |
+| 2026-12-07 | [Meta Is Contributing Velox to the Linux Foundation](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/) |
+| 2026-12-07 | [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/) |
 | 2026-12-04 | [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/) |
 | 2026-12-02 | [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/) |
 | 2026-11-18 | [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/) |
 | 2026-11-18 | [Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem](https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/) |
 | 2026-11-13 | [Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon](https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/) |
 | 2026-11-11 | [Intelligent Delivery: Making Every Unit of Compute Serve Better Ads](https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/) |
-| 2026-11-10 | [Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations](https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/) |
-| 2026-11-10 | [How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale](https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/) |
 
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-12-08 | [WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India](https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/) |
+| 2026-12-08 | [Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents](https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/) |
+| 2026-12-08 | [Introducing Scam Alert on WhatsApp](https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/) |
+| 2026-12-07 | [Learn How to Make Your Posts Go Further on Threads](https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/) |
+| 2026-12-07 | [Meet Muse: Your Personal AI Agent, Now in the EU](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) |
 | 2026-12-07 | [One-year update on Meta’s compliance with Australia’s social media ban](https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/) |
 | 2026-12-04 | [Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration](https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/) |
 | 2026-12-04 | [Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe](https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/) |
-| 2026-12-03 | [New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls](https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/) |
-| 2026-12-03 | [Meet Muse Charm, the First Device Made Just for Your Muse](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) |
-| 2026-12-02 | [Build Your Facebook Dating Profile With Instagram](https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/) |
-| 2026-12-01 | [New Ways to Find, Start, and Join Communities on Threads](https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/) |
-| 2026-11-30 | [‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release](https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/) |
 
 ---
 
@@ -64,6 +64,7 @@
 
 | 发布日期 (UTC) | Instagram 官方公告与功能更新 |
 | :--- | :--- |
+| 2026-12-08 | [Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents](https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/) |
 | 2026-12-02 | [Build Your Facebook Dating Profile With Instagram](https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/) |
 | 2026-11-09 | [Expanding Teen Account Protections to Teens Around the World](https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world/) |
 | 2026-09-29 | [Expanding Instagram’s School Partnership Program to Help Teens Stay Informed](https://about.fb.com/news/2026/09/expanding-instagram-school-partnership-program-help-teens-stay-informed/) |
@@ -71,7 +72,6 @@
 | 2026-07-17 | [The 2026 Summer of Football: A Record-Breaking Moment Across Meta](https://about.fb.com/news/2026/07/the-2026-summer-of-football-a-record-breaking-moment-across-meta/) |
 | 2026-07-16 | [Alerting Parents if Teens Show Signs of Distress in Conversations With Meta AI](https://about.fb.com/news/2026/07/keeping-parents-informed-teens-distress-conversations-meta-ai/) |
 | 2026-06-22 | [Instagram for TV Gets Bigger, With New Ways to Watch Together](https://about.fb.com/news/2026/06/instagram-for-tv-gets-bigger-with-new-ways-to-watch-together/) |
-| 2026-06-11 | [Going All in for Global Football Fans Across Meta Apps](https://about.fb.com/news/2026/06/going-all-in-for-global-football-fans-across-meta-apps/) |
 
 ---
 
@@ -79,8 +79,8 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
+| 2026-12-07 | [TikTok tests comment search feature](https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/) |
 | 2026-12-06 | [TikTok looks back on top trends of 2026](https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/) |
-| 2026-12-03 | [TikTok Shop drove more than $1B in early holiday sales in the US](https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/) |
 | 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
 ---
@@ -90,4 +90,3 @@
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
 | 2026-12-06 | [LinkedIn teases new posting features](https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/) |
-| 2026-12-03 | [More than 40% of LinkedIn posts flagged as AI-generated](https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/) |

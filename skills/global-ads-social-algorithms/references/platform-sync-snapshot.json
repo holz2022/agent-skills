@@ -6,7 +6,7 @@
     "metaEng": 9,
     "instagramNews": 10,
     "tiktokTracked": 3,
-    "linkedinTracked": 2
+    "linkedinTracked": 1
   },
   "googleAdsProduct": [
     {
@@ -90,6 +90,16 @@
   ],
   "metaEng": [
     {
+      "date": "2026-12-07",
+      "title": "Meta Is Contributing Velox to the Linux Foundation",
+      "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "link": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
+    },
+    {
       "date": "2026-12-04",
       "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
       "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
@@ -118,19 +128,34 @@
       "date": "2026-11-11",
       "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
       "link": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
-      "link": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
-      "link": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/"
     }
   ],
   "metaNews": [
+    {
+      "date": "2026-12-08",
+      "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+      "link": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+      "link": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Introducing Scam Alert on WhatsApp",
+      "link": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Learn How to Make Your Posts Go Further on Threads",
+      "link": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "link": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    },
     {
       "date": "2026-12-07",
       "title": "One-year update on Meta’s compliance with Australia’s social media ban",
@@ -145,34 +170,14 @@
       "date": "2026-12-04",
       "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
       "link": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
-      "link": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
-      "link": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Build Your Facebook Dating Profile With Instagram",
-      "link": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "New Ways to Find, Start, and Join Communities on Threads",
-      "link": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
-      "link": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/"
     }
   ],
   "instagramNews": [
+    {
+      "date": "2026-12-08",
+      "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+      "link": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/"
+    },
     {
       "date": "2026-12-02",
       "title": "Build Your Facebook Dating Profile With Instagram",
@@ -207,23 +212,18 @@
       "date": "2026-06-22",
       "title": "Instagram for TV Gets Bigger, With New Ways to Watch Together",
       "link": "https://about.fb.com/news/2026/06/instagram-for-tv-gets-bigger-with-new-ways-to-watch-together/"
-    },
-    {
-      "date": "2026-06-11",
-      "title": "Going All in for Global Football Fans Across Meta Apps",
-      "link": "https://about.fb.com/news/2026/06/going-all-in-for-global-football-fans-across-meta-apps/"
     }
   ],
   "tiktokTracked": [
     {
+      "date": "2026-12-07",
+      "title": "TikTok tests comment search feature",
+      "link": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/"
+    },
+    {
       "date": "2026-12-06",
       "title": "TikTok looks back on top trends of 2026",
       "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
-      "link": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/"
     },
     {
       "date": "2026-12-04",
@@ -236,11 +236,6 @@
       "date": "2026-12-06",
       "title": "LinkedIn teases new posting features",
       "link": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "More than 40% of LinkedIn posts flagged as AI-generated",
-      "link": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/"
     }
   ]
 }

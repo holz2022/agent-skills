@@ -5,10 +5,15 @@
     "metaNews": 10,
     "metaEng": 9,
     "instagramNews": 10,
-    "tiktokTracked": 3,
+    "tiktokTracked": 2,
     "linkedinTracked": 1
   },
   "googleAdsProduct": [
+    {
+      "date": "2026-12-08",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
     {
       "date": "2026-12-03",
       "title": "Stay ahead of culture with YouTube Insights.",
@@ -43,11 +48,6 @@
       "date": "2026-11-12",
       "title": "We’re introducing a new transparency tool for invalid traffic in Google Ads.",
       "link": "https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Holiday 100: Your guide to this year’s top trending gifts",
-      "link": "https://blog.google/products-and-platforms/products/shopping/holiday-100-gift-guide-2026/"
     }
   ],
   "googleAdsReleases": [
@@ -132,6 +132,16 @@
   ],
   "metaNews": [
     {
+      "date": "2026-12-09",
+      "title": "Helping Older Adults Stay Safe From Scams",
+      "link": "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
+      "link": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/"
+    },
+    {
       "date": "2026-12-08",
       "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
       "link": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/"
@@ -160,16 +170,6 @@
       "date": "2026-12-07",
       "title": "One-year update on Meta’s compliance with Australia’s social media ban",
       "link": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
-      "link": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
-      "link": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/"
     }
   ],
   "instagramNews": [
@@ -219,11 +219,6 @@
       "date": "2026-12-07",
       "title": "TikTok tests comment search feature",
       "link": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "TikTok looks back on top trends of 2026",
-      "link": "https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/"
     },
     {
       "date": "2026-12-04",

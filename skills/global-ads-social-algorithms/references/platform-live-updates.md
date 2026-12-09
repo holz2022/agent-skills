@@ -11,6 +11,7 @@
 ### 1. Google Ads & Commerce 官方产品博客
 | 发布日期 (UTC) | 官方标题与链接 |
 | :--- | :--- |
+| 2026-12-08 | [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/) |
 | 2026-12-03 | [Stay ahead of culture with YouTube Insights.](https://blog.google/products/ads-commerce/youtube-insights-launch/) |
 | 2026-12-02 | [6 tips to stay safe online and spot modern advertising scams](https://blog.google/products/ads-commerce/how-to-spot-scam-ads/) |
 | 2026-11-30 | [What this year’s Black Friday trends say about how people shop](https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/) |
@@ -18,7 +19,6 @@
 | 2026-11-18 | [Win the holiday shopping season with November’s Demand Gen Drop.](https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/) |
 | 2026-11-16 | [How to find the best Black Friday deals and shop smarter](https://blog.google/products-and-platforms/products/shopping/black-friday-cyber-monday-shopping-tips-2026/) |
 | 2026-11-12 | [We’re introducing a new transparency tool for invalid traffic in Google Ads.](https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/) |
-| 2026-11-09 | [Holiday 100: Your guide to this year’s top trending gifts](https://blog.google/products-and-platforms/products/shopping/holiday-100-gift-guide-2026/) |
 
 ### 2. Google Ads API 官方版本发布记录
 | 发布日期 | 版本与说明链接 |
@@ -49,14 +49,14 @@
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-12-09 | [Helping Older Adults Stay Safe From Scams](https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/) |
+| 2026-12-08 | [Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only](https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/) |
 | 2026-12-08 | [WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India](https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/) |
 | 2026-12-08 | [Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents](https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/) |
 | 2026-12-08 | [Introducing Scam Alert on WhatsApp](https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/) |
 | 2026-12-07 | [Learn How to Make Your Posts Go Further on Threads](https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/) |
 | 2026-12-07 | [Meet Muse: Your Personal AI Agent, Now in the EU](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) |
 | 2026-12-07 | [One-year update on Meta’s compliance with Australia’s social media ban](https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/) |
-| 2026-12-04 | [Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration](https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/) |
-| 2026-12-04 | [Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe](https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/) |
 
 ---
 
@@ -80,7 +80,6 @@
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
 | 2026-12-07 | [TikTok tests comment search feature](https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/) |
-| 2026-12-06 | [TikTok looks back on top trends of 2026](https://www.socialmediatoday.com/news/tiktok-shares-top-trends-for-2026/876514/) |
 | 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
 ---

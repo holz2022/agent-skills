@@ -28,7 +28,7 @@
       "branch": "main",
       "subpath": "skills/copywriting",
       "trust": "official-auto",
-      "lastSyncedSha": "7944be5ee2fa008f17c0aa9e7ee948491238f206"
+      "lastSyncedSha": "c649eb2177f4c0b00537f44ae49584013108ef8e"
     },
     {
       "name": "copy-editing",
@@ -84,7 +84,7 @@
       "branch": "main",
       "subpath": "skills/analytics",
       "trust": "official-auto",
-      "lastSyncedSha": "3210b96e5b2f2f846a88911cd57c6e3d40455828"
+      "lastSyncedSha": "c649eb2177f4c0b00537f44ae49584013108ef8e"
     },
     {
       "name": "ab-test-setup",
@@ -92,7 +92,7 @@
       "branch": "main",
       "subpath": "skills/ab-testing",
       "trust": "official-auto",
-      "lastSyncedSha": "6d123b4fae5f9160005f75a8870349e4df5a31aa"
+      "lastSyncedSha": "c649eb2177f4c0b00537f44ae49584013108ef8e"
     },
     {
       "name": "page-cro",
@@ -116,7 +116,7 @@
       "branch": "main",
       "subpath": "skills/emails",
       "trust": "official-auto",
-      "lastSyncedSha": "bf39bde8091067abe51eabf895839f29a9693f86"
+      "lastSyncedSha": "0a4eabd3e8f17fb61fd4dfa3ab3b64ace28387a1"
     },
     {
       "name": "pricing-strategy",

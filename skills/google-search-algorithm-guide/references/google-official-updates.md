@@ -2,7 +2,7 @@
 
 > **说明**：本文件由仓内自动化脚本 `scripts/sync_all_algorithms.mjs`（搭配云端定期工作流）从谷歌搜索官方接口直拉生成。内容仅依据上游官方事件变动而刷新，无上游新增时保持零噪点。
 > - 最近官方排名事件日期：**2026-12-08**
-> - 最近官方博客文章日期：**2026-12-01**
+> - 最近官方博客文章日期：**2026-12-09**
 
 ---
 
@@ -36,6 +36,7 @@
 
 | 发布日期 (UTC) | 官方原文标题与链接 |
 | :--- | :--- |
+| 2026-12-09 | [Generative AI performance data and platform properties in the Search Console API](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms) |
 | 2026-12-01 | [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) |
 | 2026-12-01 | [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) |
 | 2026-11-16 | [New filtering and reporting capabilities in the Search Analytics API](https://developers.google.com/search/blog/2026/11/search-analytics-api-update) |
@@ -45,7 +46,6 @@
 | 2026-10-06 | [New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO](https://developers.google.com/search/blog/2026/10/seo-learning-paths) |
 | 2026-09-24 | [Announcing web multimodal Search performance reporting in Search Console](https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc) |
 | 2026-09-16 | [Search Central Live Deep Dive Europe 2026: Meet the community speakers](https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers) |
-| 2026-09-14 | [Search Central Live India 2026: Bengaluru, We're Coming (For Real This Time)](https://developers.google.com/search/blog/2026/09/search-central-live-india-2026) |
 
 ---
 
@@ -53,13 +53,13 @@
 
 | 开源仓库 | 实时星标 | 最近提交日期 | 开源协议 |
 | :--- | :--- | :--- | :--- |
-| [`obra/superpowers`](https://github.com/obra/superpowers) | 335312 | 2026-12-08 | MIT |
-| [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 65350 | 2026-12-09 | MIT |
-| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 35244 | 2026-12-01 | MIT |
-| [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | 31099 | 2026-12-05 | MIT |
-| [`Ryze-AI-Adgent/marketing-engineering-skills`](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 9280 | 2026-12-03 | N/A |
-| [`nexscope-ai/eCommerce-Skills`](https://github.com/nexscope-ai/eCommerce-Skills) | 1666 | 2026-12-04 | MIT |
-| [`Jakeschincariol/instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) | 12775 | 2026-09-13 | MIT |
-| [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) | 9376 | 2026-09-16 | MIT |
-| [`wondelai/skills`](https://github.com/wondelai/skills) | 3222 | 2026-11-30 | MIT |
-| [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 35716 | 2026-11-20 | N/A |
+| [`obra/superpowers`](https://github.com/obra/superpowers) | 335876 | 2026-12-10 | MIT |
+| [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 65590 | 2026-12-09 | MIT |
+| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 35350 | 2026-12-01 | MIT |
+| [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | 31146 | 2026-12-05 | MIT |
+| [`Ryze-AI-Adgent/marketing-engineering-skills`](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 9284 | 2026-12-03 | N/A |
+| [`nexscope-ai/eCommerce-Skills`](https://github.com/nexscope-ai/eCommerce-Skills) | 1672 | 2026-12-04 | MIT |
+| [`Jakeschincariol/instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) | 12899 | 2026-09-13 | MIT |
+| [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) | 9484 | 2026-09-16 | MIT |
+| [`wondelai/skills`](https://github.com/wondelai/skills) | 3278 | 2026-11-30 | MIT |
+| [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 35771 | 2026-11-20 | N/A |

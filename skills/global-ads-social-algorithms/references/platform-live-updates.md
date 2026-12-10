@@ -23,12 +23,12 @@
 ### 2. Google Ads API 官方版本发布记录
 | 发布日期 | 版本与说明链接 |
 | :--- | :--- |
+| 2026-12-09 | [v26.3 (2026-12-09)](https://developers.google.com/google-ads/api/docs/release-notes#v26-3-2026-12-09) |
 | 2026-11-11 | [v26.2 (2026-11-11)](https://developers.google.com/google-ads/api/docs/release-notes#v26-2-2026-11-11) |
 | 2026-10-28 | [v26.1 (2026-10-28)](https://developers.google.com/google-ads/api/docs/release-notes#v26-1-2026-10-28) |
 | 2026-10-14 | [v26 (2026-10-14)](https://developers.google.com/google-ads/api/docs/release-notes#v26-2026-10-14) |
 | 2026-09-23 | [v25.2 (2026-09-23)](https://developers.google.com/google-ads/api/docs/release-notes#v25-2-2026-09-23) |
 | 2026-08-19 | [v25.1 (2026-08-19)](https://developers.google.com/google-ads/api/docs/release-notes#v25-1-2026-08-19) |
-| 2026-07-22 | [v25 (2026-07-22)](https://developers.google.com/google-ads/api/docs/release-notes#v25-2026-07-22) |
 
 ---
 
@@ -37,6 +37,7 @@
 ### 1. Engineering at Meta（含广告检索与排序模型更新）
 | 发布日期 (UTC) | 官方工程文章标题与链接 |
 | :--- | :--- |
+| 2026-12-09 | [Battery Life Engineering for AI Glasses](https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/) |
 | 2026-12-07 | [Meta Is Contributing Velox to the Linux Foundation](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/) |
 | 2026-12-07 | [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/) |
 | 2026-12-04 | [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/) |
@@ -44,19 +45,18 @@
 | 2026-11-18 | [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/) |
 | 2026-11-18 | [Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem](https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/) |
 | 2026-11-13 | [Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon](https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/) |
-| 2026-11-11 | [Intelligent Delivery: Making Every Unit of Compute Serve Better Ads](https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/) |
 
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-12-10 | [Less busywork, more room to grow: Muse for Small Business launches in Australia](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/) |
+| 2026-12-10 | [Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration](https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/) |
+| 2026-12-09 | [Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms](https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/) |
 | 2026-12-09 | [Helping Older Adults Stay Safe From Scams](https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/) |
 | 2026-12-08 | [Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only](https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/) |
 | 2026-12-08 | [WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India](https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/) |
 | 2026-12-08 | [Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents](https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/) |
 | 2026-12-08 | [Introducing Scam Alert on WhatsApp](https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/) |
-| 2026-12-07 | [Learn How to Make Your Posts Go Further on Threads](https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/) |
-| 2026-12-07 | [Meet Muse: Your Personal AI Agent, Now in the EU](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) |
-| 2026-12-07 | [One-year update on Meta’s compliance with Australia’s social media ban](https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/) |
 
 ---
 
@@ -79,7 +79,8 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-12-07 | [TikTok tests comment search feature](https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/) |
+| 2026-12-10 | [TikTok showcases top-performing brands of 2026](https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/) |
+| 2026-12-09 | [TikTok fined for breaches of Australia’s under-16 social media ban](https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/) |
 | 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
 ---

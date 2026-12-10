@@ -1,11 +1,11 @@
 {
   "counts": {
     "googleAdsProduct": 12,
-    "googleAdsReleases": 6,
+    "googleAdsReleases": 8,
     "metaNews": 10,
     "metaEng": 9,
     "instagramNews": 10,
-    "tiktokTracked": 2,
+    "tiktokTracked": 3,
     "linkedinTracked": 1
   },
   "googleAdsProduct": [
@@ -52,6 +52,12 @@
   ],
   "googleAdsReleases": [
     {
+      "version": "v26.3",
+      "date": "2026-12-09",
+      "title": "v26.3 (2026-12-09)",
+      "link": "https://developers.google.com/google-ads/api/docs/release-notes#v26-3-2026-12-09"
+    },
+    {
       "version": "v26.2",
       "date": "2026-11-11",
       "title": "v26.2 (2026-11-11)",
@@ -80,15 +86,14 @@
       "date": "2026-08-19",
       "title": "v25.1 (2026-08-19)",
       "link": "https://developers.google.com/google-ads/api/docs/release-notes#v25-1-2026-08-19"
-    },
-    {
-      "version": "v25",
-      "date": "2026-07-22",
-      "title": "v25 (2026-07-22)",
-      "link": "https://developers.google.com/google-ads/api/docs/release-notes#v25-2026-07-22"
     }
   ],
   "metaEng": [
+    {
+      "date": "2026-12-09",
+      "title": "Battery Life Engineering for AI Glasses",
+      "link": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/"
+    },
     {
       "date": "2026-12-07",
       "title": "Meta Is Contributing Velox to the Linux Foundation",
@@ -123,14 +128,24 @@
       "date": "2026-11-13",
       "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
       "link": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
-      "link": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/"
     }
   ],
   "metaNews": [
+    {
+      "date": "2026-12-10",
+      "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+      "link": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+      "link": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
+      "link": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/"
+    },
     {
       "date": "2026-12-09",
       "title": "Helping Older Adults Stay Safe From Scams",
@@ -155,21 +170,6 @@
       "date": "2026-12-08",
       "title": "Introducing Scam Alert on WhatsApp",
       "link": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Learn How to Make Your Posts Go Further on Threads",
-      "link": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "link": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "One-year update on Meta’s compliance with Australia’s social media ban",
-      "link": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"
     }
   ],
   "instagramNews": [
@@ -216,9 +216,14 @@
   ],
   "tiktokTracked": [
     {
-      "date": "2026-12-07",
-      "title": "TikTok tests comment search feature",
-      "link": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/"
+      "date": "2026-12-10",
+      "title": "TikTok showcases top-performing brands of 2026",
+      "link": "https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "TikTok fined for breaches of Australia’s under-16 social media ban",
+      "link": "https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/"
     },
     {
       "date": "2026-12-04",

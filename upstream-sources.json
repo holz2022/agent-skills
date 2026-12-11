@@ -239,7 +239,7 @@
       "branch": "main",
       "subpath": "skills/media/youtube-content",
       "trust": "community-pr",
-      "lastSyncedSha": "4278b6aa24b7abf80b90e42360afdeb957af2fd3"
+      "lastSyncedSha": "805d208d97b1045a0815957a62087f7c6e29b657"
     },
     {
       "name": "claude-seo",
@@ -247,7 +247,7 @@
       "branch": "main",
       "subpath": "skills/seo",
       "trust": "community-pr",
-      "lastSyncedSha": "b209a0976b2bf5b1363c537c2505a53c2680316f"
+      "lastSyncedSha": "f317970ffd379e0ace12876190f6d08695323f64"
     }
   ]
 }

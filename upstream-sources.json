@@ -12,7 +12,7 @@
       "branch": "main",
       "subpath": "skills/seo-audit",
       "trust": "official-auto",
-      "lastSyncedSha": "4c237fadd418e8ebfb16fcd68b9ac2ddf95e483f"
+      "lastSyncedSha": "d9fcfab83f6fe2dc3e365f8bb1466b010316518f"
     },
     {
       "name": "programmatic-seo",
@@ -76,7 +76,7 @@
       "branch": "main",
       "subpath": "skills/ads",
       "trust": "official-auto",
-      "lastSyncedSha": "4999718cc9df55520c1695804afc025de0282f10"
+      "lastSyncedSha": "d9fcfab83f6fe2dc3e365f8bb1466b010316518f"
     },
     {
       "name": "analytics-tracking",
@@ -84,7 +84,7 @@
       "branch": "main",
       "subpath": "skills/analytics",
       "trust": "official-auto",
-      "lastSyncedSha": "c649eb2177f4c0b00537f44ae49584013108ef8e"
+      "lastSyncedSha": "d9fcfab83f6fe2dc3e365f8bb1466b010316518f"
     },
     {
       "name": "ab-test-setup",
@@ -92,7 +92,7 @@
       "branch": "main",
       "subpath": "skills/ab-testing",
       "trust": "official-auto",
-      "lastSyncedSha": "c649eb2177f4c0b00537f44ae49584013108ef8e"
+      "lastSyncedSha": "d9fcfab83f6fe2dc3e365f8bb1466b010316518f"
     },
     {
       "name": "page-cro",
@@ -100,7 +100,7 @@
       "branch": "main",
       "subpath": "skills/cro",
       "trust": "official-auto",
-      "lastSyncedSha": "6d123b4fae5f9160005f75a8870349e4df5a31aa"
+      "lastSyncedSha": "d9fcfab83f6fe2dc3e365f8bb1466b010316518f"
     },
     {
       "name": "social-content",
@@ -108,7 +108,7 @@
       "branch": "main",
       "subpath": "skills/social",
       "trust": "official-auto",
-      "lastSyncedSha": "eed1868a76a3cf8d025b8c9539e2cbb34f28fe36"
+      "lastSyncedSha": "d9fcfab83f6fe2dc3e365f8bb1466b010316518f"
     },
     {
       "name": "email-sequence",
@@ -116,7 +116,7 @@
       "branch": "main",
       "subpath": "skills/emails",
       "trust": "official-auto",
-      "lastSyncedSha": "0a4eabd3e8f17fb61fd4dfa3ab3b64ace28387a1"
+      "lastSyncedSha": "fcf1c836c45727b6bb4be57472874df9ada4e493"
     },
     {
       "name": "pricing-strategy",

@@ -11,14 +11,14 @@
 ### 1. Google Ads & Commerce 官方产品博客
 | 发布日期 (UTC) | 官方标题与链接 |
 | :--- | :--- |
+| 2026-12-10 | [UCP checkout expands across Google and more platforms](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/) |
+| 2026-12-10 | [Spark new demand in 2027 with December’s Demand Gen Drop.](https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/) |
 | 2026-12-08 | [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/) |
 | 2026-12-03 | [Stay ahead of culture with YouTube Insights.](https://blog.google/products/ads-commerce/youtube-insights-launch/) |
 | 2026-12-02 | [6 tips to stay safe online and spot modern advertising scams](https://blog.google/products/ads-commerce/how-to-spot-scam-ads/) |
 | 2026-11-30 | [What this year’s Black Friday trends say about how people shop](https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/) |
 | 2026-11-19 | [Build strategic A/B tests to grow your ad performance.](https://blog.google/products/ads-commerce/ads-decoded-ab-testing/) |
 | 2026-11-18 | [Win the holiday shopping season with November’s Demand Gen Drop.](https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/) |
-| 2026-11-16 | [How to find the best Black Friday deals and shop smarter](https://blog.google/products-and-platforms/products/shopping/black-friday-cyber-monday-shopping-tips-2026/) |
-| 2026-11-12 | [We’re introducing a new transparency tool for invalid traffic in Google Ads.](https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/) |
 
 ### 2. Google Ads API 官方版本发布记录
 | 发布日期 | 版本与说明链接 |
@@ -37,6 +37,7 @@
 ### 1. Engineering at Meta（含广告检索与排序模型更新）
 | 发布日期 (UTC) | 官方工程文章标题与链接 |
 | :--- | :--- |
+| 2026-12-10 | [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/) |
 | 2026-12-09 | [Battery Life Engineering for AI Glasses](https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/) |
 | 2026-12-07 | [Meta Is Contributing Velox to the Linux Foundation](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/) |
 | 2026-12-07 | [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/) |
@@ -44,7 +45,6 @@
 | 2026-12-02 | [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/) |
 | 2026-11-18 | [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/) |
 | 2026-11-18 | [Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem](https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/) |
-| 2026-11-13 | [Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon](https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/) |
 
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
@@ -79,8 +79,8 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-12-10 | [TikTok showcases top-performing brands of 2026](https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/) |
-| 2026-12-09 | [TikTok fined for breaches of Australia’s under-16 social media ban](https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/) |
+| 2026-12-10 | [TikTok showcases top performing brands of 2026](https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/) |
+| 2026-12-09 | [TikTok fined for breach of Australia’s under-16 social media ban](https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/) |
 | 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
 ---
@@ -89,4 +89,4 @@
 
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-12-06 | [LinkedIn teases new posting features](https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/) |
+| 2026-12-10 | [LinkedIn adds more event management tools](https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/) |

@@ -705,6 +705,18 @@
         "workbuddy"
       ],
       "path": "skills/skill-creator/SKILL.md"
+    },
+    {
+      "name": "claude-seo",
+      "category": "seo-growth",
+      "title": "Claude SEO 全栈审计与 GEO 套件",
+      "summary": "AgriciDaniel/claude-seo (v2.7.1)：29 个子技能与 20 个专家代理，覆盖技术 SEO、CWV、E-E-A-T、Schema、AI 搜索 GEO、本地与电商 SEO。",
+      "path": "skills/claude-seo/SKILL.md",
+      "sourcePlatforms": [
+        "claude-code",
+        "antigravity",
+        "codex"
+      ]
     }
   ]
 }

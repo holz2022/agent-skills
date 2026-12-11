@@ -81,7 +81,8 @@
         "./skills/cloudflare-worker-builder",
         "./skills/prompt-engineering-expert",
         "./skills/skill-vetter",
-        "./skills/skill-creator"
+        "./skills/skill-creator",
+        "./skills/claude-seo"
       ]
     }
   ]

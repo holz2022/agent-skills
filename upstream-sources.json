@@ -240,6 +240,14 @@
       "subpath": "skills/media/youtube-content",
       "trust": "community-pr",
       "lastSyncedSha": "4278b6aa24b7abf80b90e42360afdeb957af2fd3"
+    },
+    {
+      "name": "claude-seo",
+      "repo": "AgriciDaniel/claude-seo",
+      "branch": "main",
+      "subpath": "skills/seo",
+      "trust": "community-pr",
+      "lastSyncedSha": "b209a0976b2bf5b1363c537c2505a53c2680316f"
     }
   ]
 }

@@ -37,14 +37,14 @@
 ### 1. Engineering at Meta（含广告检索与排序模型更新）
 | 发布日期 (UTC) | 官方工程文章标题与链接 |
 | :--- | :--- |
+| 2026-12-14 | [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/) |
+| 2026-12-14 | [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/) |
 | 2026-12-10 | [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/) |
 | 2026-12-09 | [Battery Life Engineering for AI Glasses](https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/) |
 | 2026-12-07 | [Meta Is Contributing Velox to the Linux Foundation](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/) |
 | 2026-12-07 | [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/) |
 | 2026-12-04 | [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/) |
 | 2026-12-02 | [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/) |
-| 2026-11-18 | [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/) |
-| 2026-11-18 | [Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem](https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/) |
 
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
@@ -79,8 +79,7 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-12-10 | [TikTok showcases top performing brands of 2026](https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/) |
-| 2026-12-09 | [TikTok fined for breach of Australia’s under-16 social media ban](https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/) |
+| 2026-12-14 | [TikTok releases 2027 trends forecast](https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/) |
 | 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
 ---

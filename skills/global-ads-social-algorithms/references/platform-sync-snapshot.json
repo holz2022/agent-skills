@@ -1,12 +1,12 @@
 {
   "counts": {
     "googleAdsProduct": 12,
-    "googleAdsReleases": 8,
+    "googleAdsReleases": 6,
     "metaNews": 10,
     "metaEng": 9,
     "instagramNews": 10,
-    "tiktokTracked": 2,
-    "linkedinTracked": 1
+    "tiktokTracked": 3,
+    "linkedinTracked": 3
   },
   "googleAdsProduct": [
     {
@@ -132,6 +132,11 @@
   ],
   "metaNews": [
     {
+      "date": "2026-12-15",
+      "title": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
+      "link": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/"
+    },
+    {
       "date": "2026-12-10",
       "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
       "link": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
@@ -165,11 +170,6 @@
       "date": "2026-12-08",
       "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
       "link": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Introducing Scam Alert on WhatsApp",
-      "link": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
     }
   ],
   "instagramNews": [
@@ -217,6 +217,11 @@
   "tiktokTracked": [
     {
       "date": "2026-12-14",
+      "title": "TikTok expands its partnership with Disney",
+      "link": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/"
+    },
+    {
+      "date": "2026-12-14",
       "title": "TikTok releases 2027 trends forecast",
       "link": "https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/"
     },
@@ -228,9 +233,19 @@
   ],
   "linkedinTracked": [
     {
-      "date": "2026-12-10",
-      "title": "LinkedIn adds more event management tools",
-      "link": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/"
+      "date": "2026-12-14",
+      "title": "More users are posting personal updates on LinkedIn",
+      "link": "https://www.socialmediatoday.com/news/more-users-are-posting-personal-updates-on-linkedin/877321/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "LinkedIn shares insights into B2B content marketing",
+      "link": "https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Best time to post on LinkedIn in 2027: 1M posts studied",
+      "link": "https://blog.hootsuite.com/best-time-to-post-on-linkedin/"
     }
   ]
 }

@@ -50,10 +50,24 @@ async function main() {
     const fmMatch = txt.match(/^---\r?\n([\s\S]*?)\r?\n---/);
     if (!fmMatch) throw new Error(`Missing YAML frontmatter in ${d}`);
     const nameMatch = fmMatch[1].match(/^name:\s*(.+)$/m);
-    const descMatch = fmMatch[1].match(/^description:\s*(.+)$/m);
+    const descMatch = fmMatch[1].match(/^description:\s*(.*)$/m);
     const yName = nameMatch?.[1]?.trim().replace(/^["']|["']$/g, '');
     if (yName !== d) throw new Error(`YAML name "${yName}" != "${d}"`);
-    if (!descMatch || descMatch[1].trim().length < 15) throw new Error(`Invalid description in ${d}`);
+    // Support folded/literal YAML block scalars (description: >- / |) in addition to inline values.
+    let desc = descMatch?.[1]?.trim() || '';
+    if (/^[>|][-+]?$/.test(desc)) {
+      const fmLines = fmMatch[1].split(/\r?\n/);
+      const start = fmLines.findIndex((l) => /^description:/.test(l));
+      const block = [];
+      for (let i = start + 1; i < fmLines.length; i += 1) {
+        const l = fmLines[i];
+        if (/^\s+\S/.test(l)) block.push(l.trim());
+        else if (l.trim() === '') continue;
+        else break;
+      }
+      desc = block.join(' ');
+    }
+    if (desc.length < 15) throw new Error(`Invalid description in ${d}`);
     yamlOk += 1;
   }
 
@@ -72,7 +86,8 @@ async function main() {
     if (!re.test(idxHtml)) throw new Error(`Filter button count mismatch in index.html for ${k}=${cnt}`);
   }
 
-  const absRe = new RegExp(`(${['file', ':///'].join('')}|[Cc]:\\\\Users|[Dd]:\\\\)`, 'g');
+  // Template placeholders such as `file:///{artifact_dir}` are not real local paths, so exclude them.
+  const absRe = new RegExp(`(${['file', ':///(?!\\{)'].join('')}|[Cc]:\\\\Users|[Dd]:\\\\)`, 'g');
   const secRe = new RegExp(
     `(${['ghp_', 'github_pat_'].join('[A-Za-z0-9_]{10,}|')}[A-Za-z0-9_]{10,}|${'AIza'}[A-Za-z0-9_-]{10,}|${'sk-'}[A-Za-z0-9]{16,}|${'AKIA'}[0-9A-Z]{16})`,
     'g'

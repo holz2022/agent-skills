@@ -5,8 +5,8 @@
     "url": "https://github.com/holz2022/agent-skills"
   },
   "metadata": {
-    "description": "Curated personal AI agent skills hub (67 non-design practical skills synced across Codex, Google Antigravity, Kimi, WorkBuddy & Hermes): multi-platform daily real-time algorithms, sanitized GSC API connector, SEO/GEO, paid ads, CRO, overseas social, B2B sales, office automation & engineering workflows. All 30 design skills live in holz2022/web-design-sucaiku.",
-    "version": "2.0.0"
+    "description": "Curated personal AI agent skills hub (99 non-design practical skills (incl. 31 Google official skills from google/skills & google-gemini/gemini-skills) synced across Codex, Google Antigravity, Kimi, WorkBuddy & Hermes): multi-platform daily real-time algorithms, sanitized GSC API connector, SEO/GEO, paid ads, CRO, overseas social, B2B sales, office automation & engineering workflows. All 30 design skills live in holz2022/web-design-sucaiku.",
+    "version": "2.1.0"
   },
   "plugins": [
     {
@@ -82,7 +82,38 @@
         "./skills/prompt-engineering-expert",
         "./skills/skill-vetter",
         "./skills/skill-creator",
-        "./skills/claude-seo"
+        "./skills/claude-seo",
+        "./skills/data-manager-api-audience-ingestion",
+        "./skills/data-manager-api-event-ingestion",
+        "./skills/data-manager-api-setup",
+        "./skills/data-manager-api-troubleshooting",
+        "./skills/google-ads-api-account-diagnostics",
+        "./skills/google-ads-api-mcp-setup",
+        "./skills/google-ads-api-quickstart",
+        "./skills/google-mobile-ads-android-migrate-to-next-gen",
+        "./skills/google-mobile-ads-banner",
+        "./skills/google-mobile-ads-get-started",
+        "./skills/google-mobile-ads-interstitial",
+        "./skills/google-mobile-ads-rewarded",
+        "./skills/google-mobile-ads-validate",
+        "./skills/google-publisher-tag-migrate-to-setconfig",
+        "./skills/ima-dai-sdk",
+        "./skills/ima-sdk-client-side",
+        "./skills/ios-app-growth-developer",
+        "./skills/google-analytics-admin-api-basics",
+        "./skills/google-analytics-data-api-basics",
+        "./skills/finding-google-skills",
+        "./skills/gerrit-code-review",
+        "./skills/migrate-to-rust",
+        "./skills/retrieving-developer-knowledge",
+        "./skills/dpop-adoption",
+        "./skills/sign-in-with-google-web",
+        "./skills/litert-google-tensor",
+        "./skills/gemini-api-cli",
+        "./skills/gemini-api-dev",
+        "./skills/gemini-live-api-dev",
+        "./skills/gemini-omni-flash-api",
+        "./skills/genie-4-live-world"
       ]
     }
   ]

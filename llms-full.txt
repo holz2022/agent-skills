@@ -6,7 +6,7 @@
 > Companion Design Skills & Assets Repo (30 Design Skills): https://github.com/holz2022/web-design-sucaiku
 > Design Skills & Assets Full Digest: https://raw.githubusercontent.com/holz2022/web-design-sucaiku/main/llms-full.txt
 
-Any AI agent or web chat LLM reading this file automatically acquires the following 67 non-design operational skills (15 flagship core protocols incl. sanitized GSC API connector + 52 curated practical skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes, with daily GitHub Actions auto-sync for 6 platforms & 29 upstream entries). All 30 web/UI/diagram/slide design skills live in holz2022/web-design-sucaiku.
+Any AI agent or web chat LLM reading this file automatically acquires the following 99 non-design operational skills (15 flagship core protocols incl. sanitized GSC API connector + 52 curated practical skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes, with daily GitHub Actions auto-sync for 6 platforms & 29 upstream entries). All 30 web/UI/diagram/slide design skills live in holz2022/web-design-sucaiku.
 
 ================================================================================
 DESIGN SKILLS REDIRECT -> holz2022/web-design-sucaiku (30 DESIGN SKILLS)
@@ -233,3 +233,69 @@ To add any future skill from a user:
 1. Create `skills/<kebab-case-name>/SKILL.md` with valid YAML frontmatter (`name` == directory name, `description` specifies trigger contexts).
 2. Scrub all private secrets, internal keys, server IPs, and proprietary site paths.
 3. Update `.claude-plugin/marketplace.json`, `registry.json`, `llms.txt`, `llms-full.txt`, `README.md`, and `index.html`.
+
+================================================================================
+GOOGLE OFFICIAL SKILLS (SKILL 68 - SKILL 98) — google/skills (26) + google-gemini/gemini-skills (5)
+================================================================================
+- SKILL 68 data-manager-api-audience-ingestion [google-official]: Data Manager API 受众成员管理 — 向 Google Data Manager API 添加、移除、清空受众成员（Customer Match、移动设备 ID 等），含客户端库调用示例。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/data-manager-api-audience-ingestion/SKILL.md
+- SKILL 69 data-manager-api-event-ingestion [google-official]: Data Manager API 事件与转化回传 — 通过 /v1/events:ingest 端点把离线转化与事件回传至 Google Ads / Analytics，含客户端库与鉴权示例。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/data-manager-api-event-ingestion/SKILL.md
+- SKILL 70 data-manager-api-setup [google-official]: Data Manager API 环境与鉴权配置 — Data Manager API 客户端库安装、认证配置与本地开发环境初始化步骤。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/data-manager-api-setup/SKILL.md
+- SKILL 71 data-manager-api-troubleshooting [google-official]: Data Manager API 排错指南 — 诊断 IngestEvents / IngestAudienceMembers 等请求的报错、警告与数据缺失问题。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/data-manager-api-troubleshooting/SKILL.md
+- SKILL 72 google-ads-api-account-diagnostics [google-official]: Google Ads 账户诊断 — 诊断转化流失、线索量低、展示份额损失等账户问题，定位出价、预算与广告排名约束。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-ads-api-account-diagnostics/SKILL.md
+- SKILL 73 google-ads-api-mcp-setup [google-official]: Google Ads MCP Server 配置 — 安装并配置官方开源 Google Ads MCP Server（本地 stdio 或 Cloud Run HTTP），接入 AI 助手查询广告数据。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-ads-api-mcp-setup/SKILL.md
+- SKILL 74 google-ads-api-quickstart [google-official]: Google Ads API 快速上手 — 凭证配置、6 种客户端库 / REST 选择、环境配置与 retrieve campaigns 脚本，附常见报错排查。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-ads-api-quickstart/SKILL.md
+- SKILL 75 google-mobile-ads-android-migrate-to-next-gen [google-official]: GMA SDK 迁移至 Next-Gen — Android 应用从旧版 play-services-ads 迁移到 GMA Next-Gen SDK 的导入、类与方法映射表。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-mobile-ads-android-migrate-to-next-gen/SKILL.md
+- SKILL 76 google-mobile-ads-banner [google-official]: Google Mobile Ads 横幅广告 — 在 Android / iOS / Unity 应用中集成与配置 GMA 横幅广告。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-mobile-ads-banner/SKILL.md
+- SKILL 77 google-mobile-ads-get-started [google-official]: Google Mobile Ads SDK 入门 — AdMob / Ad Manager 的 GMA SDK 安装、集成与初始化配置。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-mobile-ads-get-started/SKILL.md
+- SKILL 78 google-mobile-ads-interstitial [google-official]: Google Mobile Ads 插屏广告 — 在 Android / iOS / Unity 应用中实现与配置 GMA 插屏广告。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-mobile-ads-interstitial/SKILL.md
+- SKILL 79 google-mobile-ads-rewarded [google-official]: Google Mobile Ads 激励广告 — 在 Android / iOS / Unity 应用中实现与配置 GMA 激励广告。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-mobile-ads-rewarded/SKILL.md
+- SKILL 80 google-mobile-ads-validate [google-official]: GMA SDK 集成校验 — 对 iOS / Android / Unity 项目的 Google Mobile Ads SDK 集成做上线前审计与逐项校验。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-mobile-ads-validate/SKILL.md
+- SKILL 81 google-publisher-tag-migrate-to-setconfig [google-official]: GPT 迁移至 setConfig/getConfig — 把已弃用的 Google Publisher Tag setter/getter 迁移为 setConfig() 与 getConfig()。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-publisher-tag-migrate-to-setconfig/SKILL.md
+- SKILL 82 ima-dai-sdk [google-official]: IMA 动态广告插入 SDK — 在网站、应用与电视应用中集成 Google IMA 动态广告插入（DAI）SDK。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/ima-dai-sdk/SKILL.md
+- SKILL 83 ima-sdk-client-side [google-official]: IMA 客户端广告插入 — 基于 VAST / VMAP 在网站、应用与电视端实现 IMA 客户端视频广告插入。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/ima-sdk-client-side/SKILL.md
+- SKILL 84 ios-app-growth-developer [google-official]: iOS 应用增长开发 — iOS Universal Links、自定义 URL Scheme 深度链接与 Firebase Analytics (GA4F) 转化追踪。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/ios-app-growth-developer/SKILL.md
+- SKILL 85 google-analytics-admin-api-basics [google-official]: Google Analytics Admin API 基础 — 通过 Admin API 管理 GA 账户与媒体资源、数据流、自定义维度、转化事件与数据保留设置。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-analytics-admin-api-basics/SKILL.md
+- SKILL 86 google-analytics-data-api-basics [google-official]: Google Analytics Data API 报表 — 启用 Analytics Data API 并按维度 / 指标生成自定义报表，校验指标兼容性与 API 状态。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/google-analytics-data-api-basics/SKILL.md
+- SKILL 87 finding-google-skills [google-official]: Google 技能目录导航 — 按需从 Google 官方技能目录加载技术选型与搭建指引（服务托管、数据库、存储、消息等）。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/finding-google-skills/SKILL.md
+- SKILL 88 gerrit-code-review [google-official]: Gerrit 代码评审 — 通过 HTTPS REST API 读取与管理 Gerrit 变更、diff、行内评论、评审人、标签投票与 cherry-pick。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/gerrit-code-review/SKILL.md
+- SKILL 89 migrate-to-rust [google-official]: 代码库迁移至安全 Rust — 分析 C++ / Fortran / Java / Python / C / Shell 遗留代码库并规划迁移到 100% Safe Rust 架构。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/migrate-to-rust/SKILL.md
+- SKILL 90 retrieving-developer-knowledge [google-official]: Google 开发者文档检索 — 检索并综合 Google Cloud、Gemini、Android、Chrome、Flutter、Go、Firebase 官方开发者文档。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/retrieving-developer-knowledge/SKILL.md
+- SKILL 91 dpop-adoption [google-official]: OAuth DPoP 发送方约束 — 实现与调试 OAuth 2.0 DPoP（RFC 9449）刷新令牌发送方约束，覆盖 WebCrypto / Node.js / 浏览器。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/dpop-adoption/SKILL.md
+- SKILL 92 sign-in-with-google-web [google-official]: Sign in with Google 网页接入 — 在 Web 架构中接入 Google Identity Services，实现登录按钮、One Tap 与 FedCM。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/sign-in-with-google-web/SKILL.md
+- SKILL 93 litert-google-tensor [google-official]: LiteRT 模型编译至 Google Tensor — 在 Linux x86_64 或 Colab 上把 .tflite 模型提前编译到 Google Tensor G5/G6 TPU 并用 benchmark_model 评测。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/litert-google-tensor/SKILL.md
+- SKILL 94 gemini-api-cli [google-official]: Gemini API 命令行 — 在 shell 中调用 gemini-api：图像 / 语音 / 音乐 / 视频生成、文件与 YouTube 分析、转写、Deep Research 与沙箱代理。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/gemini-api-cli/SKILL.md
+- SKILL 95 gemini-api-dev [google-official]: Gemini API 开发 — 调用 Gemini API 做文本生成、多轮对话、多模态理解、图像 / 视频生成、语音转写与合成、函数调用与结构化输出。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/gemini-api-dev/SKILL.md
+- SKILL 96 gemini-live-api-dev [google-official]: Gemini Live API 实时流开发 — 构建基于 WebSocket 的实时双向音视频 / 文本流应用，覆盖 VAD、上下文更新与 Live 模型迁移。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/gemini-live-api-dev/SKILL.md
+- SKILL 97 gemini-omni-flash-api [google-official]: Gemini Omni Flash 视频生成 — 用 google-genai SDK 调用 Gemini Omni 1.2 Flash 做文生视频、参考图 / 视频生成、首尾帧过渡与视频续写。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/gemini-omni-flash-api/SKILL.md
+- SKILL 98 genie-4-live-world [google-official]: Genie 4 实时交互世界 — 通过 Live Interactions API（WebRTC / WebSocket）用 Genie 4 构建实时交互世界生成与模拟应用。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/genie-4-live-world/SKILL.md

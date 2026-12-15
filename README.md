@@ -1,6 +1,6 @@
 # 个人 AI 智能体技能军火库 (`holz2022/agent-skills`)
 
-标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **67 项非设计业务与研发实用技能**（15 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 52 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），；**所有网页设计、UI/UX 抛光、动效、图表与 PPT 等 30 项设计类 Skills 及素材已独立收敛至 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)**（避免双仓重复覆盖）。
+标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **99 项非设计业务与研发实用技能**（含 31 项 Google 官方技能）（15 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 52 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），；**所有网页设计、UI/UX 抛光、动效、图表与 PPT 等 30 项设计类 Skills 及素材已独立收敛至 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)**（避免双仓重复覆盖）。
 
 ---
 
@@ -8,13 +8,13 @@
 
 ### 1. 给网页版对话大模型直接读取（无需装工具）
 把单文件全能直读链接发给任意支持联网的聊天模型（Claude / ChatGPT / DeepSeek / Kimi / Gemini）：
-- **单链全能技能手册（含全部 67 项非设计实用技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
+- **单链全能技能手册（含全部 99 项非设计实用技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
 - **新电脑 / 新 AI 终端一键部署与验收教程**：[`BOOTSTRAP.md`](./BOOTSTRAP.md)（直链：`https://raw.githubusercontent.com/holz2022/agent-skills/main/BOOTSTRAP.md`）
 - **在线技能中心导航（支持分类筛选与搜索）**：`https://holz2022.github.io/agent-skills/`
 
 ### 2. 给任意终端智能体一键安装与拉新（Codex / Claude Code / Antigravity / Kimi / WorkBuddy / Hermes）
 ```bash
-# 1. 安装或覆盖更新全部 67 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
+# 1. 安装或覆盖更新全部 99 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
 npx --yes skills add holz2022/agent-skills -g -y
 
 # 2. 姐妹仓：安装全部 30 项设计类 Skills（与本仓零重叠）
@@ -47,7 +47,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 
 ---
 
-## 二、全库 67 项实用技能目录（按业务领域分组）
+## 二、全库 99 项实用技能目录（按业务领域分组）
 
 ### SEO、GEO、竞品监控与广告投流（17 项）
 | 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
@@ -138,6 +138,44 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 | **76** | `prompt-engineering-expert` | `workbuddy` | **高级提示词工程与系统指令调优专家**：设计高稳定性 System Prompt、评估指标与迭代框架，显著降低模型输出返工率。 | [`SKILL.md`](./skills/prompt-engineering-expert/SKILL.md) |
 | **77** | `skill-vetter` | `antigravity, hermes, workbuddy` | **第三方 AI Skill 安装前安全红旗审查门禁**：安装社区技能前逐项排查越权权限、暗链外传、危险命令与注入风险，守住终端安全。 | [`SKILL.md`](./skills/skill-vetter/SKILL.md) |
 | **78** | `skill-creator` | `antigravity, hermes, kimi, workbuddy` | **高质量 AI Skill 编写、评测与迭代规范**：指导从零沉淀团队专属 SKILL.md、设计触发描述、跑基准评测与持续打磨性能。 | [`SKILL.md`](./skills/skill-creator/SKILL.md) |
+
+### Google 官方技能（31 项）&rarr; 源自 [`google/skills`](https://github.com/google/skills)（26 项）与 [`google-gemini/gemini-skills`](https://github.com/google-gemini/gemini-skills)（5 项）
+
+> 全部为 Google 官方仓库原样收录（Apache-2.0 / MIT），覆盖 Google Ads API 与移动广告、Analytics Admin/Data API、Data Manager API、Google Identity（DPoP / Sign in with Google）、Gemini API / Live API / Omni Flash / Genie 4 等。
+
+| 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
+| :--- | :--- | :--- | :--- | :--- |
+| **G01** | `data-manager-api-audience-ingestion` | `google-official` | **Data Manager API 受众成员管理**：向 Google Data Manager API 添加、移除、清空受众成员（Customer Match、移动设备 ID 等），含客户端库调用示例。 | [`SKILL.md`](./skills/data-manager-api-audience-ingestion/SKILL.md) |
+| **G02** | `data-manager-api-event-ingestion` | `google-official` | **Data Manager API 事件与转化回传**：通过 /v1/events:ingest 端点把离线转化与事件回传至 Google Ads / Analytics，含客户端库与鉴权示例。 | [`SKILL.md`](./skills/data-manager-api-event-ingestion/SKILL.md) |
+| **G03** | `data-manager-api-setup` | `google-official` | **Data Manager API 环境与鉴权配置**：Data Manager API 客户端库安装、认证配置与本地开发环境初始化步骤。 | [`SKILL.md`](./skills/data-manager-api-setup/SKILL.md) |
+| **G04** | `data-manager-api-troubleshooting` | `google-official` | **Data Manager API 排错指南**：诊断 IngestEvents / IngestAudienceMembers 等请求的报错、警告与数据缺失问题。 | [`SKILL.md`](./skills/data-manager-api-troubleshooting/SKILL.md) |
+| **G05** | `google-ads-api-account-diagnostics` | `google-official` | **Google Ads 账户诊断**：诊断转化流失、线索量低、展示份额损失等账户问题，定位出价、预算与广告排名约束。 | [`SKILL.md`](./skills/google-ads-api-account-diagnostics/SKILL.md) |
+| **G06** | `google-ads-api-mcp-setup` | `google-official` | **Google Ads MCP Server 配置**：安装并配置官方开源 Google Ads MCP Server（本地 stdio 或 Cloud Run HTTP），接入 AI 助手查询广告数据。 | [`SKILL.md`](./skills/google-ads-api-mcp-setup/SKILL.md) |
+| **G07** | `google-ads-api-quickstart` | `google-official` | **Google Ads API 快速上手**：凭证配置、6 种客户端库 / REST 选择、环境配置与 retrieve campaigns 脚本，附常见报错排查。 | [`SKILL.md`](./skills/google-ads-api-quickstart/SKILL.md) |
+| **G08** | `google-mobile-ads-android-migrate-to-next-gen` | `google-official` | **GMA SDK 迁移至 Next-Gen**：Android 应用从旧版 play-services-ads 迁移到 GMA Next-Gen SDK 的导入、类与方法映射表。 | [`SKILL.md`](./skills/google-mobile-ads-android-migrate-to-next-gen/SKILL.md) |
+| **G09** | `google-mobile-ads-banner` | `google-official` | **Google Mobile Ads 横幅广告**：在 Android / iOS / Unity 应用中集成与配置 GMA 横幅广告。 | [`SKILL.md`](./skills/google-mobile-ads-banner/SKILL.md) |
+| **G10** | `google-mobile-ads-get-started` | `google-official` | **Google Mobile Ads SDK 入门**：AdMob / Ad Manager 的 GMA SDK 安装、集成与初始化配置。 | [`SKILL.md`](./skills/google-mobile-ads-get-started/SKILL.md) |
+| **G11** | `google-mobile-ads-interstitial` | `google-official` | **Google Mobile Ads 插屏广告**：在 Android / iOS / Unity 应用中实现与配置 GMA 插屏广告。 | [`SKILL.md`](./skills/google-mobile-ads-interstitial/SKILL.md) |
+| **G12** | `google-mobile-ads-rewarded` | `google-official` | **Google Mobile Ads 激励广告**：在 Android / iOS / Unity 应用中实现与配置 GMA 激励广告。 | [`SKILL.md`](./skills/google-mobile-ads-rewarded/SKILL.md) |
+| **G13** | `google-mobile-ads-validate` | `google-official` | **GMA SDK 集成校验**：对 iOS / Android / Unity 项目的 Google Mobile Ads SDK 集成做上线前审计与逐项校验。 | [`SKILL.md`](./skills/google-mobile-ads-validate/SKILL.md) |
+| **G14** | `google-publisher-tag-migrate-to-setconfig` | `google-official` | **GPT 迁移至 setConfig/getConfig**：把已弃用的 Google Publisher Tag setter/getter 迁移为 setConfig() 与 getConfig()。 | [`SKILL.md`](./skills/google-publisher-tag-migrate-to-setconfig/SKILL.md) |
+| **G15** | `ima-dai-sdk` | `google-official` | **IMA 动态广告插入 SDK**：在网站、应用与电视应用中集成 Google IMA 动态广告插入（DAI）SDK。 | [`SKILL.md`](./skills/ima-dai-sdk/SKILL.md) |
+| **G16** | `ima-sdk-client-side` | `google-official` | **IMA 客户端广告插入**：基于 VAST / VMAP 在网站、应用与电视端实现 IMA 客户端视频广告插入。 | [`SKILL.md`](./skills/ima-sdk-client-side/SKILL.md) |
+| **G17** | `ios-app-growth-developer` | `google-official` | **iOS 应用增长开发**：iOS Universal Links、自定义 URL Scheme 深度链接与 Firebase Analytics (GA4F) 转化追踪。 | [`SKILL.md`](./skills/ios-app-growth-developer/SKILL.md) |
+| **G18** | `google-analytics-admin-api-basics` | `google-official` | **Google Analytics Admin API 基础**：通过 Admin API 管理 GA 账户与媒体资源、数据流、自定义维度、转化事件与数据保留设置。 | [`SKILL.md`](./skills/google-analytics-admin-api-basics/SKILL.md) |
+| **G19** | `google-analytics-data-api-basics` | `google-official` | **Google Analytics Data API 报表**：启用 Analytics Data API 并按维度 / 指标生成自定义报表，校验指标兼容性与 API 状态。 | [`SKILL.md`](./skills/google-analytics-data-api-basics/SKILL.md) |
+| **G20** | `finding-google-skills` | `google-official` | **Google 技能目录导航**：按需从 Google 官方技能目录加载技术选型与搭建指引（服务托管、数据库、存储、消息等）。 | [`SKILL.md`](./skills/finding-google-skills/SKILL.md) |
+| **G21** | `gerrit-code-review` | `google-official` | **Gerrit 代码评审**：通过 HTTPS REST API 读取与管理 Gerrit 变更、diff、行内评论、评审人、标签投票与 cherry-pick。 | [`SKILL.md`](./skills/gerrit-code-review/SKILL.md) |
+| **G22** | `migrate-to-rust` | `google-official` | **代码库迁移至安全 Rust**：分析 C++ / Fortran / Java / Python / C / Shell 遗留代码库并规划迁移到 100% Safe Rust 架构。 | [`SKILL.md`](./skills/migrate-to-rust/SKILL.md) |
+| **G23** | `retrieving-developer-knowledge` | `google-official` | **Google 开发者文档检索**：检索并综合 Google Cloud、Gemini、Android、Chrome、Flutter、Go、Firebase 官方开发者文档。 | [`SKILL.md`](./skills/retrieving-developer-knowledge/SKILL.md) |
+| **G24** | `dpop-adoption` | `google-official` | **OAuth DPoP 发送方约束**：实现与调试 OAuth 2.0 DPoP（RFC 9449）刷新令牌发送方约束，覆盖 WebCrypto / Node.js / 浏览器。 | [`SKILL.md`](./skills/dpop-adoption/SKILL.md) |
+| **G25** | `sign-in-with-google-web` | `google-official` | **Sign in with Google 网页接入**：在 Web 架构中接入 Google Identity Services，实现登录按钮、One Tap 与 FedCM。 | [`SKILL.md`](./skills/sign-in-with-google-web/SKILL.md) |
+| **G26** | `litert-google-tensor` | `google-official` | **LiteRT 模型编译至 Google Tensor**：在 Linux x86_64 或 Colab 上把 .tflite 模型提前编译到 Google Tensor G5/G6 TPU 并用 benchmark_model 评测。 | [`SKILL.md`](./skills/litert-google-tensor/SKILL.md) |
+| **G27** | `gemini-api-cli` | `google-official` | **Gemini API 命令行**：在 shell 中调用 gemini-api：图像 / 语音 / 音乐 / 视频生成、文件与 YouTube 分析、转写、Deep Research 与沙箱代理。 | [`SKILL.md`](./skills/gemini-api-cli/SKILL.md) |
+| **G28** | `gemini-api-dev` | `google-official` | **Gemini API 开发**：调用 Gemini API 做文本生成、多轮对话、多模态理解、图像 / 视频生成、语音转写与合成、函数调用与结构化输出。 | [`SKILL.md`](./skills/gemini-api-dev/SKILL.md) |
+| **G29** | `gemini-live-api-dev` | `google-official` | **Gemini Live API 实时流开发**：构建基于 WebSocket 的实时双向音视频 / 文本流应用，覆盖 VAD、上下文更新与 Live 模型迁移。 | [`SKILL.md`](./skills/gemini-live-api-dev/SKILL.md) |
+| **G30** | `gemini-omni-flash-api` | `google-official` | **Gemini Omni Flash 视频生成**：用 google-genai SDK 调用 Gemini Omni 1.2 Flash 做文生视频、参考图 / 视频生成、首尾帧过渡与视频续写。 | [`SKILL.md`](./skills/gemini-omni-flash-api/SKILL.md) |
+| **G31** | `genie-4-live-world` | `google-official` | **Genie 4 实时交互世界**：通过 Live Interactions API（WebRTC / WebSocket）用 Genie 4 构建实时交互世界生成与模拟应用。 | [`SKILL.md`](./skills/genie-4-live-world/SKILL.md) |
 
 ---
 

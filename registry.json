@@ -717,6 +717,316 @@
         "antigravity",
         "codex"
       ]
+    },
+    {
+      "name": "data-manager-api-audience-ingestion",
+      "category": "seo-growth",
+      "title": "Data Manager API 受众成员管理",
+      "summary": "向 Google Data Manager API 添加、移除、清空受众成员（Customer Match、移动设备 ID 等），含客户端库调用示例。",
+      "path": "skills/data-manager-api-audience-ingestion/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "data-manager-api-event-ingestion",
+      "category": "seo-growth",
+      "title": "Data Manager API 事件与转化回传",
+      "summary": "通过 /v1/events:ingest 端点把离线转化与事件回传至 Google Ads / Analytics，含客户端库与鉴权示例。",
+      "path": "skills/data-manager-api-event-ingestion/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "data-manager-api-setup",
+      "category": "seo-growth",
+      "title": "Data Manager API 环境与鉴权配置",
+      "summary": "Data Manager API 客户端库安装、认证配置与本地开发环境初始化步骤。",
+      "path": "skills/data-manager-api-setup/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "data-manager-api-troubleshooting",
+      "category": "seo-growth",
+      "title": "Data Manager API 排错指南",
+      "summary": "诊断 IngestEvents / IngestAudienceMembers 等请求的报错、警告与数据缺失问题。",
+      "path": "skills/data-manager-api-troubleshooting/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-ads-api-account-diagnostics",
+      "category": "seo-growth",
+      "title": "Google Ads 账户诊断",
+      "summary": "诊断转化流失、线索量低、展示份额损失等账户问题，定位出价、预算与广告排名约束。",
+      "path": "skills/google-ads-api-account-diagnostics/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-ads-api-mcp-setup",
+      "category": "seo-growth",
+      "title": "Google Ads MCP Server 配置",
+      "summary": "安装并配置官方开源 Google Ads MCP Server（本地 stdio 或 Cloud Run HTTP），接入 AI 助手查询广告数据。",
+      "path": "skills/google-ads-api-mcp-setup/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-ads-api-quickstart",
+      "category": "seo-growth",
+      "title": "Google Ads API 快速上手",
+      "summary": "凭证配置、6 种客户端库 / REST 选择、环境配置与 retrieve campaigns 脚本，附常见报错排查。",
+      "path": "skills/google-ads-api-quickstart/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-mobile-ads-android-migrate-to-next-gen",
+      "category": "seo-growth",
+      "title": "GMA SDK 迁移至 Next-Gen",
+      "summary": "Android 应用从旧版 play-services-ads 迁移到 GMA Next-Gen SDK 的导入、类与方法映射表。",
+      "path": "skills/google-mobile-ads-android-migrate-to-next-gen/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-mobile-ads-banner",
+      "category": "seo-growth",
+      "title": "Google Mobile Ads 横幅广告",
+      "summary": "在 Android / iOS / Unity 应用中集成与配置 GMA 横幅广告。",
+      "path": "skills/google-mobile-ads-banner/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-mobile-ads-get-started",
+      "category": "seo-growth",
+      "title": "Google Mobile Ads SDK 入门",
+      "summary": "AdMob / Ad Manager 的 GMA SDK 安装、集成与初始化配置。",
+      "path": "skills/google-mobile-ads-get-started/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-mobile-ads-interstitial",
+      "category": "seo-growth",
+      "title": "Google Mobile Ads 插屏广告",
+      "summary": "在 Android / iOS / Unity 应用中实现与配置 GMA 插屏广告。",
+      "path": "skills/google-mobile-ads-interstitial/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-mobile-ads-rewarded",
+      "category": "seo-growth",
+      "title": "Google Mobile Ads 激励广告",
+      "summary": "在 Android / iOS / Unity 应用中实现与配置 GMA 激励广告。",
+      "path": "skills/google-mobile-ads-rewarded/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-mobile-ads-validate",
+      "category": "seo-growth",
+      "title": "GMA SDK 集成校验",
+      "summary": "对 iOS / Android / Unity 项目的 Google Mobile Ads SDK 集成做上线前审计与逐项校验。",
+      "path": "skills/google-mobile-ads-validate/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-publisher-tag-migrate-to-setconfig",
+      "category": "seo-growth",
+      "title": "GPT 迁移至 setConfig/getConfig",
+      "summary": "把已弃用的 Google Publisher Tag setter/getter 迁移为 setConfig() 与 getConfig()。",
+      "path": "skills/google-publisher-tag-migrate-to-setconfig/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "ima-dai-sdk",
+      "category": "seo-growth",
+      "title": "IMA 动态广告插入 SDK",
+      "summary": "在网站、应用与电视应用中集成 Google IMA 动态广告插入（DAI）SDK。",
+      "path": "skills/ima-dai-sdk/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "ima-sdk-client-side",
+      "category": "seo-growth",
+      "title": "IMA 客户端广告插入",
+      "summary": "基于 VAST / VMAP 在网站、应用与电视端实现 IMA 客户端视频广告插入。",
+      "path": "skills/ima-sdk-client-side/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "ios-app-growth-developer",
+      "category": "seo-growth",
+      "title": "iOS 应用增长开发",
+      "summary": "iOS Universal Links、自定义 URL Scheme 深度链接与 Firebase Analytics (GA4F) 转化追踪。",
+      "path": "skills/ios-app-growth-developer/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-analytics-admin-api-basics",
+      "category": "seo-growth",
+      "title": "Google Analytics Admin API 基础",
+      "summary": "通过 Admin API 管理 GA 账户与媒体资源、数据流、自定义维度、转化事件与数据保留设置。",
+      "path": "skills/google-analytics-admin-api-basics/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "google-analytics-data-api-basics",
+      "category": "seo-growth",
+      "title": "Google Analytics Data API 报表",
+      "summary": "启用 Analytics Data API 并按维度 / 指标生成自定义报表，校验指标兼容性与 API 状态。",
+      "path": "skills/google-analytics-data-api-basics/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "finding-google-skills",
+      "category": "engineering",
+      "title": "Google 技能目录导航",
+      "summary": "按需从 Google 官方技能目录加载技术选型与搭建指引（服务托管、数据库、存储、消息等）。",
+      "path": "skills/finding-google-skills/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "gerrit-code-review",
+      "category": "engineering",
+      "title": "Gerrit 代码评审",
+      "summary": "通过 HTTPS REST API 读取与管理 Gerrit 变更、diff、行内评论、评审人、标签投票与 cherry-pick。",
+      "path": "skills/gerrit-code-review/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "migrate-to-rust",
+      "category": "engineering",
+      "title": "代码库迁移至安全 Rust",
+      "summary": "分析 C++ / Fortran / Java / Python / C / Shell 遗留代码库并规划迁移到 100% Safe Rust 架构。",
+      "path": "skills/migrate-to-rust/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "retrieving-developer-knowledge",
+      "category": "engineering",
+      "title": "Google 开发者文档检索",
+      "summary": "检索并综合 Google Cloud、Gemini、Android、Chrome、Flutter、Go、Firebase 官方开发者文档。",
+      "path": "skills/retrieving-developer-knowledge/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "dpop-adoption",
+      "category": "engineering",
+      "title": "OAuth DPoP 发送方约束",
+      "summary": "实现与调试 OAuth 2.0 DPoP（RFC 9449）刷新令牌发送方约束，覆盖 WebCrypto / Node.js / 浏览器。",
+      "path": "skills/dpop-adoption/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "sign-in-with-google-web",
+      "category": "engineering",
+      "title": "Sign in with Google 网页接入",
+      "summary": "在 Web 架构中接入 Google Identity Services，实现登录按钮、One Tap 与 FedCM。",
+      "path": "skills/sign-in-with-google-web/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "litert-google-tensor",
+      "category": "engineering",
+      "title": "LiteRT 模型编译至 Google Tensor",
+      "summary": "在 Linux x86_64 或 Colab 上把 .tflite 模型提前编译到 Google Tensor G5/G6 TPU 并用 benchmark_model 评测。",
+      "path": "skills/litert-google-tensor/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "gemini-api-cli",
+      "category": "engineering",
+      "title": "Gemini API 命令行",
+      "summary": "在 shell 中调用 gemini-api：图像 / 语音 / 音乐 / 视频生成、文件与 YouTube 分析、转写、Deep Research 与沙箱代理。",
+      "path": "skills/gemini-api-cli/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "gemini-api-dev",
+      "category": "engineering",
+      "title": "Gemini API 开发",
+      "summary": "调用 Gemini API 做文本生成、多轮对话、多模态理解、图像 / 视频生成、语音转写与合成、函数调用与结构化输出。",
+      "path": "skills/gemini-api-dev/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "gemini-live-api-dev",
+      "category": "engineering",
+      "title": "Gemini Live API 实时流开发",
+      "summary": "构建基于 WebSocket 的实时双向音视频 / 文本流应用，覆盖 VAD、上下文更新与 Live 模型迁移。",
+      "path": "skills/gemini-live-api-dev/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "gemini-omni-flash-api",
+      "category": "engineering",
+      "title": "Gemini Omni Flash 视频生成",
+      "summary": "用 google-genai SDK 调用 Gemini Omni 1.2 Flash 做文生视频、参考图 / 视频生成、首尾帧过渡与视频续写。",
+      "path": "skills/gemini-omni-flash-api/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
+    },
+    {
+      "name": "genie-4-live-world",
+      "category": "engineering",
+      "title": "Genie 4 实时交互世界",
+      "summary": "通过 Live Interactions API（WebRTC / WebSocket）用 Genie 4 构建实时交互世界生成与模拟应用。",
+      "path": "skills/genie-4-live-world/SKILL.md",
+      "sourcePlatforms": [
+        "google-official"
+      ]
     }
   ]
 }

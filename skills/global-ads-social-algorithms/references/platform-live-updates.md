@@ -49,14 +49,14 @@
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-12-16 | [Disrupting the Connectivity Behind Myanmar-Based Scam Centers](https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/) |
+| 2026-12-16 | [Muse is Now in India and Connects People with the Brands they Love and Use Daily](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/) |
+| 2026-12-16 | [Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/) |
 | 2026-12-15 | [Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy](https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/) |
 | 2026-12-10 | [Less busywork, more room to grow: Muse for Small Business launches in Australia](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/) |
 | 2026-12-10 | [Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration](https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/) |
 | 2026-12-09 | [Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms](https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/) |
 | 2026-12-09 | [Helping Older Adults Stay Safe From Scams](https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/) |
-| 2026-12-08 | [Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only](https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/) |
-| 2026-12-08 | [WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India](https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/) |
-| 2026-12-08 | [Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents](https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/) |
 
 ---
 
@@ -79,8 +79,8 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
+| 2026-12-15 | [TikTok adds AI-powered promotions agent](https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/) |
 | 2026-12-14 | [TikTok expands its partnership with Disney](https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/) |
-| 2026-12-14 | [TikTok releases 2027 trends forecast](https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/) |
 | 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
 ---
@@ -89,6 +89,7 @@
 
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
+| 2026-12-15 | [LinkedIn launches new Premium Company Page plans](https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979/) |
 | 2026-12-14 | [More users are posting personal updates on LinkedIn](https://www.socialmediatoday.com/news/more-users-are-posting-personal-updates-on-linkedin/877321/) |
 | 2026-12-14 | [LinkedIn shares insights into B2B content marketing](https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/) |
 | 2026-12-14 | [Best time to post on LinkedIn in 2027: 1M posts studied](https://blog.hootsuite.com/best-time-to-post-on-linkedin/) |

@@ -6,7 +6,7 @@
     "metaEng": 9,
     "instagramNews": 10,
     "tiktokTracked": 3,
-    "linkedinTracked": 3
+    "linkedinTracked": 4
   },
   "googleAdsProduct": [
     {
@@ -132,6 +132,21 @@
   ],
   "metaNews": [
     {
+      "date": "2026-12-16",
+      "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+      "link": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "link": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "link": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+    },
+    {
       "date": "2026-12-15",
       "title": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
       "link": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/"
@@ -155,21 +170,6 @@
       "date": "2026-12-09",
       "title": "Helping Older Adults Stay Safe From Scams",
       "link": "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
-      "link": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-      "link": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
-      "link": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/"
     }
   ],
   "instagramNews": [
@@ -216,14 +216,14 @@
   ],
   "tiktokTracked": [
     {
-      "date": "2026-12-14",
-      "title": "TikTok expands its partnership with Disney",
-      "link": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/"
+      "date": "2026-12-15",
+      "title": "TikTok adds AI-powered promotions agent",
+      "link": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/"
     },
     {
       "date": "2026-12-14",
-      "title": "TikTok releases 2027 trends forecast",
-      "link": "https://www.socialmediatoday.com/news/tiktok-releases-2027-trends-forecast/877176/"
+      "title": "TikTok expands its partnership with Disney",
+      "link": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/"
     },
     {
       "date": "2026-12-04",
@@ -232,6 +232,11 @@
     }
   ],
   "linkedinTracked": [
+    {
+      "date": "2026-12-15",
+      "title": "LinkedIn launches new Premium Company Page plans",
+      "link": "https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979/"
+    },
     {
       "date": "2026-12-14",
       "title": "More users are posting personal updates on LinkedIn",

@@ -1,14 +1,19 @@
 {
   "counts": {
     "googleAdsProduct": 12,
-    "googleAdsReleases": 6,
+    "googleAdsReleases": 8,
     "metaNews": 10,
     "metaEng": 9,
     "instagramNews": 10,
-    "tiktokTracked": 3,
-    "linkedinTracked": 4
+    "tiktokTracked": 2,
+    "linkedinTracked": 2
   },
   "googleAdsProduct": [
+    {
+      "date": "2026-12-16",
+      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/"
+    },
     {
       "date": "2026-12-10",
       "title": "UCP checkout expands across Google and more platforms",
@@ -43,11 +48,6 @@
       "date": "2026-11-19",
       "title": "Build strategic A/B tests to grow your ad performance.",
       "link": "https://blog.google/products/ads-commerce/ads-decoded-ab-testing/"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "Win the holiday shopping season with November’s Demand Gen Drop.",
-      "link": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/"
     }
   ],
   "googleAdsReleases": [
@@ -90,6 +90,11 @@
   ],
   "metaEng": [
     {
+      "date": "2026-12-17",
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+    },
+    {
       "date": "2026-12-14",
       "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
       "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
@@ -123,18 +128,23 @@
       "date": "2026-12-04",
       "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
       "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
-      "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/"
     }
   ],
   "metaNews": [
     {
       "date": "2026-12-16",
+      "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+      "link": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/"
+    },
+    {
+      "date": "2026-12-16",
       "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
       "link": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Tell Your Story With New Muse Image and Video Features",
+      "link": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
     },
     {
       "date": "2026-12-16",
@@ -160,19 +170,14 @@
       "date": "2026-12-10",
       "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
       "link": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
-      "link": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Helping Older Adults Stay Safe From Scams",
-      "link": "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/"
     }
   ],
   "instagramNews": [
+    {
+      "date": "2026-12-16",
+      "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+      "link": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/"
+    },
     {
       "date": "2026-12-08",
       "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
@@ -207,11 +212,6 @@
       "date": "2026-07-16",
       "title": "Alerting Parents if Teens Show Signs of Distress in Conversations With Meta AI",
       "link": "https://about.fb.com/news/2026/07/keeping-parents-informed-teens-distress-conversations-meta-ai/"
-    },
-    {
-      "date": "2026-06-22",
-      "title": "Instagram for TV Gets Bigger, With New Ways to Watch Together",
-      "link": "https://about.fb.com/news/2026/06/instagram-for-tv-gets-bigger-with-new-ways-to-watch-together/"
     }
   ],
   "tiktokTracked": [
@@ -219,11 +219,6 @@
       "date": "2026-12-15",
       "title": "TikTok adds AI-powered promotions agent",
       "link": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "TikTok expands its partnership with Disney",
-      "link": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/"
     },
     {
       "date": "2026-12-04",
@@ -236,16 +231,6 @@
       "date": "2026-12-15",
       "title": "LinkedIn launches new Premium Company Page plans",
       "link": "https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979/"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "More users are posting personal updates on LinkedIn",
-      "link": "https://www.socialmediatoday.com/news/more-users-are-posting-personal-updates-on-linkedin/877321/"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "LinkedIn shares insights into B2B content marketing",
-      "link": "https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/"
     },
     {
       "date": "2026-12-14",

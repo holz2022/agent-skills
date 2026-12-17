@@ -11,6 +11,7 @@
 ### 1. Google Ads & Commerce 官方产品博客
 | 发布日期 (UTC) | 官方标题与链接 |
 | :--- | :--- |
+| 2026-12-16 | [Balance lead volume and lead quality in your Google Ads campaigns.](https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/) |
 | 2026-12-10 | [UCP checkout expands across Google and more platforms](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/) |
 | 2026-12-10 | [Spark new demand in 2027 with December’s Demand Gen Drop.](https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/) |
 | 2026-12-08 | [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/) |
@@ -18,7 +19,6 @@
 | 2026-12-02 | [6 tips to stay safe online and spot modern advertising scams](https://blog.google/products/ads-commerce/how-to-spot-scam-ads/) |
 | 2026-11-30 | [What this year’s Black Friday trends say about how people shop](https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/) |
 | 2026-11-19 | [Build strategic A/B tests to grow your ad performance.](https://blog.google/products/ads-commerce/ads-decoded-ab-testing/) |
-| 2026-11-18 | [Win the holiday shopping season with November’s Demand Gen Drop.](https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/) |
 
 ### 2. Google Ads API 官方版本发布记录
 | 发布日期 | 版本与说明链接 |
@@ -37,6 +37,7 @@
 ### 1. Engineering at Meta（含广告检索与排序模型更新）
 | 发布日期 (UTC) | 官方工程文章标题与链接 |
 | :--- | :--- |
+| 2026-12-17 | [A Framework for Anonymizing Unstructured Data](https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/) |
 | 2026-12-14 | [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/) |
 | 2026-12-14 | [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/) |
 | 2026-12-10 | [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/) |
@@ -44,19 +45,18 @@
 | 2026-12-07 | [Meta Is Contributing Velox to the Linux Foundation](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/) |
 | 2026-12-07 | [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/) |
 | 2026-12-04 | [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/) |
-| 2026-12-02 | [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/) |
 
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-12-16 | [Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us](https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/) |
 | 2026-12-16 | [Disrupting the Connectivity Behind Myanmar-Based Scam Centers](https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/) |
+| 2026-12-16 | [Tell Your Story With New Muse Image and Video Features](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/) |
 | 2026-12-16 | [Muse is Now in India and Connects People with the Brands they Love and Use Daily](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/) |
 | 2026-12-16 | [Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/) |
 | 2026-12-15 | [Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy](https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/) |
 | 2026-12-10 | [Less busywork, more room to grow: Muse for Small Business launches in Australia](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/) |
 | 2026-12-10 | [Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration](https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/) |
-| 2026-12-09 | [Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms](https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/) |
-| 2026-12-09 | [Helping Older Adults Stay Safe From Scams](https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/) |
 
 ---
 
@@ -64,6 +64,7 @@
 
 | 发布日期 (UTC) | Instagram 官方公告与功能更新 |
 | :--- | :--- |
+| 2026-12-16 | [Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us](https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/) |
 | 2026-12-08 | [Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents](https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/) |
 | 2026-12-02 | [Build Your Facebook Dating Profile With Instagram](https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/) |
 | 2026-11-09 | [Expanding Teen Account Protections to Teens Around the World](https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world/) |
@@ -71,7 +72,6 @@
 | 2026-09-15 | [Introducing Meta One: A Subscription Service With More Features and AI to Create, Connect, and Stand Out](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/) |
 | 2026-07-17 | [The 2026 Summer of Football: A Record-Breaking Moment Across Meta](https://about.fb.com/news/2026/07/the-2026-summer-of-football-a-record-breaking-moment-across-meta/) |
 | 2026-07-16 | [Alerting Parents if Teens Show Signs of Distress in Conversations With Meta AI](https://about.fb.com/news/2026/07/keeping-parents-informed-teens-distress-conversations-meta-ai/) |
-| 2026-06-22 | [Instagram for TV Gets Bigger, With New Ways to Watch Together](https://about.fb.com/news/2026/06/instagram-for-tv-gets-bigger-with-new-ways-to-watch-together/) |
 
 ---
 
@@ -80,7 +80,6 @@
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
 | 2026-12-15 | [TikTok adds AI-powered promotions agent](https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/) |
-| 2026-12-14 | [TikTok expands its partnership with Disney](https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/) |
 | 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
 ---
@@ -90,6 +89,4 @@
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
 | 2026-12-15 | [LinkedIn launches new Premium Company Page plans](https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979/) |
-| 2026-12-14 | [More users are posting personal updates on LinkedIn](https://www.socialmediatoday.com/news/more-users-are-posting-personal-updates-on-linkedin/877321/) |
-| 2026-12-14 | [LinkedIn shares insights into B2B content marketing](https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/) |
 | 2026-12-14 | [Best time to post on LinkedIn in 2027: 1M posts studied](https://blog.hootsuite.com/best-time-to-post-on-linkedin/) |

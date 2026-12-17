@@ -1,10 +1,18 @@
 {
-  "latestOfficialIncidentDate": "2026-12-08",
+  "latestOfficialIncidentDate": "2026-12-16",
   "latestBlogDate": "2026-12-09",
-  "incidentCount": 12,
+  "incidentCount": 13,
   "activeSystemsCount": 17,
   "retiredSystemsCount": 5,
   "incidents": [
+    {
+      "id": "fU879N8NogSGvAqh2dqp",
+      "service": "Ranking",
+      "title": "January 2027 core update",
+      "begin": "2026-12-16T18:00:00+00:00",
+      "end": null,
+      "status": "已预告 / 即将发布"
+    },
     {
       "id": "heo3hA3QQ3rnMjqxFW5z",
       "service": "Ranking",
@@ -249,70 +257,70 @@
   "upstreamRepos": [
     {
       "repo": "obra/superpowers",
-      "stars": 338969,
-      "pushedAt": "2026-12-15",
+      "stars": 339365,
+      "pushedAt": "2026-12-16",
       "license": "MIT",
       "url": "https://github.com/obra/superpowers"
     },
     {
       "repo": "coreyhaines31/marketingskills",
-      "stars": 66666,
+      "stars": 66803,
       "pushedAt": "2026-12-16",
       "license": "MIT",
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
       "repo": "AgriciDaniel/claude-seo",
-      "stars": 36005,
+      "stars": 36079,
       "pushedAt": "2026-12-16",
       "license": "MIT",
       "url": "https://github.com/AgriciDaniel/claude-seo"
     },
     {
       "repo": "alirezarezvani/claude-skills",
-      "stars": 31340,
+      "stars": 31361,
       "pushedAt": "2026-12-05",
       "license": "MIT",
       "url": "https://github.com/alirezarezvani/claude-skills"
     },
     {
       "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "stars": 9532,
+      "stars": 9644,
       "pushedAt": "2026-12-03",
       "license": "N/A",
       "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills"
     },
     {
       "repo": "nexscope-ai/eCommerce-Skills",
-      "stars": 1714,
+      "stars": 1721,
       "pushedAt": "2026-12-04",
       "license": "MIT",
       "url": "https://github.com/nexscope-ai/eCommerce-Skills"
     },
     {
       "repo": "Jakeschincariol/instagram-agent-skill",
-      "stars": 13488,
+      "stars": 13552,
       "pushedAt": "2026-09-13",
       "license": "MIT",
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
     },
     {
       "repo": "Jakeschincariol/youtube-agent-skill",
-      "stars": 10277,
+      "stars": 10371,
       "pushedAt": "2026-09-16",
       "license": "MIT",
       "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
     },
     {
       "repo": "wondelai/skills",
-      "stars": 3506,
+      "stars": 3534,
       "pushedAt": "2026-11-30",
       "license": "MIT",
       "url": "https://github.com/wondelai/skills"
     },
     {
       "repo": "vercel-labs/agent-skills",
-      "stars": 35996,
+      "stars": 36020,
       "pushedAt": "2026-12-11",
       "license": "N/A",
       "url": "https://github.com/vercel-labs/agent-skills"

@@ -1,6 +1,6 @@
 # 个人 AI 智能体技能军火库 (`holz2022/agent-skills`)
 
-标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **99 项非设计业务与研发实用技能**（含 31 项 Google 官方技能）（15 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 52 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），；**所有网页设计、UI/UX 抛光、动效、图表与 PPT 等 30 项设计类 Skills 及素材已独立收敛至 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)**（避免双仓重复覆盖）。
+标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **100 项非设计业务与研发实用技能**（含 31 项 Google 官方技能）（15 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 52 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），；**所有网页设计、UI/UX 抛光、动效、图表与 PPT 等 30 项设计类 Skills 及素材已独立收敛至 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)**（避免双仓重复覆盖）。
 
 ---
 
@@ -8,13 +8,13 @@
 
 ### 1. 给网页版对话大模型直接读取（无需装工具）
 把单文件全能直读链接发给任意支持联网的聊天模型（Claude / ChatGPT / DeepSeek / Kimi / Gemini）：
-- **单链全能技能手册（含全部 99 项非设计实用技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
+- **单链全能技能手册（含全部 100 项非设计实用技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
 - **新电脑 / 新 AI 终端一键部署与验收教程**：[`BOOTSTRAP.md`](./BOOTSTRAP.md)（直链：`https://raw.githubusercontent.com/holz2022/agent-skills/main/BOOTSTRAP.md`）
 - **在线技能中心导航（支持分类筛选与搜索）**：`https://holz2022.github.io/agent-skills/`
 
 ### 2. 给任意终端智能体一键安装与拉新（Codex / Claude Code / Antigravity / Kimi / WorkBuddy / Hermes）
 ```bash
-# 1. 安装或覆盖更新全部 99 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
+# 1. 安装或覆盖更新全部 100 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
 npx --yes skills add holz2022/agent-skills -g -y
 
 # 2. 姐妹仓：安装全部 30 项设计类 Skills（与本仓零重叠）
@@ -36,7 +36,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 
 ### 3. 三层云端优先全自动追更闭环
 - **第 1 层 · 六大平台算法每日同步**：[`.github/workflows/sync-platform-algorithms.yml`](./.github/workflows/sync-platform-algorithms.yml) 每日 `02:17 UTC`（北京时间 10:17）自动直连 **Google Search 状态仪表盘与官方博客、Google Ads 产品博客与 API、Meta 工程博客与新闻室、Instagram 官方新闻**及合规行业监测流（TikTok / LinkedIn），仅在有真实变更时自动提交。
-- **第 2 层 · 29 项上游开源技能每日追更**：[`.github/workflows/sync-upstream-skills.yml`](./.github/workflows/sync-upstream-skills.yml) 读取 [`upstream-sources.json`](./upstream-sources.json) 每日检测 6 个官方/社区上游仓库（Anthropic / Vercel / MarketingSkills / Hermes 等）；22 项高信任官方/权威技能通过安全脱敏与断链校验后自动合入 `main`，7 项社区技能自动提 PR 供人工确认防投毒。
+- **第 2 层 · 30 项上游开源技能每日追更**：[`.github/workflows/sync-upstream-skills.yml`](./.github/workflows/sync-upstream-skills.yml) 读取 [`upstream-sources.json`](./upstream-sources.json) 每日检测 6 个官方/社区上游仓库（Anthropic / Vercel / MarketingSkills / Hermes 等）；22 项高信任官方/权威技能通过安全脱敏与断链校验后自动合入 `main`，8 项社区技能自动提 PR 供人工确认防投毒。
 - **第 3 层 · 本地五大终端云端优先同步**：Windows 运行 [`scripts/sync_from_cloud.ps1`](./scripts/sync_from_cloud.ps1)（支持 `-DryRun` 与 `-InstallDailyTask`），macOS/Linux 运行 [`scripts/sync_from_cloud.sh`](./scripts/sync_from_cloud.sh)（支持 `--dry-run` 与 `--install-cron`）；完整新机部署步骤见 [`BOOTSTRAP.md`](./BOOTSTRAP.md)。
 - **实时动态日志直读**：
   - 谷歌搜索官方更新日志：[`google-official-updates.md`](./skills/google-search-algorithm-guide/references/google-official-updates.md)
@@ -47,7 +47,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 
 ---
 
-## 二、全库 99 项实用技能目录（按业务领域分组）
+## 二、全库 100 项实用技能目录（按业务领域分组）
 
 ### SEO、GEO、竞品监控与广告投流（17 项）
 | 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
@@ -116,7 +116,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 > - 新电脑一键安装设计 Skills：`npx --yes skills add holz2022/web-design-sucaiku -g -y`
 > - 单链直读设计全量词典：`https://raw.githubusercontent.com/holz2022/web-design-sucaiku/main/llms-full.txt`
 
-### 深度研究、数据采集、文档处理与编程工程（19 项）
+### 深度研究、数据采集、文档处理与编程工程（20 项）
 | 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
 | :--- | :--- | :--- | :--- | :--- |
 | **60** | `hierarchical-kb-retriever` | `core` | **分层知识库渐进式检索**：依托 data_structure.md 分层导航及 PDF/Excel 结构化预处理，精准查证而不塞爆上下文。 | [`SKILL.md`](./skills/hierarchical-kb-retriever/SKILL.md) |
@@ -138,6 +138,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 | **76** | `prompt-engineering-expert` | `workbuddy` | **高级提示词工程与系统指令调优专家**：设计高稳定性 System Prompt、评估指标与迭代框架，显著降低模型输出返工率。 | [`SKILL.md`](./skills/prompt-engineering-expert/SKILL.md) |
 | **77** | `skill-vetter` | `antigravity, hermes, workbuddy` | **第三方 AI Skill 安装前安全红旗审查门禁**：安装社区技能前逐项排查越权权限、暗链外传、危险命令与注入风险，守住终端安全。 | [`SKILL.md`](./skills/skill-vetter/SKILL.md) |
 | **78** | `skill-creator` | `antigravity, hermes, kimi, workbuddy` | **高质量 AI Skill 编写、评测与迭代规范**：指导从零沉淀团队专属 SKILL.md、设计触发描述、跑基准评测与持续打磨性能。 | [`SKILL.md`](./skills/skill-creator/SKILL.md) |
+| **79** | `mechanical-drafting-gbt` | `codex, claude-code, antigravity` | **AutoCAD / GB/T 机械制图与 CAD DRC 工程门禁**：源自 `beiming183-cloud/AutoCAD-skills`，覆盖中国 GB/T 机械制图规范、AutoCAD/MCP、2D/3D 参数化与复杂装配体、产品安全门禁、GD&T/GPS 与严苛 DRC/DFM 发布校验。 | [`SKILL.md`](./skills/mechanical-drafting-gbt/SKILL.md) |
 
 ### Google 官方技能（31 项）&rarr; 源自 [`google/skills`](https://github.com/google/skills)（26 项）与 [`google-gemini/gemini-skills`](https://github.com/google-gemini/gemini-skills)（5 项）
 

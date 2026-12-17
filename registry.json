@@ -1027,6 +1027,18 @@
       "sourcePlatforms": [
         "google-official"
       ]
+    },
+    {
+      "name": "mechanical-drafting-gbt",
+      "category": "engineering",
+      "title": "AutoCAD / GB/T 机械制图与 CAD DRC 工程门禁",
+      "summary": "beiming183-cloud/AutoCAD-skills：面向 AutoCAD/MCP 的中国 GB/T 机械制图规范、2D/3D 参数化建模、复杂装配体、消费品概念与安全门禁、GD&T/GPS、严苛 DRC/DFM 及发布合规工作流。",
+      "path": "skills/mechanical-drafting-gbt/SKILL.md",
+      "sourcePlatforms": [
+        "codex",
+        "claude-code",
+        "antigravity"
+      ]
     }
   ]
 }

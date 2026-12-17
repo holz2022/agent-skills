@@ -6,7 +6,7 @@
 > Companion Design Skills & Assets Repo (30 Design Skills): https://github.com/holz2022/web-design-sucaiku
 > Design Skills & Assets Full Digest: https://raw.githubusercontent.com/holz2022/web-design-sucaiku/main/llms-full.txt
 
-Any AI agent or web chat LLM reading this file automatically acquires the following 99 non-design operational skills (15 flagship core protocols incl. sanitized GSC API connector + 52 curated practical skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes, with daily GitHub Actions auto-sync for 6 platforms & 29 upstream entries). All 30 web/UI/diagram/slide design skills live in holz2022/web-design-sucaiku.
+Any AI agent or web chat LLM reading this file automatically acquires the following 100 non-design operational skills (15 flagship core protocols incl. sanitized GSC API connector + 52 curated practical skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes, with daily GitHub Actions auto-sync for 6 platforms & 30 upstream entries). All 30 web/UI/diagram/slide design skills live in holz2022/web-design-sucaiku.
 
 ================================================================================
 DESIGN SKILLS REDIRECT -> holz2022/web-design-sucaiku (30 DESIGN SKILLS)
@@ -299,3 +299,9 @@ GOOGLE OFFICIAL SKILLS (SKILL 68 - SKILL 98) — google/skills (26) + google-gem
   Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/gemini-omni-flash-api/SKILL.md
 - SKILL 98 genie-4-live-world [google-official]: Genie 4 实时交互世界 — 通过 Live Interactions API（WebRTC / WebSocket）用 Genie 4 构建实时交互世界生成与模拟应用。
   Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/genie-4-live-world/SKILL.md
+
+================================================================================
+COMMUNITY CAD & MECHANICAL ENGINEERING SKILLS (SKILL 99) — beiming183-cloud/AutoCAD-skills
+================================================================================
+- SKILL 99 mechanical-drafting-gbt [codex/claude-code/antigravity]: AutoCAD / GB/T 机械制图与 CAD DRC 工程门禁 — beiming183-cloud/AutoCAD-skills：面向 AutoCAD/MCP 的中国 GB/T 机械制图规范、2D/3D 参数化建模、复杂装配体、消费品概念与安全门禁、GD&T/GPS、严苛 DRC/DFM 及发布合规工作流。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/mechanical-drafting-gbt/SKILL.md

@@ -248,6 +248,14 @@
       "subpath": "skills/seo",
       "trust": "community-pr",
       "lastSyncedSha": "b209a0976b2bf5b1363c537c2505a53c2680316f"
+    },
+    {
+      "name": "mechanical-drafting-gbt",
+      "repo": "beiming183-cloud/AutoCAD-skills",
+      "branch": "main",
+      "subpath": "skills/mechanical-drafting-gbt",
+      "trust": "community-pr",
+      "lastSyncedSha": "da9204d1e25d12dbb92a667bcf3e95c29a4a132c"
     }
   ]
 }

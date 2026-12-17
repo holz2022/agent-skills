@@ -5,7 +5,7 @@
     "url": "https://github.com/holz2022/agent-skills"
   },
   "metadata": {
-    "description": "Curated personal AI agent skills hub (99 non-design practical skills (incl. 31 Google official skills from google/skills & google-gemini/gemini-skills) synced across Codex, Google Antigravity, Kimi, WorkBuddy & Hermes): multi-platform daily real-time algorithms, sanitized GSC API connector, SEO/GEO, paid ads, CRO, overseas social, B2B sales, office automation & engineering workflows. All 30 design skills live in holz2022/web-design-sucaiku.",
+    "description": "Curated personal AI agent skills hub (100 non-design practical skills (incl. 31 Google official skills from google/skills & google-gemini/gemini-skills) synced across Codex, Google Antigravity, Kimi, WorkBuddy & Hermes): multi-platform daily real-time algorithms, sanitized GSC API connector, SEO/GEO, paid ads, CRO, overseas social, B2B sales, office automation & engineering workflows. All 30 design skills live in holz2022/web-design-sucaiku.",
     "version": "2.1.0"
   },
   "plugins": [
@@ -113,7 +113,8 @@
         "./skills/gemini-api-dev",
         "./skills/gemini-live-api-dev",
         "./skills/gemini-omni-flash-api",
-        "./skills/genie-4-live-world"
+        "./skills/genie-4-live-world",
+        "./skills/mechanical-drafting-gbt"
       ]
     }
   ]

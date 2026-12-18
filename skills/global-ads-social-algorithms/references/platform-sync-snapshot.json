@@ -5,7 +5,7 @@
     "metaNews": 10,
     "metaEng": 9,
     "instagramNews": 10,
-    "tiktokTracked": 2,
+    "tiktokTracked": 3,
     "linkedinTracked": 2
   },
   "googleAdsProduct": [
@@ -216,9 +216,14 @@
   ],
   "tiktokTracked": [
     {
-      "date": "2026-12-15",
-      "title": "TikTok adds AI-powered promotions agent",
-      "link": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/"
+      "date": "2026-12-17",
+      "title": "EU Commission levies $2B fine against TikTok",
+      "link": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "TikTok adds holiday personalization features",
+      "link": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/"
     },
     {
       "date": "2026-12-04",
@@ -228,9 +233,9 @@
   ],
   "linkedinTracked": [
     {
-      "date": "2026-12-15",
-      "title": "LinkedIn launches new Premium Company Page plans",
-      "link": "https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979/"
+      "date": "2026-12-17",
+      "title": "LinkedIn is letting members list their influences",
+      "link": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/"
     },
     {
       "date": "2026-12-14",

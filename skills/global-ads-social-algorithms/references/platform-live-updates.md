@@ -79,7 +79,8 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-12-15 | [TikTok adds AI-powered promotions agent](https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/) |
+| 2026-12-17 | [EU Commission levies $2B fine against TikTok](https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/) |
+| 2026-12-17 | [TikTok adds holiday personalization features](https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/) |
 | 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
 ---
@@ -88,5 +89,5 @@
 
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-12-15 | [LinkedIn launches new Premium Company Page plans](https://www.socialmediatoday.com/news/linkedin-launches-new-premium-company-page-plans/885979/) |
+| 2026-12-17 | [LinkedIn is letting members list their influences](https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/) |
 | 2026-12-14 | [Best time to post on LinkedIn in 2027: 1M posts studied](https://blog.hootsuite.com/best-time-to-post-on-linkedin/) |

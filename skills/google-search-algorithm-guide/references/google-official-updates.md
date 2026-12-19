@@ -12,7 +12,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **January 2027 core update** | Ranking | 2026-12-16 → 进行中 / 待结束 | 已预告 / 即将发布 | [Preannounced the January 2027 core update, which focuses on improving how our systems evaluate content, includ...](https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp) |
 | **December 2026 spam update** | Ranking | 2026-12-08 → 2026-12-09 | 已完成发布 | [The rollout was complete as of December 9, 2026....](https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z) |
-| **December 2026 core update** | Ranking | 2026-11-24 → 进行中 / 待结束 | 已预告 / 即将发布 | [Released the December 2026 core update on December 2, 2026. This core update applies to all locations and lang...](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X) |
+| **December 2026 core update** | Ranking | 2026-11-24 → 2026-12-18 | 已完成发布 | [The rollout was complete as of December 18, 2026. If you'd like to submit feedback on this update <https://dev...](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X) |
 | **November 2026 core update** | Ranking | 2026-11-10 → 2026-11-24 | 已完成发布 | [The rollout was complete as of November 24, 2026....](https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc) |
 | **September 2026 spam update** | Ranking | 2026-09-24 → 2026-10-08 | 已完成发布 | [The rollout was complete as of October 8, 2026....](https://status.search.google.com/incidents/XhUDXP7A67iHCD2kmbVu) |
 | **August 2026 spam update** | Ranking | 2026-08-18 → 2026-08-21 | 已完成发布 | [The rollout was complete as of August 21, 2026....](https://status.search.google.com/incidents/LEubPCm2octf2uMqCFKE) |
@@ -54,13 +54,13 @@
 
 | 开源仓库 | 实时星标 | 最近提交日期 | 开源协议 |
 | :--- | :--- | :--- | :--- |
-| [`obra/superpowers`](https://github.com/obra/superpowers) | 340011 | 2026-12-18 | MIT |
-| [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 66962 | 2026-12-17 | MIT |
-| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 36168 | 2026-12-16 | MIT |
-| [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | 31394 | 2026-12-05 | MIT |
-| [`Ryze-AI-Adgent/marketing-engineering-skills`](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 9741 | 2026-12-03 | N/A |
-| [`nexscope-ai/eCommerce-Skills`](https://github.com/nexscope-ai/eCommerce-Skills) | 1730 | 2026-12-04 | MIT |
-| [`Jakeschincariol/instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) | 13664 | 2026-09-13 | MIT |
-| [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) | 10469 | 2026-09-16 | MIT |
-| [`wondelai/skills`](https://github.com/wondelai/skills) | 3571 | 2026-11-30 | MIT |
-| [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 36066 | 2026-12-11 | N/A |
+| [`obra/superpowers`](https://github.com/obra/superpowers) | 340574 | 2026-12-18 | MIT |
+| [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 67128 | 2026-12-17 | MIT |
+| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 36246 | 2026-12-16 | MIT |
+| [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | 31424 | 2026-12-05 | MIT |
+| [`Ryze-AI-Adgent/marketing-engineering-skills`](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 9872 | 2026-12-03 | N/A |
+| [`nexscope-ai/eCommerce-Skills`](https://github.com/nexscope-ai/eCommerce-Skills) | 1736 | 2026-12-04 | MIT |
+| [`Jakeschincariol/instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) | 13758 | 2026-09-13 | MIT |
+| [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) | 10603 | 2026-09-16 | MIT |
+| [`wondelai/skills`](https://github.com/wondelai/skills) | 3591 | 2026-11-30 | MIT |
+| [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 36104 | 2026-12-11 | N/A |

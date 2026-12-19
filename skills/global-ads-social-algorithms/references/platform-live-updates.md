@@ -49,6 +49,7 @@
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-12-18 | [Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/) |
 | 2026-12-16 | [Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us](https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/) |
 | 2026-12-16 | [Disrupting the Connectivity Behind Myanmar-Based Scam Centers](https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/) |
 | 2026-12-16 | [Tell Your Story With New Muse Image and Video Features](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/) |
@@ -56,7 +57,6 @@
 | 2026-12-16 | [Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/) |
 | 2026-12-15 | [Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy](https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/) |
 | 2026-12-10 | [Less busywork, more room to grow: Muse for Small Business launches in Australia](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/) |
-| 2026-12-10 | [Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration](https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/) |
 
 ---
 
@@ -64,6 +64,7 @@
 
 | 发布日期 (UTC) | Instagram 官方公告与功能更新 |
 | :--- | :--- |
+| 2026-12-18 | [Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/) |
 | 2026-12-16 | [Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us](https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/) |
 | 2026-12-08 | [Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents](https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/) |
 | 2026-12-02 | [Build Your Facebook Dating Profile With Instagram](https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/) |
@@ -71,7 +72,6 @@
 | 2026-09-29 | [Expanding Instagram’s School Partnership Program to Help Teens Stay Informed](https://about.fb.com/news/2026/09/expanding-instagram-school-partnership-program-help-teens-stay-informed/) |
 | 2026-09-15 | [Introducing Meta One: A Subscription Service With More Features and AI to Create, Connect, and Stand Out](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/) |
 | 2026-07-17 | [The 2026 Summer of Football: A Record-Breaking Moment Across Meta](https://about.fb.com/news/2026/07/the-2026-summer-of-football-a-record-breaking-moment-across-meta/) |
-| 2026-07-16 | [Alerting Parents if Teens Show Signs of Distress in Conversations With Meta AI](https://about.fb.com/news/2026/07/keeping-parents-informed-teens-distress-conversations-meta-ai/) |
 
 ---
 

@@ -257,70 +257,70 @@
   "upstreamRepos": [
     {
       "repo": "obra/superpowers",
-      "stars": 340574,
+      "stars": 341017,
       "pushedAt": "2026-12-18",
       "license": "MIT",
       "url": "https://github.com/obra/superpowers"
     },
     {
       "repo": "coreyhaines31/marketingskills",
-      "stars": 67128,
+      "stars": 67314,
       "pushedAt": "2026-12-17",
       "license": "MIT",
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
       "repo": "AgriciDaniel/claude-seo",
-      "stars": 36246,
+      "stars": 36346,
       "pushedAt": "2026-12-16",
       "license": "MIT",
       "url": "https://github.com/AgriciDaniel/claude-seo"
     },
     {
       "repo": "alirezarezvani/claude-skills",
-      "stars": 31424,
+      "stars": 31449,
       "pushedAt": "2026-12-05",
       "license": "MIT",
       "url": "https://github.com/alirezarezvani/claude-skills"
     },
     {
       "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "stars": 9872,
+      "stars": 10029,
       "pushedAt": "2026-12-03",
       "license": "N/A",
       "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills"
     },
     {
       "repo": "nexscope-ai/eCommerce-Skills",
-      "stars": 1736,
+      "stars": 1740,
       "pushedAt": "2026-12-04",
       "license": "MIT",
       "url": "https://github.com/nexscope-ai/eCommerce-Skills"
     },
     {
       "repo": "Jakeschincariol/instagram-agent-skill",
-      "stars": 13758,
+      "stars": 13859,
       "pushedAt": "2026-09-13",
       "license": "MIT",
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
     },
     {
       "repo": "Jakeschincariol/youtube-agent-skill",
-      "stars": 10603,
+      "stars": 10709,
       "pushedAt": "2026-09-16",
       "license": "MIT",
       "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
     },
     {
       "repo": "wondelai/skills",
-      "stars": 3591,
-      "pushedAt": "2026-11-30",
+      "stars": 3618,
+      "pushedAt": "2026-12-19",
       "license": "MIT",
       "url": "https://github.com/wondelai/skills"
     },
     {
       "repo": "vercel-labs/agent-skills",
-      "stars": 36104,
+      "stars": 36137,
       "pushedAt": "2026-12-11",
       "license": "N/A",
       "url": "https://github.com/vercel-labs/agent-skills"

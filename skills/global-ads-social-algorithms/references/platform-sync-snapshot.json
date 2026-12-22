@@ -1,11 +1,11 @@
 {
   "counts": {
     "googleAdsProduct": 12,
-    "googleAdsReleases": 8,
+    "googleAdsReleases": 6,
     "metaNews": 10,
     "metaEng": 9,
     "instagramNews": 10,
-    "tiktokTracked": 5,
+    "tiktokTracked": 3,
     "linkedinTracked": 3
   },
   "googleAdsProduct": [
@@ -90,6 +90,11 @@
   ],
   "metaEng": [
     {
+      "date": "2026-12-21",
+      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "link": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+    },
+    {
       "date": "2026-12-17",
       "title": "A Framework for Anonymizing Unstructured Data",
       "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
@@ -123,14 +128,14 @@
       "date": "2026-12-07",
       "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
       "link": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
     }
   ],
   "metaNews": [
+    {
+      "date": "2026-12-21",
+      "title": "Muse Network: Connect Your Muses and Get More Done Together",
+      "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    },
     {
       "date": "2026-12-18",
       "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
@@ -165,11 +170,6 @@
       "date": "2026-12-15",
       "title": "Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy",
       "link": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
-      "link": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
     }
   ],
   "instagramNews": [
@@ -217,18 +217,8 @@
   "tiktokTracked": [
     {
       "date": "2026-12-20",
-      "title": "TikTok launches third season of In the Mix",
+      "title": "TikTok launches third season of ‘In the Mix’",
       "link": "https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391/"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "EU Commission levies $2B fine against TikTok",
-      "link": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "TikTok adds holiday personalization features",
-      "link": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/"
     },
     {
       "date": "2026-12-20",
@@ -243,14 +233,14 @@
   ],
   "linkedinTracked": [
     {
+      "date": "2026-12-22",
+      "title": "Including links in LinkedIn posts limits reach",
+      "link": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/"
+    },
+    {
       "date": "2026-12-20",
       "title": "LinkedIn shares new CTV ad stats",
       "link": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "LinkedIn lets users list their influences",
-      "link": "https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/"
     },
     {
       "date": "2026-12-14",

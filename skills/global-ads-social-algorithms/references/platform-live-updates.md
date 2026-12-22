@@ -37,6 +37,7 @@
 ### 1. Engineering at Meta（含广告检索与排序模型更新）
 | 发布日期 (UTC) | 官方工程文章标题与链接 |
 | :--- | :--- |
+| 2026-12-21 | [Accelerating Meta’s Migration to Post-Quantum Cryptography](https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/) |
 | 2026-12-17 | [A Framework for Anonymizing Unstructured Data](https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/) |
 | 2026-12-14 | [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/) |
 | 2026-12-14 | [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/) |
@@ -44,11 +45,11 @@
 | 2026-12-09 | [Battery Life Engineering for AI Glasses](https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/) |
 | 2026-12-07 | [Meta Is Contributing Velox to the Linux Foundation](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/) |
 | 2026-12-07 | [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/) |
-| 2026-12-04 | [Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/) |
 
 ### 2. Meta 官方新闻室全平台公告
 | 发布日期 (UTC) | 官方公告标题与链接 |
 | :--- | :--- |
+| 2026-12-21 | [Muse Network: Connect Your Muses and Get More Done Together](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/) |
 | 2026-12-18 | [Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/) |
 | 2026-12-16 | [Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us](https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/) |
 | 2026-12-16 | [Disrupting the Connectivity Behind Myanmar-Based Scam Centers](https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/) |
@@ -56,7 +57,6 @@
 | 2026-12-16 | [Muse is Now in India and Connects People with the Brands they Love and Use Daily](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/) |
 | 2026-12-16 | [Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/) |
 | 2026-12-15 | [Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy](https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/) |
-| 2026-12-10 | [Less busywork, more room to grow: Muse for Small Business launches in Australia](https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/) |
 
 ---
 
@@ -79,9 +79,7 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-12-20 | [TikTok launches third season of In the Mix](https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391/) |
-| 2026-12-17 | [EU Commission levies $2B fine against TikTok](https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/) |
-| 2026-12-17 | [TikTok adds holiday personalization features](https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/) |
+| 2026-12-20 | [TikTok launches third season of ‘In the Mix’](https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391/) |
 | 2026-12-20 | [The best time to post on TikTok [2027 data]](https://blog.hootsuite.com/best-time-to-post-on-tiktok/) |
 | 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
@@ -91,6 +89,6 @@
 
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
+| 2026-12-22 | [Including links in LinkedIn posts limits reach](https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/) |
 | 2026-12-20 | [LinkedIn shares new CTV ad stats](https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/) |
-| 2026-12-17 | [LinkedIn lets users list their influences](https://www.socialmediatoday.com/news/linkedin-is-letting-members-list-their-influences/886270/) |
 | 2026-12-14 | [Best time to post on LinkedIn in 2027: 1M posts studied](https://blog.hootsuite.com/best-time-to-post-on-linkedin/) |

@@ -79,7 +79,7 @@
 
 | 发布日期 (UTC) | 行业资讯与平台机制变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-12-20 | [TikTok launches third season of ‘In the Mix’](https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391/) |
+| 2026-12-22 | [How to schedule TikTok posts: Desktop, mobile, tools](https://blog.hootsuite.com/schedule-posts-for-tiktok/) |
 | 2026-12-20 | [The best time to post on TikTok [2027 data]](https://blog.hootsuite.com/best-time-to-post-on-tiktok/) |
 | 2026-12-04 | [The best brands on TikTok in 2026 so far](https://sproutsocial.com/insights/brands-on-tiktok/) |
 
@@ -89,6 +89,5 @@
 
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
-| 2026-12-22 | [Including links in LinkedIn posts limits reach](https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/) |
-| 2026-12-20 | [LinkedIn shares new CTV ad stats](https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/) |
+| 2026-12-22 | [Adding links to LinkedIn posts limits reach: report](https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/) |
 | 2026-12-14 | [Best time to post on LinkedIn in 2027: 1M posts studied](https://blog.hootsuite.com/best-time-to-post-on-linkedin/) |

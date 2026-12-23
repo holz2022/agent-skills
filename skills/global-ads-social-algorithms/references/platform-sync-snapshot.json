@@ -1,12 +1,12 @@
 {
   "counts": {
     "googleAdsProduct": 12,
-    "googleAdsReleases": 6,
+    "googleAdsReleases": 8,
     "metaNews": 10,
     "metaEng": 9,
     "instagramNews": 10,
     "tiktokTracked": 3,
-    "linkedinTracked": 3
+    "linkedinTracked": 2
   },
   "googleAdsProduct": [
     {
@@ -216,9 +216,9 @@
   ],
   "tiktokTracked": [
     {
-      "date": "2026-12-20",
-      "title": "TikTok launches third season of ‘In the Mix’",
-      "link": "https://www.socialmediatoday.com/news/tiktok-launches-third-season-of-in-the-mix/886391/"
+      "date": "2026-12-22",
+      "title": "How to schedule TikTok posts: Desktop, mobile, tools",
+      "link": "https://blog.hootsuite.com/schedule-posts-for-tiktok/"
     },
     {
       "date": "2026-12-20",
@@ -234,13 +234,8 @@
   "linkedinTracked": [
     {
       "date": "2026-12-22",
-      "title": "Including links in LinkedIn posts limits reach",
+      "title": "Adding links to LinkedIn posts limits reach: report",
       "link": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "LinkedIn shares new CTV ad stats",
-      "link": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/"
     },
     {
       "date": "2026-12-14",

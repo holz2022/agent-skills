@@ -6,7 +6,7 @@
     "metaEng": 9,
     "instagramNews": 10,
     "tiktokTracked": 3,
-    "linkedinTracked": 2
+    "linkedinTracked": 1
   },
   "googleAdsProduct": [
     {
@@ -236,11 +236,6 @@
       "date": "2026-12-22",
       "title": "Adding links to LinkedIn posts limits reach: report",
       "link": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Best time to post on LinkedIn in 2027: 1M posts studied",
-      "link": "https://blog.hootsuite.com/best-time-to-post-on-linkedin/"
     }
   ]
 }

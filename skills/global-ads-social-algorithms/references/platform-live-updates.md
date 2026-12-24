@@ -90,4 +90,3 @@
 | 发布日期 (UTC) | 行业资讯与平台数据变动（来源：Social Media Today / Hootsuite / Sprout Social） |
 | :--- | :--- |
 | 2026-12-22 | [Adding links to LinkedIn posts limits reach: report](https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/) |
-| 2026-12-14 | [Best time to post on LinkedIn in 2027: 1M posts studied](https://blog.hootsuite.com/best-time-to-post-on-linkedin/) |

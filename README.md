@@ -1,6 +1,6 @@
 # 个人 AI 智能体技能军火库 (`holz2022/agent-skills`)
 
-标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **100 项非设计业务与研发实用技能**（含 31 项 Google 官方技能）（15 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 52 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），；**所有网页设计、UI/UX 抛光、动效、图表与 PPT 等 30 项设计类 Skills 及素材已独立收敛至 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)**（避免双仓重复覆盖）。
+标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **105 项非设计业务与研发实用技能**（含 36 项 Google 官方技能）（15 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 52 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），；**所有网页设计、UI/UX 抛光、动效、图表与 PPT 等 30 项设计类 Skills 及素材已独立收敛至 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)**（避免双仓重复覆盖）。
 
 ---
 
@@ -8,13 +8,13 @@
 
 ### 1. 给网页版对话大模型直接读取（无需装工具）
 把单文件全能直读链接发给任意支持联网的聊天模型（Claude / ChatGPT / DeepSeek / Kimi / Gemini）：
-- **单链全能技能手册（含全部 100 项非设计实用技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
+- **单链全能技能手册（含全部 105 项非设计实用技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
 - **新电脑 / 新 AI 终端一键部署与验收教程**：[`BOOTSTRAP.md`](./BOOTSTRAP.md)（直链：`https://raw.githubusercontent.com/holz2022/agent-skills/main/BOOTSTRAP.md`）
 - **在线技能中心导航（支持分类筛选与搜索）**：`https://holz2022.github.io/agent-skills/`
 
 ### 2. 给任意终端智能体一键安装与拉新（Codex / Claude Code / Antigravity / Kimi / WorkBuddy / Hermes）
 ```bash
-# 1. 安装或覆盖更新全部 100 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
+# 1. 安装或覆盖更新全部 105 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
 npx --yes skills add holz2022/agent-skills -g -y
 
 # 2. 姐妹仓：安装全部 30 项设计类 Skills（与本仓零重叠）
@@ -47,7 +47,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 
 ---
 
-## 二、全库 100 项实用技能目录（按业务领域分组）
+## 二、全库 105 项实用技能目录（按业务领域分组）
 
 ### SEO、GEO、竞品监控与广告投流（17 项）
 | 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
@@ -140,7 +140,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 | **78** | `skill-creator` | `antigravity, hermes, kimi, workbuddy` | **高质量 AI Skill 编写、评测与迭代规范**：指导从零沉淀团队专属 SKILL.md、设计触发描述、跑基准评测与持续打磨性能。 | [`SKILL.md`](./skills/skill-creator/SKILL.md) |
 | **79** | `mechanical-drafting-gbt` | `codex, claude-code, antigravity` | **AutoCAD / GB/T 机械制图与 CAD DRC 工程门禁**：源自 `beiming183-cloud/AutoCAD-skills`，覆盖中国 GB/T 机械制图规范、AutoCAD/MCP、2D/3D 参数化与复杂装配体、产品安全门禁、GD&T/GPS 与严苛 DRC/DFM 发布校验。 | [`SKILL.md`](./skills/mechanical-drafting-gbt/SKILL.md) |
 
-### Google 官方技能（31 项）&rarr; 源自 [`google/skills`](https://github.com/google/skills)（26 项）与 [`google-gemini/gemini-skills`](https://github.com/google-gemini/gemini-skills)（5 项）
+### Google 官方技能（36 项）&rarr; 源自 [`google/skills`](https://github.com/google/skills)（26 项）、[`google-gemini/gemini-skills`](https://github.com/google-gemini/gemini-skills)（5 项）与 [`google/meridian`](https://github.com/google/meridian)（5 项）
 
 > 全部为 Google 官方仓库原样收录（Apache-2.0 / MIT），覆盖 Google Ads API 与移动广告、Analytics Admin/Data API、Data Manager API、Google Identity（DPoP / Sign in with Google）、Gemini API / Live API / Omni Flash / Genie 4 等。
 
@@ -177,6 +177,11 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 | **G29** | `gemini-live-api-dev` | `google-official` | **Gemini Live API 实时流开发**：构建基于 WebSocket 的实时双向音视频 / 文本流应用，覆盖 VAD、上下文更新与 Live 模型迁移。 | [`SKILL.md`](./skills/gemini-live-api-dev/SKILL.md) |
 | **G30** | `gemini-omni-flash-api` | `google-official` | **Gemini Omni Flash 视频生成**：用 google-genai SDK 调用 Gemini Omni 1.2 Flash 做文生视频、参考图 / 视频生成、首尾帧过渡与视频续写。 | [`SKILL.md`](./skills/gemini-omni-flash-api/SKILL.md) |
 | **G31** | `genie-4-live-world` | `google-official` | **Genie 4 实时交互世界**：通过 Live Interactions API（WebRTC / WebSocket）用 Genie 4 构建实时交互世界生成与模拟应用。 | [`SKILL.md`](./skills/genie-4-live-world/SKILL.md) |
+| **G32** | `meridian-doc-consultant` | `google-official` | **Google Meridian 官方文档顾问**：基于官方 Documentation Map 检索并解答 Meridian MMM 与 GeoX 地理实验的概念、参数、先验与最佳实践（直读 developers.google.com/meridian .md 文档并引用出处）。 | [`SKILL.md`](./skills/meridian-doc-consultant/SKILL.md) |
+| **G33** | `meridian-model-building` | `google-official` | **Google Meridian MMM 建模全流程**：交互式引导完成 Meridian 营销组合建模：CSV 格式校验与列映射、ModelSpec 配置、EDA 报告、MCMC 采样拟合与 meridian_model.binpb 保存。 | [`SKILL.md`](./skills/meridian-model-building/SKILL.md) |
+| **G34** | `meridian-result-visualization` | `google-official` | **Google Meridian 模型结果可视化与健康诊断**：加载已拟合的 Meridian 模型（.binpb），生成 Model Results Summary 报告与 ModelReviewer 模型健康度/R-hat 诊断 HTML。 | [`SKILL.md`](./skills/meridian-result-visualization/SKILL.md) |
+| **G35** | `meridian-budget-optimization` | `google-official` | **Google Meridian 广告预算优化**：基于已拟合 Meridian 模型运行固定预算最优分配或目标 ROI/mROI 弹性预算场景，支持渠道增减幅约束与最优频次优化。 | [`SKILL.md`](./skills/meridian-budget-optimization/SKILL.md) |
+| **G36** | `meridian-scenario-planner` | `google-official` | **Google Meridian 情景规划与 Looker Studio 导出**：从已拟合 Meridian 模型生成 Scenario Planner 预算网格 proto 数据（.binpb），用于无缝交接 Colab 与 Looker Studio 看板。 | [`SKILL.md`](./skills/meridian-scenario-planner/SKILL.md) |
 
 ---
 

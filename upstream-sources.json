@@ -256,6 +256,46 @@
       "subpath": "skills/mechanical-drafting-gbt",
       "trust": "community-pr",
       "lastSyncedSha": "da9204d1e25d12dbb92a667bcf3e95c29a4a132c"
+    },
+    {
+      "name": "meridian-doc-consultant",
+      "repo": "google/meridian",
+      "branch": "main",
+      "subpath": "skills/meridian_doc_consultant",
+      "trust": "official-auto",
+      "lastSyncedSha": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00"
+    },
+    {
+      "name": "meridian-model-building",
+      "repo": "google/meridian",
+      "branch": "main",
+      "subpath": "skills/meridian_model_building",
+      "trust": "official-auto",
+      "lastSyncedSha": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00"
+    },
+    {
+      "name": "meridian-result-visualization",
+      "repo": "google/meridian",
+      "branch": "main",
+      "subpath": "skills/meridian_result_visualization",
+      "trust": "official-auto",
+      "lastSyncedSha": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00"
+    },
+    {
+      "name": "meridian-budget-optimization",
+      "repo": "google/meridian",
+      "branch": "main",
+      "subpath": "skills/meridian_budget_optimization",
+      "trust": "official-auto",
+      "lastSyncedSha": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00"
+    },
+    {
+      "name": "meridian-scenario-planner",
+      "repo": "google/meridian",
+      "branch": "main",
+      "subpath": "skills/meridian_scenario_planner",
+      "trust": "official-auto",
+      "lastSyncedSha": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00"
     }
   ]
 }

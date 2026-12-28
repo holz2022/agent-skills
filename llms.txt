@@ -6,13 +6,13 @@
 
 ## Single-URL Digest & Live Algorithm Feeds
 - [BOOTSTRAP.md](./BOOTSTRAP.md): New-PC & new-AI-terminal self-bootstrapping deployment manual (Windows + macOS/Linux, 5 platforms, daily auto-sync, GSC setup & verification).
-- [llms-full.txt](./llms-full.txt): Single-URL complete manual covering all 100 non-design practical skills (15 core protocols incl. GSC API connector + 52 curated skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes).
+- [llms-full.txt](./llms-full.txt): Single-URL complete manual covering all 105 non-design practical skills (15 core protocols incl. GSC API connector + 52 curated skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes).
 - [skills/google-search-algorithm-guide/references/google-official-updates.md](./skills/google-search-algorithm-guide/references/google-official-updates.md): Auto-synced Google Search official rollout log (status dashboard JSON, Search Central RSS, ranking guide).
 - [skills/global-ads-social-algorithms/references/platform-live-updates.md](./skills/global-ads-social-algorithms/references/platform-live-updates.md): Auto-synced multi-platform official & industry algorithm tracker (Google Ads, Meta/Facebook, Instagram, TikTok, LinkedIn).
 - [skills/gsc-api-connector/SKILL.md](./skills/gsc-api-connector/SKILL.md): Sanitized Google Search Console API connector, Service Account / OAuth 2.0 dual-auth CLI, and AI-terminal config templates (zero embedded secrets).
 - [upstream-sources.json](./upstream-sources.json): Verified upstream GitHub tracking manifest (30 skills auto-synced daily).
 - [TOP_COMMUNITY_REPOS.md](./TOP_COMMUNITY_REPOS.md): Curated directory of live-verified high-star MIT GitHub & X Agent Skill repositories.
-- [registry.json](./registry.json): Machine-readable JSON catalog of all 100 skills, categories, source platforms, and Raw SKILL.md endpoints.
+- [registry.json](./registry.json): Machine-readable JSON catalog of all 105 skills, categories, source platforms, and Raw SKILL.md endpoints.
 - [README.md](./README.md): Multi-platform installation (`npx skills add`, plugin marketplace, URL fetch) and 5-platform sync governance.
 
 ## SEO、GEO、竞品监控与广告投流 (17)
@@ -96,7 +96,7 @@
 - [skills/skill-creator/SKILL.md](./skills/skill-creator/SKILL.md) [antigravity/hermes/kimi/workbuddy]: 高质量 AI Skill 编写、评测与迭代规范 — 指导从零沉淀团队专属 SKILL.md、设计触发描述、跑基准评测与持续打磨性能。
 - [skills/mechanical-drafting-gbt/SKILL.md](./skills/mechanical-drafting-gbt/SKILL.md) [codex/claude-code/antigravity]: AutoCAD / GB/T 机械制图与 CAD DRC 工程门禁 — beiming183-cloud/AutoCAD-skills：面向 AutoCAD/MCP 的中国 GB/T 机械制图规范、2D/3D 参数化建模、复杂装配体、产品安全门禁、GD&T/GPS 与严苛 DRC/DFM 校验。
 
-## Google 官方技能 (31) — 源: google/skills (26) + google-gemini/gemini-skills (5)
+## Google 官方技能 (36) — 源: google/skills (26) + google-gemini/gemini-skills (5) + google/meridian (5)
 - [skills/data-manager-api-audience-ingestion/SKILL.md](./skills/data-manager-api-audience-ingestion/SKILL.md) [google-official]: Data Manager API 受众成员管理 — 向 Google Data Manager API 添加、移除、清空受众成员（Customer Match、移动设备 ID 等），含客户端库调用示例。
 - [skills/data-manager-api-event-ingestion/SKILL.md](./skills/data-manager-api-event-ingestion/SKILL.md) [google-official]: Data Manager API 事件与转化回传 — 通过 /v1/events:ingest 端点把离线转化与事件回传至 Google Ads / Analytics，含客户端库与鉴权示例。
 - [skills/data-manager-api-setup/SKILL.md](./skills/data-manager-api-setup/SKILL.md) [google-official]: Data Manager API 环境与鉴权配置 — Data Manager API 客户端库安装、认证配置与本地开发环境初始化步骤。
@@ -128,3 +128,8 @@
 - [skills/gemini-live-api-dev/SKILL.md](./skills/gemini-live-api-dev/SKILL.md) [google-official]: Gemini Live API 实时流开发 — 构建基于 WebSocket 的实时双向音视频 / 文本流应用，覆盖 VAD、上下文更新与 Live 模型迁移。
 - [skills/gemini-omni-flash-api/SKILL.md](./skills/gemini-omni-flash-api/SKILL.md) [google-official]: Gemini Omni Flash 视频生成 — 用 google-genai SDK 调用 Gemini Omni 1.2 Flash 做文生视频、参考图 / 视频生成、首尾帧过渡与视频续写。
 - [skills/genie-4-live-world/SKILL.md](./skills/genie-4-live-world/SKILL.md) [google-official]: Genie 4 实时交互世界 — 通过 Live Interactions API（WebRTC / WebSocket）用 Genie 4 构建实时交互世界生成与模拟应用。
+- [skills/meridian-doc-consultant/SKILL.md](./skills/meridian-doc-consultant/SKILL.md) [google-official]: Google Meridian 官方文档顾问 — 基于官方 Documentation Map 检索并解答 Meridian MMM 与 GeoX 地理实验的概念、参数、先验与最佳实践（直读 developers.google.com/meridian .md 文档并引用出处）。
+- [skills/meridian-model-building/SKILL.md](./skills/meridian-model-building/SKILL.md) [google-official]: Google Meridian MMM 建模全流程 — 交互式引导完成 Meridian 营销组合建模：CSV 格式校验与列映射、ModelSpec 配置、EDA 报告、MCMC 采样拟合与 meridian_model.binpb 保存。
+- [skills/meridian-result-visualization/SKILL.md](./skills/meridian-result-visualization/SKILL.md) [google-official]: Google Meridian 模型结果可视化与健康诊断 — 加载已拟合的 Meridian 模型（.binpb），生成 Model Results Summary 报告与 ModelReviewer 模型健康度/R-hat 诊断 HTML。
+- [skills/meridian-budget-optimization/SKILL.md](./skills/meridian-budget-optimization/SKILL.md) [google-official]: Google Meridian 广告预算优化 — 基于已拟合 Meridian 模型运行固定预算最优分配或目标 ROI/mROI 弹性预算场景，支持渠道增减幅约束与最优频次优化。
+- [skills/meridian-scenario-planner/SKILL.md](./skills/meridian-scenario-planner/SKILL.md) [google-official]: Google Meridian 情景规划与 Looker Studio 导出 — 从已拟合 Meridian 模型生成 Scenario Planner 预算网格 proto 数据（.binpb），用于无缝交接 Colab 与 Looker Studio 看板。

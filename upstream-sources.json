@@ -271,7 +271,7 @@
       "branch": "main",
       "subpath": "skills/meridian_model_building",
       "trust": "official-auto",
-      "lastSyncedSha": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00"
+      "lastSyncedSha": "00bd3ee493198d38ee032c9aa1763d8aad777956"
     },
     {
       "name": "meridian-result-visualization",
@@ -279,7 +279,7 @@
       "branch": "main",
       "subpath": "skills/meridian_result_visualization",
       "trust": "official-auto",
-      "lastSyncedSha": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00"
+      "lastSyncedSha": "00bd3ee493198d38ee032c9aa1763d8aad777956"
     },
     {
       "name": "meridian-budget-optimization",
@@ -287,7 +287,7 @@
       "branch": "main",
       "subpath": "skills/meridian_budget_optimization",
       "trust": "official-auto",
-      "lastSyncedSha": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00"
+      "lastSyncedSha": "00bd3ee493198d38ee032c9aa1763d8aad777956"
     },
     {
       "name": "meridian-scenario-planner",
@@ -295,7 +295,7 @@
       "branch": "main",
       "subpath": "skills/meridian_scenario_planner",
       "trust": "official-auto",
-      "lastSyncedSha": "bd907b353b9d8847c4aa28bc25eaa69ed79a7e00"
+      "lastSyncedSha": "00bd3ee493198d38ee032c9aa1763d8aad777956"
     }
   ]
 }

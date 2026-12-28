@@ -1,9 +1,6 @@
 ---
 name: meridian-budget-optimization
-description: >-
-  Loads a fitted Meridian model and runs budget optimization scenarios.
-  Use when the user wants to load a saved model and find the optimal budget allocation or target ROI spending.
-  Don't use for visualizing model performance (use meridian-result-visualization) or building/fitting the model (use meridian-model-building).
+description: "Loads a fitted Meridian model and runs budget optimization scenarios. Use when the user wants to load a saved model and find the optimal budget allocation or target ROI spending. Don't use for visualizing model performance (use meridian-result-visualization) or building/fitting the model (use meridian-model-building)."
 ---
 
 # Meridian Budget Optimization

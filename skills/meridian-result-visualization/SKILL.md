@@ -1,10 +1,6 @@
 ---
 name: meridian-result-visualization
-description: >-
-  Loads a fitted Meridian model and generates standard visualization reports:
-  Model Results Summary.
-  Use when the user wants to load a saved model and view results (model performance, fit, health).
-  Don't use for running budget optimization (use meridian-budget-optimization) or building/fitting the model (use meridian-model-building).
+description: "Loads a fitted Meridian model and generates standard visualization reports: Model Results Summary. Use when the user wants to load a saved model and view results (model performance, fit, health). Don't use for running budget optimization (use meridian-budget-optimization) or building/fitting the model (use meridian-model-building)."
 ---
 
 # Meridian Result Visualization

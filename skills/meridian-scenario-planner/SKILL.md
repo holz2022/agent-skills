@@ -1,9 +1,6 @@
 ---
 name: meridian-scenario-planner
-description: >-
-  Generates Scenario Planner data from a fitted Meridian model and exports it for Looker Studio dashboard creation via Colab handoff.
-  Use when the user wants to generate scenario planning data, budget grids, or Looker Studio dashboards from a saved model.
-  Don't use for visualizing model results (use meridian-result-visualization) or running standard budget optimization (use meridian-budget-optimization).
+description: "Generates Scenario Planner data from a fitted Meridian model and exports it for Looker Studio dashboard creation via Colab handoff. Use when the user wants to generate scenario planning data, budget grids, or Looker Studio dashboards from a saved model. Don't use for visualizing model results (use meridian-result-visualization) or running standard budget optimization (use meridian-budget-optimization)."
 ---
 
 # Meridian Scenario Planner Generation

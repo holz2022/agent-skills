@@ -60,7 +60,7 @@
       "branch": "main",
       "subpath": "skills/schema",
       "trust": "official-auto",
-      "lastSyncedSha": "a6df23b661ec49af4a164b14404564b3ea68fae4"
+      "lastSyncedSha": "095a8c2923e1b6a458356d95aaae6205eb6d732e"
     },
     {
       "name": "competitor-alternatives",
@@ -84,7 +84,7 @@
       "branch": "main",
       "subpath": "skills/analytics",
       "trust": "official-auto",
-      "lastSyncedSha": "d9fcfab83f6fe2dc3e365f8bb1466b010316518f"
+      "lastSyncedSha": "97a5688b7ec1b186df3bed3836a8c5dde93b6ba5"
     },
     {
       "name": "ab-test-setup",

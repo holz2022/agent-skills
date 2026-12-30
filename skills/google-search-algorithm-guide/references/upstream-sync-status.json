@@ -1,7 +1,7 @@
 {
   "latestOfficialIncidentDate": "2026-12-16",
-  "latestBlogDate": "2026-12-09",
-  "incidentCount": 13,
+  "latestBlogDate": "2026-12-29",
+  "incidentCount": 12,
   "activeSystemsCount": 17,
   "retiredSystemsCount": 5,
   "incidents": [
@@ -100,17 +100,14 @@
       "begin": "2026-02-05T17:00:00+00:00",
       "end": "2026-02-27T10:00:00+00:00",
       "status": "已完成发布"
-    },
-    {
-      "id": "DsirqJ1gpPRgVQeccPRv",
-      "service": "Ranking",
-      "title": "December 2025 core update",
-      "begin": "2025-12-11T17:25:00+00:00",
-      "end": "2025-12-29T19:00:00+00:00",
-      "status": "已完成发布"
     }
   ],
   "blogs": [
+    {
+      "date": "2026-12-29",
+      "title": "Thank you, 2026! (With extra confetti and rubber chickens!)",
+      "link": "https://developers.google.com/search/blog/2026/12/thank-you-2026"
+    },
     {
       "date": "2026-12-09",
       "title": "Generative AI performance data and platform properties in the Search Console API",
@@ -155,11 +152,6 @@
       "date": "2026-09-24",
       "title": "Announcing web multimodal Search performance reporting in Search Console",
       "link": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc"
-    },
-    {
-      "date": "2026-09-16",
-      "title": "Search Central Live Deep Dive Europe 2026: Meet the community speakers",
-      "link": "https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers"
     }
   ],
   "activeSystems": [
@@ -257,70 +249,70 @@
   "upstreamRepos": [
     {
       "repo": "obra/superpowers",
-      "stars": 345282,
+      "stars": 345747,
       "pushedAt": "2026-12-25",
       "license": "MIT",
       "url": "https://github.com/obra/superpowers"
     },
     {
       "repo": "coreyhaines31/marketingskills",
-      "stars": 69231,
+      "stars": 69528,
       "pushedAt": "2026-12-29",
       "license": "MIT",
       "url": "https://github.com/coreyhaines31/marketingskills"
     },
     {
       "repo": "AgriciDaniel/claude-seo",
-      "stars": 37204,
+      "stars": 37297,
       "pushedAt": "2026-12-28",
       "license": "MIT",
       "url": "https://github.com/AgriciDaniel/claude-seo"
     },
     {
       "repo": "alirezarezvani/claude-skills",
-      "stars": 31736,
+      "stars": 31773,
       "pushedAt": "2026-12-05",
       "license": "MIT",
       "url": "https://github.com/alirezarezvani/claude-skills"
     },
     {
       "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "stars": 10263,
+      "stars": 10280,
       "pushedAt": "2026-12-23",
       "license": "N/A",
       "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills"
     },
     {
       "repo": "nexscope-ai/eCommerce-Skills",
-      "stars": 1971,
+      "stars": 1988,
       "pushedAt": "2026-12-04",
       "license": "MIT",
       "url": "https://github.com/nexscope-ai/eCommerce-Skills"
     },
     {
       "repo": "Jakeschincariol/instagram-agent-skill",
-      "stars": 14773,
+      "stars": 14865,
       "pushedAt": "2026-09-13",
       "license": "MIT",
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
     },
     {
       "repo": "Jakeschincariol/youtube-agent-skill",
-      "stars": 12358,
+      "stars": 12523,
       "pushedAt": "2026-09-16",
       "license": "MIT",
       "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
     },
     {
       "repo": "wondelai/skills",
-      "stars": 4561,
+      "stars": 4703,
       "pushedAt": "2026-12-25",
       "license": "MIT",
       "url": "https://github.com/wondelai/skills"
     },
     {
       "repo": "vercel-labs/agent-skills",
-      "stars": 36498,
+      "stars": 36535,
       "pushedAt": "2026-12-28",
       "license": "N/A",
       "url": "https://github.com/vercel-labs/agent-skills"

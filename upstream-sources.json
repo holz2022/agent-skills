@@ -296,6 +296,22 @@
       "subpath": "skills/meridian_scenario_planner",
       "trust": "official-auto",
       "lastSyncedSha": "00bd3ee493198d38ee032c9aa1763d8aad777956"
+    },
+    {
+      "name": "cinetic-studio",
+      "repo": "Leonxlnx/cinetic",
+      "branch": "main",
+      "subpath": "skills/cinetic-studio",
+      "trust": "community-pr",
+      "lastSyncedSha": "07e41b240ad41e3831732b2257e491882b6c4ef3"
+    },
+    {
+      "name": "cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "branch": "main",
+      "subpath": "skills/cinetic",
+      "trust": "community-pr",
+      "lastSyncedSha": "07e41b240ad41e3831732b2257e491882b6c4ef3"
     }
   ]
 }

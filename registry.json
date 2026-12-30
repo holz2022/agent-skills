@@ -1089,6 +1089,26 @@
       "sourcePlatforms": [
         "google-official"
       ]
+    },
+    {
+      "name": "cinetic-studio",
+      "category": "engineering",
+      "title": "Cinetic Studio 3.1 代码动效与发布片导演",
+      "summary": "从简短需求出发导演、动画化、配乐并验收产品发布片、功能演示、动态排版与转场特效，输出成片与可修改源码。",
+      "path": "skills/cinetic-studio/SKILL.md",
+      "sourcePlatforms": [
+        "community"
+      ]
+    },
+    {
+      "name": "cinetic",
+      "category": "engineering",
+      "title": "Cinetic 2 Remotion 视频套件",
+      "summary": "基于 React 与 Remotion 4 的产品演示与动效视频套件，内置镜头、转场、UI 组件库、frames.mjs 帧检查与脚手架工具。",
+      "path": "skills/cinetic/SKILL.md",
+      "sourcePlatforms": [
+        "community"
+      ]
     }
   ]
 }

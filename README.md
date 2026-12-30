@@ -1,6 +1,6 @@
 # 个人 AI 智能体技能军火库 (`holz2022/agent-skills`)
 
-标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **105 项非设计业务与研发实用技能**（含 36 项 Google 官方技能）（15 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 52 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），；**所有网页设计、UI/UX 抛光、动效、图表与 PPT 等 30 项设计类 Skills 及素材已独立收敛至 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)**（避免双仓重复覆盖）。
+标准化、跨平台可安装及支持直链调用的个人 AI 能力技能仓（遵循开放式 `Agent Skills` 目录规范），现已沉淀 **108 项非设计业务与研发实用技能**（含 36 项 Google 官方技能）（15 项自研核心护栏/实时算法追更/脱敏 GSC API 接入 + 52 项从本地 **Codex / Google Antigravity / Kimi / WorkBuddy / Hermes** 五大平台去重脱敏精选同步的实战技能），；**所有网页设计、UI/UX 抛光、动效、图表与 PPT 等 30 项设计类 Skills 及素材已独立收敛至 [`holz2022/web-design-sucaiku`](https://github.com/holz2022/web-design-sucaiku)**（避免双仓重复覆盖）。
 
 ---
 
@@ -8,13 +8,13 @@
 
 ### 1. 给网页版对话大模型直接读取（无需装工具）
 把单文件全能直读链接发给任意支持联网的聊天模型（Claude / ChatGPT / DeepSeek / Kimi / Gemini）：
-- **单链全能技能手册（含全部 105 项非设计实用技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
+- **单链全能技能手册（含全部 108 项非设计实用技能）**：`https://raw.githubusercontent.com/holz2022/agent-skills/main/llms-full.txt`
 - **新电脑 / 新 AI 终端一键部署与验收教程**：[`BOOTSTRAP.md`](./BOOTSTRAP.md)（直链：`https://raw.githubusercontent.com/holz2022/agent-skills/main/BOOTSTRAP.md`）
 - **在线技能中心导航（支持分类筛选与搜索）**：`https://holz2022.github.io/agent-skills/`
 
 ### 2. 给任意终端智能体一键安装与拉新（Codex / Claude Code / Antigravity / Kimi / WorkBuddy / Hermes）
 ```bash
-# 1. 安装或覆盖更新全部 105 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
+# 1. 安装或覆盖更新全部 108 项实用技能（含六大平台实时算法动态与脱敏 GSC API 工具）
 npx --yes skills add holz2022/agent-skills -g -y
 
 # 2. 姐妹仓：安装全部 30 项设计类 Skills（与本仓零重叠）
@@ -47,7 +47,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 
 ---
 
-## 二、全库 105 项实用技能目录（按业务领域分组）
+## 二、全库 108 项实用技能目录（按业务领域分组）
 
 ### SEO、GEO、竞品监控与广告投流（17 项）
 | 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
@@ -70,7 +70,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 | **15** | `seo-research-master` | `antigravity, hermes` | **SEO 关键词调研、难度评估与内容机会挖掘**：系统挖掘目标赛道核心词与长尾缺口、评估竞争难度并输出数据驱动的内容排期策略。 | [`SKILL.md`](./skills/seo-research-master/SKILL.md) |
 | **16** | `b2b-competitor-channel-mapping` | `hermes` | **B2B 竞品全渠道线上布局对比审计**：按 T0/T1/T2 梯度核查竞品官网、社媒、目录与 PR 渠道真实占位，定位自身获客缺口。 | [`SKILL.md`](./skills/b2b-competitor-channel-mapping/SKILL.md) |
 
-### CRO 转化、独立站与社媒内容运营（22 项）
+### CRO 转化、独立站与社媒内容运营（23 项）
 | 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |
 | :--- | :--- | :--- | :--- | :--- |
 | **17** | `shopify-store-cro-growth` | `core` | **Shopify 建站、CRO 转化与独立站投流**：主题性能与App熔断、Shopify爬虫与JSON-LD SEO、Baymard五秒转化漏斗、游客结账及Shopping/Meta/TikTok Feed闭环。 | [`SKILL.md`](./skills/shopify-store-cro-growth/SKILL.md) |
@@ -95,6 +95,7 @@ powershell -ExecutionPolicy Bypass -File scripts/sync_from_cloud.ps1 -InstallDai
 | **36** | `ecomseer` | `workbuddy` | **TikTok Shop 选品趋势与爆品数据分析**：检索类目热销商品、拆解趋势爆品与达人带货表现，辅助跨境选品与运营决策。 | [`SKILL.md`](./skills/ecomseer/SKILL.md) |
 | **37** | `admapix` | `antigravity, hermes, workbuddy` | **全球广告创意情报与投放竞品分析**：检索热门广告素材、分析竞品投放趋势与榜单排名，快速提炼高转化素材灵感。 | [`SKILL.md`](./skills/admapix/SKILL.md) |
 | **38** | `youtube-content` | `hermes` | **YouTube 视频字幕转深度摘要与多渠道图文**：将长视频字幕快速提炼为结构化笔记、社媒串推与 SEO 博客草稿，实现内容复用。 | [`SKILL.md`](./skills/youtube-content/SKILL.md) |
+| **38B** | `personal-video-editor` | `core` | **专属视频剪辑师工作流与 SOP 模板**：遵循“先听完再动手”与语音识别容错原则，内置配环境框架与可迭代填充的 Markdown/Word 六阶段剪辑 SOP 模板。 | [`SKILL.md`](./skills/personal-video-editor/SKILL.md) |
 
 ### B2B 客户开发、外贸运营与团队管理（9 项）
 | 编号 | 技能标识 | 来源平台 | 核心实用定位 | 直读地址 |

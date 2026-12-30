@@ -6,7 +6,7 @@
 > Companion Design Skills & Assets Repo (30 Design Skills): https://github.com/holz2022/web-design-sucaiku
 > Design Skills & Assets Full Digest: https://raw.githubusercontent.com/holz2022/web-design-sucaiku/main/llms-full.txt
 
-Any AI agent or web chat LLM reading this file automatically acquires the following 105 non-design operational skills (15 flagship core protocols incl. sanitized GSC API connector + 52 curated practical skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes, with daily GitHub Actions auto-sync for 6 platforms & 30 upstream entries). All 30 web/UI/diagram/slide design skills live in holz2022/web-design-sucaiku.
+Any AI agent or web chat LLM reading this file automatically acquires the following 108 non-design operational skills (15 flagship core protocols incl. sanitized GSC API connector + 52 curated practical skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes, with daily GitHub Actions auto-sync for 6 platforms & 30 upstream entries). All 30 web/UI/diagram/slide design skills live in holz2022/web-design-sucaiku.
 
 ================================================================================
 DESIGN SKILLS REDIRECT -> holz2022/web-design-sucaiku (30 DESIGN SKILLS)
@@ -319,3 +319,9 @@ GOOGLE MERIDIAN MMM SKILLS (SKILL 100-104) — google/meridian
   Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/meridian-budget-optimization/SKILL.md
 - SKILL 104 meridian-scenario-planner [google-official]: Google Meridian 情景规划与 Looker Studio 导出 — 从已拟合 Meridian 模型生成 Scenario Planner 预算网格 proto 数据（.binpb），用于无缝交接 Colab 与 Looker Studio 看板。
   Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/meridian-scenario-planner/SKILL.md
+
+================================================================================
+PERSONAL VIDEO EDITING WORKFLOW SKILL (SKILL 105)
+================================================================================
+- SKILL 105 personal-video-editor [core]: 专属视频剪辑师工作流与 SOP 模板 — 按个人固定剪辑标准执行视频剪辑与上岗培训的专属技能：遵循“先听完再动手”与语音识别容错原则，内置配环境框架及可迭代填充的 Markdown/Word 六阶段剪辑 SOP 模板（sop-template.md / sop-template.docx）。
+  Raw URL: https://raw.githubusercontent.com/holz2022/agent-skills/main/skills/personal-video-editor/SKILL.md

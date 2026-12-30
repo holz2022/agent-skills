@@ -1109,6 +1109,16 @@
       "sourcePlatforms": [
         "community"
       ]
+    },
+    {
+      "name": "personal-video-editor",
+      "category": "ecom-social",
+      "title": "专属视频剪辑师工作流与 SOP 模板",
+      "summary": "按个人固定剪辑标准执行视频剪辑与上岗培训的专属技能：遵循“先听完再动手”与语音识别容错原则，内置配环境框架及可迭代填充的 Markdown/Word 六阶段剪辑 SOP 模板。",
+      "path": "skills/personal-video-editor/SKILL.md",
+      "sourcePlatforms": [
+        "core"
+      ]
     }
   ]
 }

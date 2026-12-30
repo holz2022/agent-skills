@@ -6,13 +6,13 @@
 
 ## Single-URL Digest & Live Algorithm Feeds
 - [BOOTSTRAP.md](./BOOTSTRAP.md): New-PC & new-AI-terminal self-bootstrapping deployment manual (Windows + macOS/Linux, 5 platforms, daily auto-sync, GSC setup & verification).
-- [llms-full.txt](./llms-full.txt): Single-URL complete manual covering all 105 non-design practical skills (15 core protocols incl. GSC API connector + 52 curated skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes).
+- [llms-full.txt](./llms-full.txt): Single-URL complete manual covering all 108 non-design practical skills (15 core protocols incl. GSC API connector + 52 curated skills synced from Codex, Google Antigravity, Kimi, WorkBuddy & Hermes).
 - [skills/google-search-algorithm-guide/references/google-official-updates.md](./skills/google-search-algorithm-guide/references/google-official-updates.md): Auto-synced Google Search official rollout log (status dashboard JSON, Search Central RSS, ranking guide).
 - [skills/global-ads-social-algorithms/references/platform-live-updates.md](./skills/global-ads-social-algorithms/references/platform-live-updates.md): Auto-synced multi-platform official & industry algorithm tracker (Google Ads, Meta/Facebook, Instagram, TikTok, LinkedIn).
 - [skills/gsc-api-connector/SKILL.md](./skills/gsc-api-connector/SKILL.md): Sanitized Google Search Console API connector, Service Account / OAuth 2.0 dual-auth CLI, and AI-terminal config templates (zero embedded secrets).
 - [upstream-sources.json](./upstream-sources.json): Verified upstream GitHub tracking manifest (30 skills auto-synced daily).
 - [TOP_COMMUNITY_REPOS.md](./TOP_COMMUNITY_REPOS.md): Curated directory of live-verified high-star MIT GitHub & X Agent Skill repositories.
-- [registry.json](./registry.json): Machine-readable JSON catalog of all 105 skills, categories, source platforms, and Raw SKILL.md endpoints.
+- [registry.json](./registry.json): Machine-readable JSON catalog of all 108 skills, categories, source platforms, and Raw SKILL.md endpoints.
 - [README.md](./README.md): Multi-platform installation (`npx skills add`, plugin marketplace, URL fetch) and 5-platform sync governance.
 
 ## SEO、GEO、竞品监控与广告投流 (17)
@@ -34,7 +34,7 @@
 - [skills/seo-research-master/SKILL.md](./skills/seo-research-master/SKILL.md) [antigravity/hermes]: SEO 关键词调研、难度评估与内容机会挖掘 — 系统挖掘目标赛道核心词与长尾缺口、评估竞争难度并输出数据驱动的内容排期策略。
 - [skills/b2b-competitor-channel-mapping/SKILL.md](./skills/b2b-competitor-channel-mapping/SKILL.md) [hermes]: B2B 竞品全渠道线上布局对比审计 — 按 T0/T1/T2 梯度核查竞品官网、社媒、目录与 PR 渠道真实占位，定位自身获客缺口。
 
-## CRO 转化、独立站与社媒内容运营 (22)
+## CRO 转化、独立站与社媒内容运营 (23)
 - [skills/shopify-store-cro-growth/SKILL.md](./skills/shopify-store-cro-growth/SKILL.md) [core]: Shopify 建站、CRO 转化与独立站投流 — 主题性能与App熔断、Shopify爬虫与JSON-LD SEO、Baymard五秒转化漏斗、游客结账及Shopping/Meta/TikTok Feed闭环。
 - [skills/overseas-social-short-video/SKILL.md](./skills/overseas-social-short-video/SKILL.md) [core]: 海外社媒矩阵与高完播短视频剧本 — X/LinkedIn/IG/TikTok/FB/YT算法规则、Reels/Shorts 15-45s 黄金3秒钩子(>50分优选)、4秒节拍与9:16构图审查。
 - [skills/page-cro/SKILL.md](./skills/page-cro/SKILL.md) [workbuddy]: 营销页 / 首页 / 定价页 CRO 转化优化 — 按首屏价值主张、信任背书、异议化解与 CTA 摩擦逐层诊断，提升访客询盘或下单转化率。
@@ -57,6 +57,7 @@
 - [skills/ecomseer/SKILL.md](./skills/ecomseer/SKILL.md) [workbuddy]: TikTok Shop 选品趋势与爆品数据分析 — 检索类目热销商品、拆解趋势爆品与达人带货表现，辅助跨境选品与运营决策。
 - [skills/admapix/SKILL.md](./skills/admapix/SKILL.md) [antigravity/hermes/workbuddy]: 全球广告创意情报与投放竞品分析 — 检索热门广告素材、分析竞品投放趋势与榜单排名，快速提炼高转化素材灵感。
 - [skills/youtube-content/SKILL.md](./skills/youtube-content/SKILL.md) [hermes]: YouTube 视频字幕转深度摘要与多渠道图文 — 将长视频字幕快速提炼为结构化笔记、社媒串推与 SEO 博客草稿，实现内容复用。
+- [skills/personal-video-editor/SKILL.md](./skills/personal-video-editor/SKILL.md) [core]: 专属视频剪辑师工作流与 SOP 模板 — 按个人固定剪辑标准执行视频剪辑与上岗培训的专属技能：遵循“先听完再动手”与语音识别容错原则，内置配环境框架及可迭代填充的 Markdown/Word 六阶段剪辑 SOP 模板。
 
 ## B2B 客户开发、外贸运营与团队管理 (9)
 - [skills/sales-client-negotiation/SKILL.md](./skills/sales-client-negotiation/SKILL.md) [core]: B2B 客户开发、议价谈判与成交异议 — 战术共情、镜像4秒静默、指责预判审计、Calibrated How/What提问、Ackerman阶梯议价及零AI味冷开发信。

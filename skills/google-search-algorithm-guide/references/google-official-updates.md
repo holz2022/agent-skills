@@ -53,13 +53,13 @@
 
 | 开源仓库 | 实时星标 | 最近提交日期 | 开源协议 |
 | :--- | :--- | :--- | :--- |
-| [`obra/superpowers`](https://github.com/obra/superpowers) | 346369 | 2026-12-31 | MIT |
-| [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 70232 | 2026-12-29 | MIT |
-| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 37381 | 2026-12-28 | MIT |
-| [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | 31811 | 2026-12-31 | MIT |
-| [`Ryze-AI-Adgent/marketing-engineering-skills`](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 10296 | 2026-12-23 | N/A |
-| [`nexscope-ai/eCommerce-Skills`](https://github.com/nexscope-ai/eCommerce-Skills) | 2006 | 2026-12-31 | MIT |
-| [`Jakeschincariol/instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) | 14958 | 2026-09-13 | MIT |
-| [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) | 12697 | 2026-09-16 | MIT |
-| [`wondelai/skills`](https://github.com/wondelai/skills) | 4855 | 2026-12-30 | MIT |
-| [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 36577 | 2026-12-28 | N/A |
+| [`obra/superpowers`](https://github.com/obra/superpowers) | 346703 | 2027-01-01 | MIT |
+| [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills) | 70451 | 2026-12-29 | MIT |
+| [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) | 37434 | 2026-12-28 | MIT |
+| [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | 31823 | 2026-12-31 | MIT |
+| [`Ryze-AI-Adgent/marketing-engineering-skills`](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 10312 | 2026-12-31 | N/A |
+| [`nexscope-ai/eCommerce-Skills`](https://github.com/nexscope-ai/eCommerce-Skills) | 2015 | 2026-12-31 | MIT |
+| [`Jakeschincariol/instagram-agent-skill`](https://github.com/Jakeschincariol/instagram-agent-skill) | 15043 | 2026-09-13 | MIT |
+| [`Jakeschincariol/youtube-agent-skill`](https://github.com/Jakeschincariol/youtube-agent-skill) | 12835 | 2026-09-16 | MIT |
+| [`wondelai/skills`](https://github.com/wondelai/skills) | 5001 | 2026-12-31 | MIT |
+| [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills) | 36611 | 2026-12-28 | N/A |

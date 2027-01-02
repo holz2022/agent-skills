@@ -191,7 +191,7 @@
       "branch": "main",
       "subpath": ".",
       "trust": "community-pr",
-      "lastSyncedSha": "a32f24407364c74c812b43c15926d638bee1e072"
+      "lastSyncedSha": "4440bf266fc1958ed52729e830c0c9139f6dbfc3"
     },
     {
       "name": "competitive-ads-extractor",
@@ -215,7 +215,7 @@
       "branch": "main",
       "subpath": "skills/productivity/meeting-action-items",
       "trust": "community-pr",
-      "lastSyncedSha": "8112254f8a934626032579cae967b25b7795836d"
+      "lastSyncedSha": "80765d7cf2f1d64645f9d365369102c8901215de"
     },
     {
       "name": "weekly-review-planning",
@@ -223,7 +223,7 @@
       "branch": "main",
       "subpath": "skills/productivity/weekly-review-planning",
       "trust": "community-pr",
-      "lastSyncedSha": "8112254f8a934626032579cae967b25b7795836d"
+      "lastSyncedSha": "94d7120b676ee6b64db76c00a208582598ec16c4"
     },
     {
       "name": "grounded-citations",
@@ -231,7 +231,7 @@
       "branch": "main",
       "subpath": "skills/research/grounded-citations",
       "trust": "community-pr",
-      "lastSyncedSha": "6fdc365d4bf9a7b37dd674a3d8dfb1215e44779b"
+      "lastSyncedSha": "a2de3f68afedde3d9ccd12ca01adf17a53053729"
     },
     {
       "name": "youtube-content",
@@ -239,7 +239,7 @@
       "branch": "main",
       "subpath": "skills/media/youtube-content",
       "trust": "community-pr",
-      "lastSyncedSha": "4278b6aa24b7abf80b90e42360afdeb957af2fd3"
+      "lastSyncedSha": "805d208d97b1045a0815957a62087f7c6e29b657"
     },
     {
       "name": "claude-seo",
@@ -247,7 +247,7 @@
       "branch": "main",
       "subpath": "skills/seo",
       "trust": "community-pr",
-      "lastSyncedSha": "b209a0976b2bf5b1363c537c2505a53c2680316f"
+      "lastSyncedSha": "63e1a5905c709e2149f0143d6c29b67892baa140"
     },
     {
       "name": "mechanical-drafting-gbt",
@@ -303,7 +303,7 @@
       "branch": "main",
       "subpath": "skills/cinetic-studio",
       "trust": "community-pr",
-      "lastSyncedSha": "07e41b240ad41e3831732b2257e491882b6c4ef3"
+      "lastSyncedSha": "9cbcae32d21e17254b6f0963f86677a9c81bafbe"
     },
     {
       "name": "cinetic",
@@ -311,7 +311,7 @@
       "branch": "main",
       "subpath": "skills/cinetic",
       "trust": "community-pr",
-      "lastSyncedSha": "07e41b240ad41e3831732b2257e491882b6c4ef3"
+      "lastSyncedSha": "25a0dd28ba2b105f9866d9725a6968713df5e47a"
     }
   ]
 }
